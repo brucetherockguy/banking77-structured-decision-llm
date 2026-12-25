@@ -1,0 +1,90 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 141.42it/s]
+{"time": "2026-12-24T06:39:21+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_S_L_s101", "finished": 1, "tree": 0.8948051948051948, "generation": 0.8974025974025974, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 151.69it/s]
+{"time": "2026-12-24T06:40:27+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_L_L_s101", "finished": 2, "tree": 0.9, "generation": 0.8168831168831169, "invalid": 71, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 146.27it/s]
+{"time": "2026-12-24T06:41:44+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_R_R17_s101", "finished": 3, "tree": 0.9077922077922078, "generation": 0.03116883116883117, "invalid": 746, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 150.75it/s]
+{"time": "2026-12-24T06:43:00+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_C_C17_s101", "finished": 4, "tree": 0.8961038961038961, "generation": 0.21558441558441557, "invalid": 596, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 127.83it/s]
+{"time": "2026-12-24T06:44:18+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_D_D17_s101", "finished": 5, "tree": 0.8987012987012987, "generation": 0.0025974025974025974, "invalid": 768, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 140.23it/s]
+{"time": "2026-12-24T06:45:19+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_SC_C17_s101", "finished": 6, "tree": 0.9025974025974026, "generation": 0.9025974025974026, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 131.79it/s]
+{"time": "2026-12-24T06:46:20+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_S_L_s102", "finished": 7, "tree": 0.8922077922077922, "generation": 0.8961038961038961, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 138.81it/s]
+{"time": "2026-12-24T06:47:25+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_L_L_s102", "finished": 8, "tree": 0.8922077922077922, "generation": 0.8168831168831169, "invalid": 73, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 143.05it/s]
+{"time": "2026-12-24T06:48:41+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_R_R29_s102", "finished": 9, "tree": 0.8987012987012987, "generation": 0.14025974025974025, "invalid": 658, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 152.11it/s]
+{"time": "2026-12-24T06:49:55+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_C_C29_s102", "finished": 10, "tree": 0.9, "generation": 0.38961038961038963, "invalid": 450, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 147.65it/s]
+{"time": "2026-12-24T06:51:11+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_D_D29_s102", "finished": 11, "tree": 0.9012987012987013, "generation": 0.13506493506493505, "invalid": 662, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 137.76it/s]
+{"time": "2026-12-24T06:52:12+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_SC_C29_s102", "finished": 12, "tree": 0.9103896103896104, "generation": 0.9103896103896104, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 146.62it/s]
+{"time": "2026-12-24T06:53:13+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_S_L_s103", "finished": 13, "tree": 0.8987012987012987, "generation": 0.9, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 145.17it/s]
+{"time": "2026-12-24T06:54:18+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_L_L_s103", "finished": 14, "tree": 0.8974025974025974, "generation": 0.8181818181818182, "invalid": 75, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 149.22it/s]
+{"time": "2026-12-24T06:55:34+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_R_R43_s103", "finished": 15, "tree": 0.8987012987012987, "generation": 0.17402597402597403, "invalid": 629, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 124.76it/s]
+{"time": "2026-12-24T06:56:37+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_C_C43_s103", "finished": 16, "tree": 0.9090909090909091, "generation": 0.8623376623376623, "invalid": 46, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 150.88it/s]
+{"time": "2026-12-24T06:57:48+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_D_D43_s103", "finished": 17, "tree": 0.9025974025974026, "generation": 0.5311688311688312, "invalid": 319, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 132.14it/s]
+{"time": "2026-12-24T06:58:49+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_SC_C43_s103", "finished": 18, "tree": 0.9103896103896104, "generation": 0.9090909090909091, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 125.54it/s]
+{"time": "2026-12-24T06:59:50+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_SR_R17_s101", "finished": 19, "tree": 0.912987012987013, "generation": 0.9116883116883117, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 140.69it/s]
+{"time": "2026-12-24T07:00:51+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_SD_D17_s101", "finished": 20, "tree": 0.8987012987012987, "generation": 0.8974025974025974, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 140.76it/s]
+{"time": "2026-12-24T07:01:52+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_SR_R29_s102", "finished": 21, "tree": 0.9090909090909091, "generation": 0.9051948051948052, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 145.10it/s]
+{"time": "2026-12-24T07:02:53+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_SD_D29_s102", "finished": 22, "tree": 0.8935064935064935, "generation": 0.8922077922077922, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 138.31it/s]
+{"time": "2026-12-24T07:03:54+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_SR_R43_s103", "finished": 23, "tree": 0.9142857142857143, "generation": 0.9142857142857143, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 148.37it/s]
+{"time": "2026-12-24T07:04:55+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_SD_D43_s103", "finished": 24, "tree": 0.9038961038961039, "generation": 0.9025974025974026, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 150.15it/s]
+{"time": "2026-12-24T07:05:56+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HL50_L_s101", "finished": 25, "tree": 0.9038961038961039, "generation": 0.9038961038961039, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 150.83it/s]
+{"time": "2026-12-24T07:06:57+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HC50_C17_s101", "finished": 26, "tree": 0.9051948051948052, "generation": 0.9051948051948052, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 148.53it/s]
+{"time": "2026-12-24T07:07:59+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HL50_L_s102", "finished": 27, "tree": 0.8974025974025974, "generation": 0.8961038961038961, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 145.89it/s]
+{"time": "2026-12-24T07:09:00+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HC50_C29_s102", "finished": 28, "tree": 0.9051948051948052, "generation": 0.9038961038961039, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 126.40it/s]
+{"time": "2026-12-24T07:10:01+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HL50_L_s103", "finished": 29, "tree": 0.8987012987012987, "generation": 0.8961038961038961, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 122.38it/s]
+{"time": "2026-12-24T07:11:02+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HC50_C43_s103", "finished": 30, "tree": 0.9051948051948052, "generation": 0.9038961038961039, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 150.31it/s]
+{"time": "2026-12-24T07:12:03+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HL25_L_s101", "finished": 31, "tree": 0.8948051948051948, "generation": 0.8948051948051948, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 149.09it/s]
+{"time": "2026-12-24T07:13:04+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HC25_C17_s101", "finished": 32, "tree": 0.9077922077922078, "generation": 0.9090909090909091, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 137.71it/s]
+{"time": "2026-12-24T07:14:04+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HL25_L_s102", "finished": 33, "tree": 0.9038961038961039, "generation": 0.9038961038961039, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 137.91it/s]
+{"time": "2026-12-24T07:15:05+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HC25_C29_s102", "finished": 34, "tree": 0.9090909090909091, "generation": 0.9090909090909091, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 144.66it/s]
+{"time": "2026-12-24T07:16:06+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HL25_L_s103", "finished": 35, "tree": 0.8948051948051948, "generation": 0.8922077922077922, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 132.10it/s]
+{"time": "2026-12-24T07:17:07+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HC25_C43_s103", "finished": 36, "tree": 0.9064935064935065, "generation": 0.9077922077922078, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 151.44it/s]
+{"time": "2026-12-24T07:18:08+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HL75_L_s101", "finished": 37, "tree": 0.9090909090909091, "generation": 0.9090909090909091, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 148.37it/s]
+{"time": "2026-12-24T07:19:09+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HC75_C17_s101", "finished": 38, "tree": 0.9038961038961039, "generation": 0.9025974025974026, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 151.44it/s]
+{"time": "2026-12-24T07:20:10+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HL75_L_s102", "finished": 39, "tree": 0.8935064935064935, "generation": 0.8909090909090909, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 151.00it/s]
+{"time": "2026-12-24T07:21:11+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HC75_C29_s102", "finished": 40, "tree": 0.9012987012987013, "generation": 0.9, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 150.10it/s]
+{"time": "2026-12-24T07:22:12+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HL75_L_s103", "finished": 41, "tree": 0.9012987012987013, "generation": 0.8987012987012987, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 135.39it/s]
+{"time": "2026-12-24T07:23:12+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_HC75_C43_s103", "finished": 42, "tree": 0.9090909090909091, "generation": 0.9051948051948052, "invalid": 0, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 141.81it/s]
+{"time": "2026-12-24T07:24:16+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_S2_L_s101", "finished": 43, "tree": 0.8961038961038961, "generation": 0.8571428571428571, "invalid": 42, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 144.44it/s]
+{"time": "2026-12-24T07:25:19+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_S2_L_s102", "finished": 44, "tree": 0.8974025974025974, "generation": 0.8493506493506493, "invalid": 45, "reload_changed": 0}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 141.19it/s]
+{"time": "2026-12-24T07:26:20+08:00", "pid": 14319, "phase": "verified_pair", "run": "1.7B_S2_L_s103", "finished": 45, "tree": 0.8974025974025974, "generation": 0.8935064935064935, "invalid": 7, "reload_changed": 0}

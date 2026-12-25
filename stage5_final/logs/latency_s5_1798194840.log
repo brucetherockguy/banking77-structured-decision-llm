@@ -1,0 +1,16 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 82.32it/s]
+{"time": "2026-12-25T18:35:34+08:00", "pid": 31054, "phase": "measured", "index": 1, "total": 9, "name": "1.7B_Base", "tree_mean_ms": 37.51, "tree_p95_ms": 46.36, "gen_mean_ms": 53.2, "gen_p95_ms": 67.36}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 133.23it/s]
+{"time": "2026-12-25T18:37:57+08:00", "pid": 31054, "phase": "measured", "index": 2, "total": 9, "name": "1.7B_S_L_s101", "tree_mean_ms": 58.76, "tree_p95_ms": 64.36, "gen_mean_ms": 85.43, "gen_p95_ms": 94.23}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 146.83it/s]
+{"time": "2026-12-25T18:40:29+08:00", "pid": 31054, "phase": "measured", "index": 3, "total": 9, "name": "1.7B_L_L_s101", "tree_mean_ms": 59.16, "tree_p95_ms": 81.86, "gen_mean_ms": 96.28, "gen_p95_ms": 166.77}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 138.05it/s]
+{"time": "2026-12-25T18:42:48+08:00", "pid": 31054, "phase": "measured", "index": 4, "total": 9, "name": "1.7B_SR_R17_s101", "tree_mean_ms": 57.16, "tree_p95_ms": 60.36, "gen_mean_ms": 85.31, "gen_p95_ms": 90.67}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 145.64it/s]
+{"time": "2026-12-25T18:44:13+08:00", "pid": 31054, "phase": "measured", "index": 5, "total": 9, "name": "1.7B_SR_R17_s101_merged", "tree_mean_ms": 36.2, "tree_p95_ms": 37.98, "gen_mean_ms": 49.79, "gen_p95_ms": 53.46}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 144.59it/s]
+{"time": "2026-12-25T18:46:42+08:00", "pid": 31054, "phase": "measured", "index": 6, "total": 9, "name": "1.7B_LKL_L_s101", "tree_mean_ms": 58.04, "tree_p95_ms": 63.09, "gen_mean_ms": 94.29, "gen_p95_ms": 162.29}
+{"time": "2026-12-25T18:48:06+08:00", "pid": 31054, "phase": "measured", "index": 7, "total": 9, "name": "0.6B_Base", "tree_mean_ms": 30.82, "tree_p95_ms": 34.48, "gen_mean_ms": 56.17, "gen_p95_ms": 88.09}
+{"time": "2026-12-25T18:50:20+08:00", "pid": 31054, "phase": "measured", "index": 8, "total": 9, "name": "0.6B_SR_R17_s101", "tree_mean_ms": 57.19, "tree_p95_ms": 83.1, "gen_mean_ms": 80.34, "gen_p95_ms": 87.34}
+{"time": "2026-12-25T18:51:31+08:00", "pid": 31054, "phase": "measured", "index": 9, "total": 9, "name": "0.6B_SR_R17_s101_merged", "tree_mean_ms": 29.94, "tree_p95_ms": 33.75, "gen_mean_ms": 42.87, "gen_p95_ms": 47.01}
+{"time": "2026-12-25T18:51:32+08:00", "pid": 31054, "phase": "complete", "models": 9}

@@ -1,0 +1,10 @@
+{
+  "training_jobs": 10,
+  "dev_readout_rows": 7700,
+  "permutation_models": 2,
+  "new_boolq_models": 10,
+  "mmlu_models": 9,
+  "mmlu_predictions": 13779,
+  "test_used": false,
+  "calibration_used": false
+}

@@ -1,0 +1,20 @@
+{
+  "boot": "5c58823874b21178636ed9455ce17778493f7b6e8c8f15f3d6479df9884cd3bb",
+  "stages": [
+    "scale06b",
+    "calibrate",
+    "collaborate",
+    "apps_eval"
+  ],
+  "source_hashes": {
+    "stage4/__init__.py": "a768544dec334baf9235205952a6ecd2a398748602cd79294c3dfc27aec29ad4",
+    "stage4/apps_eval.py": "c39c08ca5d5ebd42d1c147348661e787e087003bdd11ece34e43b399bd766180",
+    "stage4/benchmarks.py": "9bb775188c0fd741c513fab8cd39aaa009fdb7f7b7f381f17821d2418859c5f3",
+    "stage4/calibrate.py": "abbb8a9af2ee02e775ee2ef89b6f96e4412a45dcdfca07d5af20710981262317",
+    "stage4/collaborate.py": "71fd00e2ba7518a5a9c776c8bf26011dbcd74a28c41f3ebb0a9842a8b4bb9047",
+    "stage4/config_s4.py": "de414e9c603b7a4cf71879b75dc71a7a9391ddfff2b621cc1241ad4774d65d1a",
+    "stage4/scale06b.py": "d7cafb611915ce1490b4b3d0ced2b73b2cecd609da6bbfaed84380a3fd0fe8a6",
+    "stage4/supervise_s4.py": "a12dd567ccb98474cc704b65d029480f1d46a7c398376208505716e003cdfaf9"
+  },
+  "poweroff_after_verified_archive": true
+}

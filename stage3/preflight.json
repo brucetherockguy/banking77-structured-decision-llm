@@ -1,0 +1,35 @@
+{
+  "status": "preflight_passed",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "negative_pairs": 77,
+  "mmlu_n": 1531,
+  "mmlu_subjects": 57,
+  "mmlu_candidates": {
+    "A": 32,
+    "B": 33,
+    "C": 34,
+    "D": 35
+  },
+  "mmlu_max_tokens": 790,
+  "init_kl_at_zero_lora": 0.0,
+  "vram_probe": {
+    "LHN": {
+      "max_seq_len": 611,
+      "loss": 13.672703742980957,
+      "tree_loss": 13.139806747436523,
+      "aux_loss": 2.6644837856292725,
+      "grad_norm": 514.659912109375,
+      "peak_GiB_micro4": 21.183
+    },
+    "LKL": {
+      "max_seq_len": 611,
+      "loss": 13.139806747436523,
+      "tree_loss": 13.139806747436523,
+      "aux_loss": 0.0,
+      "grad_norm": 507.1607971191406,
+      "peak_GiB_micro4": 12.34
+    },
+    "LHN_micro2_peak_GiB": 12.255
+  },
+  "recommended_micro": 2
+}

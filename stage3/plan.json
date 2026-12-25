@@ -1,0 +1,23 @@
+{
+  "boot": "325983c643ecaaf9989fecad1bf86311fefb16a0e2cf199dde9ab8e8d4fbecbd",
+  "micro": 2,
+  "seed101_runs": [
+    "1.7B_LP_L_s101",
+    "1.7B_LRN_L_s101",
+    "1.7B_LHN_L_s101",
+    "1.7B_LKL_L_s101"
+  ],
+  "auto_replicate_seeds": [
+    102,
+    103
+  ],
+  "source_hashes": {
+    "stage3/__init__.py": "02a897ea9d2d32c1cf5323679cf7e39217cfcc2d929d0d4db051ac5483bb0b1a",
+    "stage3/checks_s3.py": "c0d83144b64b4c4e94b327fea58aa722f493ece266c0f4c0d51e3ab6d87a01d4",
+    "stage3/config.py": "510573290ede802f0ed114dd31c6e506859c58a0d5898d2a47a6d3eadd8026eb",
+    "stage3/eval_s3.py": "d73248137e82c675f7f2063d31e8644b32e06503de53ff03ff022ce82753706f",
+    "stage3/supervise_s3.py": "bcff77acbd457e74373ea31891372c7922e474825c782fbf89e6e17b81a9bd54",
+    "stage3/train_s3.py": "551e5c1302925ebe53e41c0302b00b82f6ac04049ac315c6e432ca3ccbb1be6b"
+  },
+  "poweroff_after_verified_archive": true
+}

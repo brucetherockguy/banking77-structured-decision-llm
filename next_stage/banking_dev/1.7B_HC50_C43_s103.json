@@ -1,0 +1,40 @@
+{
+  "run": "1.7B_HC50_C43_s103",
+  "group": "HC50",
+  "book": "C43",
+  "seed": 103,
+  "objective": "Hybrid",
+  "tree_weight": 0.5,
+  "folder": "next_stage/runs",
+  "epoch": 2,
+  "n": 770,
+  "reload_changed": 0,
+  "max_logp_delta": 0.0,
+  "tree_ms_per_sample": 34.755973508218666,
+  "gen_ms_per_sample": 41.28456363430271,
+  "root_nll": 0.14023171365261078,
+  "units_nll": 0.24715663492679596,
+  "root_accuracy": 0.9584415555000305,
+  "dev_selected_macro_f1": 0.9045221307313706,
+  "weights_sha256": "983cbe4c0eb3d0f7c3d7c71a6a7a2869a32feb9154958a9a4e1ec918bbf6a4b8",
+  "tree": {
+    "correct": 697,
+    "accuracy": 0.9051948051948052,
+    "macro_f1": 0.9045221307313703,
+    "invalid": 0,
+    "ece15": 0.024945266931862026
+  },
+  "generation": {
+    "correct": 696,
+    "accuracy": 0.9038961038961039,
+    "macro_f1": 0.9032668279723082,
+    "invalid": 0,
+    "ece15": 0.01615232823814863
+  },
+  "left_only": 2,
+  "right_only": 1,
+  "changes": 4,
+  "recovered_invalid": 0,
+  "delta_macro_f1": 0.0012553027590621602,
+  "sha256": "1ff75f5a668f03a0afa04acd204aa3cf28f8dadab27848ee500497b3c245782f"
+}

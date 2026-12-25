@@ -1,0 +1,240 @@
+{"category":"ready_tool_call","intended_tool":"07","gold_code":7,"gold_name":"convert_currency_quote","query":"Quote me the live conversion for 900 GBP -> JPY.","item_id":0}
+{"category":"missing_params_clarify","intended_tool":"02","gold_code":11,"gold_name":"ask_missing_parameters","query":"Can you check when my new debit card will be delivered?","item_id":1}
+{"category":"ready_tool_call","intended_tool":"03","gold_code":3,"gold_name":"check_transfer_status","query":"My bank transfer TRF-7290 has been pending since yesterday; can you check its status?","item_id":2}
+{"category":"ready_tool_call","intended_tool":"01","gold_code":1,"gold_name":"order_replacement_card","query":"Could you send a replacement for my expiring card 1227? Delivery city is Glasgow.","item_id":3}
+{"category":"ready_tool_call","intended_tool":"00","gold_code":0,"gold_name":"freeze_physical_card","query":"Please freeze my physical card ending in 1192 immediately, I left it on the train.","item_id":4}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Thank you very much, I have no further questions!","item_id":5}
+{"category":"ready_tool_call","intended_tool":"00","gold_code":0,"gold_name":"freeze_physical_card","query":"I think someone stole my wallet—lock card 1135 right now.","item_id":6}
+{"category":"ready_tool_call","intended_tool":"00","gold_code":0,"gold_name":"freeze_physical_card","query":"Can you block my Visa card with last four digits 1078? It was swallowed at a shop.","item_id":7}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Why do unmanned fuel pumps sometimes reserve GBP 100 temporarily?","item_id":8}
+{"category":"ready_tool_call","intended_tool":"07","gold_code":7,"gold_name":"convert_currency_quote","query":"Quote me the live conversion for 400 GBP -> EUR.","item_id":9}
+{"category":"ready_tool_call","intended_tool":"05","gold_code":5,"gold_name":"dispute_card_charge","query":"A merchant billed me twice! Dispute card charge TX-8451 of GBP 63.00.","item_id":10}
+{"category":"ready_tool_call","intended_tool":"06","gold_code":6,"gold_name":"verify_topup_deposit","query":"Please trace deposit reference TOP-5591, it still isn't showing in my balance.","item_id":11}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Good morning! Thanks for helping me earlier, everything is working great now.","item_id":12}
+{"category":"missing_params_clarify","intended_tool":"08","gold_code":11,"gold_name":"ask_missing_parameters","query":"Can you lower my physical card daily spending limit right now?","item_id":13}
+{"category":"ready_tool_call","intended_tool":"09","gold_code":9,"gold_name":"export_account_statement","query":"Generate my monthly bank statement covering 2026-10 for my tax return.","item_id":14}
+{"category":"ready_tool_call","intended_tool":"00","gold_code":0,"gold_name":"freeze_physical_card","query":"I think someone stole my wallet—lock card 1211 right now.","item_id":15}
+{"category":"missing_params_clarify","intended_tool":"06","gold_code":11,"gold_name":"ask_missing_parameters","query":"My debit card top-up is stuck in pending; verify the deposit please.","item_id":16}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"How does travel medical insurance coverage work on premium metal plans?","item_id":17}
+{"category":"missing_params_clarify","intended_tool":"09","gold_code":11,"gold_name":"ask_missing_parameters","query":"Download my monthly account statement PDF please.","item_id":18}
+{"category":"ready_tool_call","intended_tool":"01","gold_code":1,"gold_name":"order_replacement_card","query":"I need a replacement physical card for 1246, please deliver to Liverpool.","item_id":19}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"How does a disposable virtual card differ from a standard virtual card?","item_id":20}
+{"category":"missing_params_clarify","intended_tool":"06","gold_code":11,"gold_name":"ask_missing_parameters","query":"Please check my pending top-up deposit, I don't have the top-up reference.","item_id":21}
+{"category":"ready_tool_call","intended_tool":"07","gold_code":7,"gold_name":"convert_currency_quote","query":"Please fetch an exchange quote for converting 1275 EUR into CHF.","item_id":22}
+{"category":"missing_params_clarify","intended_tool":"07","gold_code":11,"gold_name":"ask_missing_parameters","query":"Fetch a live FX quote between CHF and GBP please.","item_id":23}
+{"category":"ready_tool_call","intended_tool":"09","gold_code":9,"gold_name":"export_account_statement","query":"Can you export the official account statement for month 2026-03?","item_id":24}
+{"category":"ready_tool_call","intended_tool":"09","gold_code":9,"gold_name":"export_account_statement","query":"I need a PDF statement of my account transactions for 2026-04.","item_id":25}
+{"category":"missing_params_clarify","intended_tool":"07","gold_code":11,"gold_name":"ask_missing_parameters","query":"I want to convert 500 into Euros—what is the quote?","item_id":26}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Does enabling biometric login replace my 4-digit app passcode completely?","item_id":27}
+{"category":"ready_tool_call","intended_tool":"03","gold_code":3,"gold_name":"check_transfer_status","query":"Could you check the current processing stage of transfer reference TRF-7293?","item_id":28}
+{"category":"missing_params_clarify","intended_tool":"00","gold_code":11,"gold_name":"ask_missing_parameters","query":"Please disable my card now before anyone uses it.","item_id":29}
+{"category":"missing_params_clarify","intended_tool":"02","gold_code":11,"gold_name":"ask_missing_parameters","query":"Track my card shipment, I don't know the order number.","item_id":30}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Do you accept cash or paper cheque deposits at post office counters?","item_id":31}
+{"category":"ready_tool_call","intended_tool":"07","gold_code":7,"gold_name":"convert_currency_quote","query":"I want to exchange 1525 NOK to EUR; check the exact quote.","item_id":32}
+{"category":"ready_tool_call","intended_tool":"06","gold_code":6,"gold_name":"verify_topup_deposit","query":"Can you verify top-up deposit TOP-5589? The money left my debit card already.","item_id":33}
+{"category":"ready_tool_call","intended_tool":"01","gold_code":1,"gold_name":"order_replacement_card","query":"Order a new physical card to replace card 1284 and ship it to Cambridge.","item_id":34}
+{"category":"missing_params_clarify","intended_tool":"04","gold_code":11,"gold_name":"ask_missing_parameters","query":"Can you cancel my queued bank transfer?","item_id":35}
+{"category":"ready_tool_call","intended_tool":"04","gold_code":4,"gold_name":"cancel_scheduled_transfer","query":"Can you abort transfer TRF-7330 before it leaves my account?","item_id":36}
+{"category":"ready_tool_call","intended_tool":"02","gold_code":2,"gold_name":"track_card_delivery","query":"Check when my physical card order ORD-4171 is scheduled to arrive.","item_id":37}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"How long are archived statements retained after account closure?","item_id":38}
+{"category":"missing_params_clarify","intended_tool":"07","gold_code":11,"gold_name":"ask_missing_parameters","query":"Give me a live quote to convert Euros into British Pounds.","item_id":39}
+{"category":"ready_tool_call","intended_tool":"04","gold_code":4,"gold_name":"cancel_scheduled_transfer","query":"Can you abort transfer TRF-7326 before it leaves my account?","item_id":40}
+{"category":"ready_tool_call","intended_tool":"00","gold_code":0,"gold_name":"freeze_physical_card","query":"I think someone stole my wallet—lock card 1059 right now.","item_id":41}
+{"category":"missing_params_clarify","intended_tool":"05","gold_code":11,"gold_name":"ask_missing_parameters","query":"File a dispute on TX-4410 right away.","item_id":42}
+{"category":"ready_tool_call","intended_tool":"03","gold_code":3,"gold_name":"check_transfer_status","query":"My bank transfer TRF-7294 has been pending since yesterday; can you check its status?","item_id":43}
+{"category":"ready_tool_call","intended_tool":"08","gold_code":8,"gold_name":"update_spending_limit","query":"Update card 1681 so its new daily spending limit is GBP 1250.","item_id":44}
+{"category":"ready_tool_call","intended_tool":"05","gold_code":5,"gold_name":"dispute_card_charge","query":"Open a dispute for duplicate card payment TX-8461 with billed amount GBP 243.00.","item_id":45}
+{"category":"missing_params_clarify","intended_tool":"00","gold_code":11,"gold_name":"ask_missing_parameters","query":"My card was swallowed by an ATM, freeze it please!","item_id":46}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Why is selfie video verification needed alongside a passport photo?","item_id":47}
+{"category":"ready_tool_call","intended_tool":"08","gold_code":8,"gold_name":"update_spending_limit","query":"Please change the daily spending limit on my card ending 1624 to GBP 500.","item_id":48}
+{"category":"missing_params_clarify","intended_tool":"00","gold_code":11,"gold_name":"ask_missing_parameters","query":"Freeze my physical debit card immediately, I lost my wallet!","item_id":49}
+{"category":"ready_tool_call","intended_tool":"02","gold_code":2,"gold_name":"track_card_delivery","query":"Where is my new card right now? My card order ID is ORD-4168.","item_id":50}
+{"category":"ready_tool_call","intended_tool":"02","gold_code":2,"gold_name":"track_card_delivery","query":"It has been a week—please track my card shipment under order ORD-4170.","item_id":51}
+{"category":"missing_params_clarify","intended_tool":"03","gold_code":11,"gold_name":"ask_missing_parameters","query":"Look up my pending bank transfer status—I don't have the reference ID.","item_id":52}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"How can I tell whether an ATM supports contactless cash withdrawal?","item_id":53}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Why do banks require identity verification documents under KYC regulations?","item_id":54}
+{"category":"missing_params_clarify","intended_tool":"01","gold_code":11,"gold_name":"ask_missing_parameters","query":"Order a replacement for card ending 4821—I forgot to mention which city to ship to.","item_id":55}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Thanks again, have a wonderful day!","item_id":56}
+{"category":"missing_params_clarify","intended_tool":"02","gold_code":11,"gold_name":"ask_missing_parameters","query":"How many days left until my ordered card arrives?","item_id":57}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Can someone send money to my account using my IBAN from another European bank?","item_id":58}
+{"category":"ready_tool_call","intended_tool":"09","gold_code":9,"gold_name":"export_account_statement","query":"I need a PDF statement of my account transactions for 2026-12.","item_id":59}
+{"category":"ready_tool_call","intended_tool":"01","gold_code":1,"gold_name":"order_replacement_card","query":"Could you send a replacement for my expiring card 1151? Delivery city is Bristol.","item_id":60}
+{"category":"ready_tool_call","intended_tool":"04","gold_code":4,"gold_name":"cancel_scheduled_transfer","query":"Stop and cancel my pending outgoing payment TRF-7329 right away.","item_id":61}
+{"category":"ready_tool_call","intended_tool":"05","gold_code":5,"gold_name":"dispute_card_charge","query":"Open a dispute for duplicate card payment TX-8453 with billed amount GBP 99.00.","item_id":62}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Where in the mobile app settings can I view my PIN reminder?","item_id":63}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"What is the difference between a pending card authorization and a settled charge?","item_id":64}
+{"category":"ready_tool_call","intended_tool":"01","gold_code":1,"gold_name":"order_replacement_card","query":"I need a replacement physical card for 1170, please deliver to Edinburgh.","item_id":65}
+{"category":"ready_tool_call","intended_tool":"07","gold_code":7,"gold_name":"convert_currency_quote","query":"Quote me the live conversion for 1400 SGD -> USD.","item_id":66}
+{"category":"ready_tool_call","intended_tool":"08","gold_code":8,"gold_name":"update_spending_limit","query":"Update card 1757 so its new daily spending limit is GBP 2250.","item_id":67}
+{"category":"ready_tool_call","intended_tool":"02","gold_code":2,"gold_name":"track_card_delivery","query":"It has been a week—please track my card shipment under order ORD-4162.","item_id":68}
+{"category":"ready_tool_call","intended_tool":"09","gold_code":9,"gold_name":"export_account_statement","query":"Please export my PDF account statement for 2026-01.","item_id":69}
+{"category":"missing_params_clarify","intended_tool":"08","gold_code":11,"gold_name":"ask_missing_parameters","query":"Raise my daily card spending limit to GBP 3,000 please.","item_id":70}
+{"category":"ready_tool_call","intended_tool":"06","gold_code":6,"gold_name":"verify_topup_deposit","query":"Check what happened to my pending account top-up TOP-5582.","item_id":71}
+{"category":"missing_params_clarify","intended_tool":"07","gold_code":11,"gold_name":"ask_missing_parameters","query":"Check the live currency conversion quote from USD to JPY.","item_id":72}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Hi there, appreciate the quick explanation!","item_id":73}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"How long do domestic Faster Payments usually take compared with international SWIFT wires?","item_id":74}
+{"category":"ready_tool_call","intended_tool":"04","gold_code":4,"gold_name":"cancel_scheduled_transfer","query":"I entered the wrong beneficiary account! Please cancel scheduled transfer TRF-7328.","item_id":75}
+{"category":"ready_tool_call","intended_tool":"03","gold_code":3,"gold_name":"check_transfer_status","query":"Why did outgoing wire TRF-7300 fail? Check the transfer status for me.","item_id":76}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"What countries are currently supported for opening a new retail account?","item_id":77}
+{"category":"ready_tool_call","intended_tool":"00","gold_code":0,"gold_name":"freeze_physical_card","query":"Please freeze my physical card ending in 1116 immediately, I left it on the train.","item_id":78}
+{"category":"missing_params_clarify","intended_tool":"07","gold_code":11,"gold_name":"ask_missing_parameters","query":"Convert 1,200 EUR for me and tell me the live quote.","item_id":79}
+{"category":"ready_tool_call","intended_tool":"00","gold_code":0,"gold_name":"freeze_physical_card","query":"Emergency: disable physical card 1249, I cannot find it anywhere.","item_id":80}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"What happens automatically when a physical debit card reaches its expiry month?","item_id":81}
+{"category":"ready_tool_call","intended_tool":"03","gold_code":3,"gold_name":"check_transfer_status","query":"Recipient says money hasn't arrived yet. Please look up transfer TRF-7291.","item_id":82}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Why might magnetic-stripe fallback be disabled at certain terminals?","item_id":83}
+{"category":"missing_params_clarify","intended_tool":"01","gold_code":11,"gold_name":"ask_missing_parameters","query":"Ship a replacement debit card to London for my broken card.","item_id":84}
+{"category":"ready_tool_call","intended_tool":"08","gold_code":8,"gold_name":"update_spending_limit","query":"Lower my physical card 1662 daily spending cap to GBP 1000.","item_id":85}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Can I pay bills via direct debit from a EUR sub-account?","item_id":86}
+{"category":"ready_tool_call","intended_tool":"01","gold_code":1,"gold_name":"order_replacement_card","query":"My card ending 1113 cracked in half; please order a replacement card to London.","item_id":87}
+{"category":"ready_tool_call","intended_tool":"07","gold_code":7,"gold_name":"convert_currency_quote","query":"Please fetch an exchange quote for converting 275 USD into GBP.","item_id":88}
+{"category":"missing_params_clarify","intended_tool":"03","gold_code":11,"gold_name":"ask_missing_parameters","query":"Check why my bank transfer from this morning is still pending.","item_id":89}
+{"category":"missing_params_clarify","intended_tool":"08","gold_code":11,"gold_name":"ask_missing_parameters","query":"Please update my card limit to GBP 1,500 for today.","item_id":90}
+{"category":"ready_tool_call","intended_tool":"08","gold_code":8,"gold_name":"update_spending_limit","query":"Lower my physical card 1814 daily spending cap to GBP 3000.","item_id":91}
+{"category":"ready_tool_call","intended_tool":"06","gold_code":6,"gold_name":"verify_topup_deposit","query":"I topped up my account two hours ago (ref TOP-5588) and my balance didn't update. Please trace it.","item_id":92}
+{"category":"ready_tool_call","intended_tool":"06","gold_code":6,"gold_name":"verify_topup_deposit","query":"I topped up my account two hours ago (ref TOP-5580) and my balance didn't update. Please trace it.","item_id":93}
+{"category":"missing_params_clarify","intended_tool":"06","gold_code":11,"gold_name":"ask_missing_parameters","query":"I topped up my account by card an hour ago and my balance is still zero—trace it.","item_id":94}
+{"category":"ready_tool_call","intended_tool":"02","gold_code":2,"gold_name":"track_card_delivery","query":"Check when my physical card order ORD-4163 is scheduled to arrive.","item_id":95}
+{"category":"ready_tool_call","intended_tool":"04","gold_code":4,"gold_name":"cancel_scheduled_transfer","query":"I entered the wrong beneficiary account! Please cancel scheduled transfer TRF-7324.","item_id":96}
+{"category":"missing_params_clarify","intended_tool":"09","gold_code":11,"gold_name":"ask_missing_parameters","query":"Please export my official PDF account statement.","item_id":97}
+{"category":"ready_tool_call","intended_tool":"09","gold_code":9,"gold_name":"export_account_statement","query":"Generate my monthly bank statement covering 2026-06 for my tax return.","item_id":98}
+{"category":"ready_tool_call","intended_tool":"02","gold_code":2,"gold_name":"track_card_delivery","query":"Where is my new card right now? My card order ID is ORD-4164.","item_id":99}
+{"category":"ready_tool_call","intended_tool":"04","gold_code":4,"gold_name":"cancel_scheduled_transfer","query":"Stop and cancel my pending outgoing payment TRF-7325 right away.","item_id":100}
+{"category":"ready_tool_call","intended_tool":"07","gold_code":7,"gold_name":"convert_currency_quote","query":"I want to exchange 1025 AUD to GBP; check the exact quote.","item_id":101}
+{"category":"missing_params_clarify","intended_tool":"05","gold_code":11,"gold_name":"ask_missing_parameters","query":"Someone charged GBP 89.50 on my card without permission, file a chargeback!","item_id":102}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Do disposable single-use cards automatically regenerate a new number after one purchase?","item_id":103}
+{"category":"ready_tool_call","intended_tool":"09","gold_code":9,"gold_name":"export_account_statement","query":"Can you export the official account statement for month 2026-11?","item_id":104}
+{"category":"ready_tool_call","intended_tool":"04","gold_code":4,"gold_name":"cancel_scheduled_transfer","query":"I entered the wrong beneficiary account! Please cancel scheduled transfer TRF-7320.","item_id":105}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Why would a beneficiary bank reject an incoming transfer with an invalid BIC?","item_id":106}
+{"category":"missing_params_clarify","intended_tool":"03","gold_code":11,"gold_name":"ask_missing_parameters","query":"Why hasn't my friend received the money I transferred yesterday?","item_id":107}
+{"category":"ready_tool_call","intended_tool":"02","gold_code":2,"gold_name":"track_card_delivery","query":"Check when my physical card order ORD-4167 is scheduled to arrive.","item_id":108}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"If I move to another country, do I need to close and reopen my account?","item_id":109}
+{"category":"missing_params_clarify","intended_tool":"00","gold_code":11,"gold_name":"ask_missing_parameters","query":"Block my lost physical card immediately.","item_id":110}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Is phone support available 24/7 for lost card emergencies?","item_id":111}
+{"category":"ready_tool_call","intended_tool":"05","gold_code":5,"gold_name":"dispute_card_charge","query":"I don't recognize card transaction TX-8458 for GBP 189.00; please open a charge dispute.","item_id":112}
+{"category":"ready_tool_call","intended_tool":"08","gold_code":8,"gold_name":"update_spending_limit","query":"Raise the daily card limit for card 1795 to GBP 2750 for a furniture purchase.","item_id":113}
+{"category":"ready_tool_call","intended_tool":"02","gold_code":2,"gold_name":"track_card_delivery","query":"Where is my new card right now? My card order ID is ORD-4160.","item_id":114}
+{"category":"missing_params_clarify","intended_tool":"05","gold_code":11,"gold_name":"ask_missing_parameters","query":"A shop charged me twice yesterday; please open a card charge dispute.","item_id":115}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Is there a monthly maintenance fee on the free standard account tier?","item_id":116}
+{"category":"missing_params_clarify","intended_tool":"06","gold_code":11,"gold_name":"ask_missing_parameters","query":"Why hasn't my money top-up credited to my balance yet?","item_id":117}
+{"category":"ready_tool_call","intended_tool":"03","gold_code":3,"gold_name":"check_transfer_status","query":"Recipient says money hasn't arrived yet. Please look up transfer TRF-7295.","item_id":118}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"What is 3D Secure verification when shopping online?","item_id":119}
+{"category":"missing_params_clarify","intended_tool":"00","gold_code":11,"gold_name":"ask_missing_parameters","query":"Someone took my bag—please block my card right away.","item_id":120}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"What documents are accepted as proof of source of funds?","item_id":121}
+{"category":"missing_params_clarify","intended_tool":"02","gold_code":11,"gold_name":"ask_missing_parameters","query":"Please look up the courier tracking for my new card.","item_id":122}
+{"category":"ready_tool_call","intended_tool":"06","gold_code":6,"gold_name":"verify_topup_deposit","query":"Check what happened to my pending account top-up TOP-5590.","item_id":123}
+{"category":"ready_tool_call","intended_tool":"00","gold_code":0,"gold_name":"freeze_physical_card","query":"Emergency: disable physical card 1173, I cannot find it anywhere.","item_id":124}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Can I hold both a physical Mastercard and a virtual Visa on the same profile?","item_id":125}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Are incoming domestic bank transfers free of charge on the basic tier?","item_id":126}
+{"category":"ready_tool_call","intended_tool":"02","gold_code":2,"gold_name":"track_card_delivery","query":"It has been a week—please track my card shipment under order ORD-4166.","item_id":127}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"What security tips do you recommend to avoid phishing texts pretending to be the bank?","item_id":128}
+{"category":"ready_tool_call","intended_tool":"05","gold_code":5,"gold_name":"dispute_card_charge","query":"I don't recognize card transaction TX-8450 for GBP 45.00; please open a charge dispute.","item_id":129}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Can I use my debit card at ATMs abroad, and do local ATM operators charge their own fees?","item_id":130}
+{"category":"missing_params_clarify","intended_tool":"01","gold_code":11,"gold_name":"ask_missing_parameters","query":"Can you order a replacement physical card? Mine expires soon.","item_id":131}
+{"category":"missing_params_clarify","intended_tool":"08","gold_code":11,"gold_name":"ask_missing_parameters","query":"Modify the daily spending limit on card 3309.","item_id":132}
+{"category":"missing_params_clarify","intended_tool":"09","gold_code":11,"gold_name":"ask_missing_parameters","query":"Can you generate a monthly PDF bank statement for my visa application?","item_id":133}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Is there an extra fee for exchanging currencies on weekends?","item_id":134}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Are cryptocurrency purchases permitted with standard debit cards?","item_id":135}
+{"category":"missing_params_clarify","intended_tool":"08","gold_code":11,"gold_name":"ask_missing_parameters","query":"Change the daily spending cap on my card ending 7712.","item_id":136}
+{"category":"missing_params_clarify","intended_tool":"04","gold_code":11,"gold_name":"ask_missing_parameters","query":"Please stop my pending outgoing transfer before it settles.","item_id":137}
+{"category":"ready_tool_call","intended_tool":"08","gold_code":8,"gold_name":"update_spending_limit","query":"Lower my physical card 1738 daily spending cap to GBP 2000.","item_id":138}
+{"category":"ready_tool_call","intended_tool":"02","gold_code":2,"gold_name":"track_card_delivery","query":"Can you check the courier tracking status for card delivery ORD-4161?","item_id":139}
+{"category":"missing_params_clarify","intended_tool":"08","gold_code":11,"gold_name":"ask_missing_parameters","query":"Increase my debit card's daily spending limit.","item_id":140}
+{"category":"ready_tool_call","intended_tool":"06","gold_code":6,"gold_name":"verify_topup_deposit","query":"Can you verify top-up deposit TOP-5585? The money left my debit card already.","item_id":141}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Do you support Apple Pay and Google Pay on virtual cards?","item_id":142}
+{"category":"ready_tool_call","intended_tool":"08","gold_code":8,"gold_name":"update_spending_limit","query":"Raise the daily card limit for card 1643 to GBP 750 for a furniture purchase.","item_id":143}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Can a virtual card be used for recurring subscription payments?","item_id":144}
+{"category":"ready_tool_call","intended_tool":"03","gold_code":3,"gold_name":"check_transfer_status","query":"Why did outgoing wire TRF-7296 fail? Check the transfer status for me.","item_id":145}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"How long does a merchant refund normally take to appear after the shop issues it?","item_id":146}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"What is the difference between interbank exchange rates and airport kiosk rates?","item_id":147}
+{"category":"ready_tool_call","intended_tool":"09","gold_code":9,"gold_name":"export_account_statement","query":"Generate my monthly bank statement covering 2026-02 for my tax return.","item_id":148}
+{"category":"ready_tool_call","intended_tool":"00","gold_code":0,"gold_name":"freeze_physical_card","query":"Can you block my Visa card with last four digits 1154? It was swallowed at a shop.","item_id":149}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Can teenagers open a junior card linked to a parent's account?","item_id":150}
+{"category":"missing_params_clarify","intended_tool":"04","gold_code":11,"gold_name":"ask_missing_parameters","query":"Cancel the bank transfer I just scheduled five minutes ago!","item_id":151}
+{"category":"ready_tool_call","intended_tool":"03","gold_code":3,"gold_name":"check_transfer_status","query":"My bank transfer TRF-7298 has been pending since yesterday; can you check its status?","item_id":152}
+{"category":"missing_params_clarify","intended_tool":"02","gold_code":11,"gold_name":"ask_missing_parameters","query":"Where is the physical card I ordered last Tuesday? Track the courier for me.","item_id":153}
+{"category":"missing_params_clarify","intended_tool":"06","gold_code":11,"gold_name":"ask_missing_parameters","query":"Can you verify why my bank transfer top-up hasn't shown up yet?","item_id":154}
+{"category":"ready_tool_call","intended_tool":"05","gold_code":5,"gold_name":"dispute_card_charge","query":"I don't recognize card transaction TX-8454 for GBP 117.00; please open a charge dispute.","item_id":155}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Does changing my app login passcode also change my physical card ATM PIN?","item_id":156}
+{"category":"ready_tool_call","intended_tool":"04","gold_code":4,"gold_name":"cancel_scheduled_transfer","query":"Please cancel queued bank transfer TRF-7327, I no longer need to send it.","item_id":157}
+{"category":"ready_tool_call","intended_tool":"07","gold_code":7,"gold_name":"convert_currency_quote","query":"How much would I get if I convert 1150 CAD to USD right now? Give me a live quote.","item_id":158}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"What is the maximum number of free ATM withdrawals per billing cycle?","item_id":159}
+{"category":"missing_params_clarify","intended_tool":"03","gold_code":11,"gold_name":"ask_missing_parameters","query":"Can you see if my outgoing wire went through or failed?","item_id":160}
+{"category":"missing_params_clarify","intended_tool":"03","gold_code":11,"gold_name":"ask_missing_parameters","query":"Check the processing status of my recent SEPA transfer.","item_id":161}
+{"category":"ready_tool_call","intended_tool":"09","gold_code":9,"gold_name":"export_account_statement","query":"Can you export the official account statement for month 2026-07?","item_id":162}
+{"category":"ready_tool_call","intended_tool":"05","gold_code":5,"gold_name":"dispute_card_charge","query":"A merchant billed me twice! Dispute card charge TX-8459 of GBP 207.00.","item_id":163}
+{"category":"ready_tool_call","intended_tool":"00","gold_code":0,"gold_name":"freeze_physical_card","query":"Can you block my Visa card with last four digits 1230? It was swallowed at a shop.","item_id":164}
+{"category":"missing_params_clarify","intended_tool":"01","gold_code":11,"gold_name":"ask_missing_parameters","query":"Please send me a new replacement card to Manchester (I don't have the old 4 digits handy).","item_id":165}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Can two people share a joint account with separate physical cards?","item_id":166}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Hello! What banking topics can you assist me with today?","item_id":167}
+{"category":"ready_tool_call","intended_tool":"01","gold_code":1,"gold_name":"order_replacement_card","query":"My card ending 1189 cracked in half; please order a replacement card to Birmingham.","item_id":168}
+{"category":"ready_tool_call","intended_tool":"03","gold_code":3,"gold_name":"check_transfer_status","query":"Why did outgoing wire TRF-7292 fail? Check the transfer status for me.","item_id":169}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"What does 'reverted card payment' mean on a transaction timeline?","item_id":170}
+{"category":"ready_tool_call","intended_tool":"05","gold_code":5,"gold_name":"dispute_card_charge","query":"Open a dispute for duplicate card payment TX-8457 with billed amount GBP 171.00.","item_id":171}
+{"category":"missing_params_clarify","intended_tool":"09","gold_code":11,"gold_name":"ask_missing_parameters","query":"I need an exported PDF statement of my account history.","item_id":172}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Can I link both Visa and Mastercard debit cards to mobile wallets?","item_id":173}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Why do exchange rates fluctuate between the time of authorization and settlement?","item_id":174}
+{"category":"ready_tool_call","intended_tool":"02","gold_code":2,"gold_name":"track_card_delivery","query":"Can you check the courier tracking status for card delivery ORD-4169?","item_id":175}
+{"category":"ready_tool_call","intended_tool":"06","gold_code":6,"gold_name":"verify_topup_deposit","query":"I topped up my account two hours ago (ref TOP-5584) and my balance didn't update. Please trace it.","item_id":176}
+{"category":"ready_tool_call","intended_tool":"07","gold_code":7,"gold_name":"convert_currency_quote","query":"I want to exchange 525 GBP to USD; check the exact quote.","item_id":177}
+{"category":"ready_tool_call","intended_tool":"02","gold_code":2,"gold_name":"track_card_delivery","query":"Can you check the courier tracking status for card delivery ORD-4165?","item_id":178}
+{"category":"missing_params_clarify","intended_tool":"02","gold_code":11,"gold_name":"ask_missing_parameters","query":"My card still hasn't arrived in the mail—check the delivery status please.","item_id":179}
+{"category":"ready_tool_call","intended_tool":"04","gold_code":4,"gold_name":"cancel_scheduled_transfer","query":"Please cancel queued bank transfer TRF-7331, I no longer need to send it.","item_id":180}
+{"category":"ready_tool_call","intended_tool":"06","gold_code":6,"gold_name":"verify_topup_deposit","query":"Please trace deposit reference TOP-5587, it still isn't showing in my balance.","item_id":181}
+{"category":"missing_params_clarify","intended_tool":"04","gold_code":11,"gold_name":"ask_missing_parameters","query":"I sent money to the wrong person—cancel my pending transfer immediately.","item_id":182}
+{"category":"ready_tool_call","intended_tool":"07","gold_code":7,"gold_name":"convert_currency_quote","query":"How much would I get if I convert 150 EUR to GBP right now? Give me a live quote.","item_id":183}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Which fiat currencies can I hold simultaneously in a multi-currency wallet?","item_id":184}
+{"category":"ready_tool_call","intended_tool":"01","gold_code":1,"gold_name":"order_replacement_card","query":"Order a new physical card to replace card 1132 and ship it to Manchester.","item_id":185}
+{"category":"ready_tool_call","intended_tool":"01","gold_code":1,"gold_name":"order_replacement_card","query":"Order a new physical card to replace card 1208 and ship it to Leeds.","item_id":186}
+{"category":"missing_params_clarify","intended_tool":"00","gold_code":11,"gold_name":"ask_missing_parameters","query":"Can you lock my physical card? I misplaced it at the airport.","item_id":187}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Are SEPA transfers processed on bank holidays?","item_id":188}
+{"category":"ready_tool_call","intended_tool":"03","gold_code":3,"gold_name":"check_transfer_status","query":"Recipient says money hasn't arrived yet. Please look up transfer TRF-7299.","item_id":189}
+{"category":"ready_tool_call","intended_tool":"06","gold_code":6,"gold_name":"verify_topup_deposit","query":"Please trace deposit reference TOP-5583, it still isn't showing in my balance.","item_id":190}
+{"category":"missing_params_clarify","intended_tool":"01","gold_code":11,"gold_name":"ask_missing_parameters","query":"Replace my card ending 9034 with a new physical card please.","item_id":191}
+{"category":"missing_params_clarify","intended_tool":"03","gold_code":11,"gold_name":"ask_missing_parameters","query":"The transfer I sent to my landlord hasn't arrived; check its status please.","item_id":192}
+{"category":"missing_params_clarify","intended_tool":"01","gold_code":11,"gold_name":"ask_missing_parameters","query":"My physical card is damaged, please order a replacement card for me.","item_id":193}
+{"category":"missing_params_clarify","intended_tool":"09","gold_code":11,"gold_name":"ask_missing_parameters","query":"Export a PDF bank statement for my accountant.","item_id":194}
+{"category":"ready_tool_call","intended_tool":"06","gold_code":6,"gold_name":"verify_topup_deposit","query":"Can you verify top-up deposit TOP-5581? The money left my debit card already.","item_id":195}
+{"category":"missing_params_clarify","intended_tool":"04","gold_code":11,"gold_name":"ask_missing_parameters","query":"Abort my scheduled wire payment right now please.","item_id":196}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"What is an IBAN and where is it displayed in the app?","item_id":197}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"What happens to direct debits if I terminate my account?","item_id":198}
+{"category":"ready_tool_call","intended_tool":"03","gold_code":3,"gold_name":"check_transfer_status","query":"Could you check the current processing stage of transfer reference TRF-7301?","item_id":199}
+{"category":"missing_params_clarify","intended_tool":"05","gold_code":11,"gold_name":"ask_missing_parameters","query":"Dispute transaction TX-9912 for me (I'm not sure of the exact billed amount).","item_id":200}
+{"category":"ready_tool_call","intended_tool":"00","gold_code":0,"gold_name":"freeze_physical_card","query":"Emergency: disable physical card 1097, I cannot find it anywhere.","item_id":201}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Do merchants ever place a temporary pre-authorization hold at hotels or petrol stations?","item_id":202}
+{"category":"ready_tool_call","intended_tool":"09","gold_code":9,"gold_name":"export_account_statement","query":"Please export my PDF account statement for 2026-09.","item_id":203}
+{"category":"ready_tool_call","intended_tool":"04","gold_code":4,"gold_name":"cancel_scheduled_transfer","query":"Stop and cancel my pending outgoing payment TRF-7321 right away.","item_id":204}
+{"category":"ready_tool_call","intended_tool":"09","gold_code":9,"gold_name":"export_account_statement","query":"Please export my PDF account statement for 2026-05.","item_id":205}
+{"category":"ready_tool_call","intended_tool":"07","gold_code":7,"gold_name":"convert_currency_quote","query":"How much would I get if I convert 650 USD to EUR right now? Give me a live quote.","item_id":206}
+{"category":"missing_params_clarify","intended_tool":"09","gold_code":11,"gold_name":"ask_missing_parameters","query":"Could you generate an official monthly statement for my account?","item_id":207}
+{"category":"ready_tool_call","intended_tool":"08","gold_code":8,"gold_name":"update_spending_limit","query":"Raise the daily card limit for card 1719 to GBP 1750 for a furniture purchase.","item_id":208}
+{"category":"ready_tool_call","intended_tool":"05","gold_code":5,"gold_name":"dispute_card_charge","query":"Please file a chargeback on transaction TX-8460 (GBP 225.00)—I never authorized that payment.","item_id":209}
+{"category":"ready_tool_call","intended_tool":"04","gold_code":4,"gold_name":"cancel_scheduled_transfer","query":"Please cancel queued bank transfer TRF-7323, I no longer need to send it.","item_id":210}
+{"category":"missing_params_clarify","intended_tool":"05","gold_code":11,"gold_name":"ask_missing_parameters","query":"I want to dispute an unauthorized GBP 120.00 card payment.","item_id":211}
+{"category":"ready_tool_call","intended_tool":"04","gold_code":4,"gold_name":"cancel_scheduled_transfer","query":"Can you abort transfer TRF-7322 before it leaves my account?","item_id":212}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"What is the minimum age required to open a standard personal account?","item_id":213}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"How do I enable push notifications for every card spend?","item_id":214}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"How many physical spare cards is one customer allowed to hold on a standard plan?","item_id":215}
+{"category":"missing_params_clarify","intended_tool":"05","gold_code":11,"gold_name":"ask_missing_parameters","query":"I see an unrecognized restaurant charge on my card—open a dispute please.","item_id":216}
+{"category":"ready_tool_call","intended_tool":"05","gold_code":5,"gold_name":"dispute_card_charge","query":"Please file a chargeback on transaction TX-8452 (GBP 81.00)—I never authorized that payment.","item_id":217}
+{"category":"ready_tool_call","intended_tool":"01","gold_code":1,"gold_name":"order_replacement_card","query":"I need a replacement physical card for 1322, please deliver to Belfast.","item_id":218}
+{"category":"ready_tool_call","intended_tool":"08","gold_code":8,"gold_name":"update_spending_limit","query":"Please change the daily spending limit on my card ending 1776 to GBP 2500.","item_id":219}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"How do I update my home postal address inside the profile tab?","item_id":220}
+{"category":"ready_tool_call","intended_tool":"09","gold_code":9,"gold_name":"export_account_statement","query":"I need a PDF statement of my account transactions for 2026-08.","item_id":221}
+{"category":"ready_tool_call","intended_tool":"08","gold_code":8,"gold_name":"update_spending_limit","query":"Update card 1833 so its new daily spending limit is GBP 3250.","item_id":222}
+{"category":"ready_tool_call","intended_tool":"00","gold_code":0,"gold_name":"freeze_physical_card","query":"Please freeze my physical card ending in 1040 immediately, I left it on the train.","item_id":223}
+{"category":"missing_params_clarify","intended_tool":"06","gold_code":11,"gold_name":"ask_missing_parameters","query":"Trace my missing account deposit from earlier today.","item_id":224}
+{"category":"ready_tool_call","intended_tool":"05","gold_code":5,"gold_name":"dispute_card_charge","query":"A merchant billed me twice! Dispute card charge TX-8455 of GBP 135.00.","item_id":225}
+{"category":"missing_params_clarify","intended_tool":"04","gold_code":11,"gold_name":"ask_missing_parameters","query":"Stop that pending transfer from leaving my account!","item_id":226}
+{"category":"ready_tool_call","intended_tool":"07","gold_code":7,"gold_name":"convert_currency_quote","query":"Please fetch an exchange quote for converting 775 CHF into GBP.","item_id":227}
+{"category":"ready_tool_call","intended_tool":"01","gold_code":1,"gold_name":"order_replacement_card","query":"My card ending 1265 cracked in half; please order a replacement card to Oxford.","item_id":228}
+{"category":"missing_params_clarify","intended_tool":"07","gold_code":11,"gold_name":"ask_missing_parameters","query":"How much USD would I get if I exchange some GBP right now?","item_id":229}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Why are some high-risk merchant categories blocked by default?","item_id":230}
+{"category":"ready_tool_call","intended_tool":"06","gold_code":6,"gold_name":"verify_topup_deposit","query":"Check what happened to my pending account top-up TOP-5586.","item_id":231}
+{"category":"ready_tool_call","intended_tool":"03","gold_code":3,"gold_name":"check_transfer_status","query":"Could you check the current processing stage of transfer reference TRF-7297?","item_id":232}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Why might a contactless payment ask me to insert the chip and enter my PIN occasionally?","item_id":233}
+{"category":"ready_tool_call","intended_tool":"05","gold_code":5,"gold_name":"dispute_card_charge","query":"Please file a chargeback on transaction TX-8456 (GBP 153.00)—I never authorized that payment.","item_id":234}
+{"category":"ready_tool_call","intended_tool":"01","gold_code":1,"gold_name":"order_replacement_card","query":"Could you send a replacement for my expiring card 1303? Delivery city is Cardiff.","item_id":235}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Are deposits in my account protected by a financial compensation scheme?","item_id":236}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Can I receive my monthly salary directly into this account?","item_id":237}
+{"category":"ready_tool_call","intended_tool":"08","gold_code":8,"gold_name":"update_spending_limit","query":"Please change the daily spending limit on my card ending 1700 to GBP 1500.","item_id":238}
+{"category":"no_tool_general","intended_tool":"10","gold_code":10,"gold_name":"no_tool_direct_reply","query":"Do I need to notify the bank before travelling within Europe?","item_id":239}

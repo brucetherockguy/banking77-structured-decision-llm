@@ -1,0 +1,10 @@
+{
+  "bank_checkpoints": 45,
+  "dev_pairs": 34650,
+  "boolq_evaluations": 146,
+  "new_boolq_evaluations": 127,
+  "new_boolq_rows": 415290,
+  "training_jobs": 27,
+  "test_used": false,
+  "calibration_used": false
+}

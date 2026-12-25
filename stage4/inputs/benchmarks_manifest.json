@@ -1,0 +1,87 @@
+{
+  "agent_tools": {
+    "file": "stage4/inputs/agent_tools_240.jsonl",
+    "n": 240,
+    "sha256": "b23105988224cd03ca1abb49589f3a658d91f5ea199515ab4141cb7c9e7366a8",
+    "tools": [
+      {
+        "code": "00",
+        "name": "freeze_physical_card",
+        "description": "Freeze a lost, stolen, or compromised physical card. Required arg: card_last4 (4 digits)."
+      },
+      {
+        "code": "01",
+        "name": "order_replacement_card",
+        "description": "Order a replacement physical card to an address. Required args: card_last4 (4 digits), city."
+      },
+      {
+        "code": "02",
+        "name": "track_card_delivery",
+        "description": "Track courier status of a dispatched card order. Required arg: order_id (ORD-xxxx)."
+      },
+      {
+        "code": "03",
+        "name": "check_transfer_status",
+        "description": "Look up status of a pending or failed transfer. Required arg: transfer_ref (TRF-xxxx)."
+      },
+      {
+        "code": "04",
+        "name": "cancel_scheduled_transfer",
+        "description": "Cancel a scheduled or pending outgoing transfer. Required arg: transfer_ref (TRF-xxxx)."
+      },
+      {
+        "code": "05",
+        "name": "dispute_card_charge",
+        "description": "Open a dispute for an unrecognized or duplicate card charge. Required args: tx_id (TX-xxxx), amount."
+      },
+      {
+        "code": "06",
+        "name": "verify_topup_deposit",
+        "description": "Trace a pending card or bank top-up deposit. Required arg: topup_ref (TOP-xxxx)."
+      },
+      {
+        "code": "07",
+        "name": "convert_currency_quote",
+        "description": "Get a live currency exchange quote. Required args: from_currency, to_currency, amount."
+      },
+      {
+        "code": "08",
+        "name": "update_spending_limit",
+        "description": "Change daily card spending limit. Required args: card_last4 (4 digits), new_limit."
+      },
+      {
+        "code": "09",
+        "name": "export_account_statement",
+        "description": "Export a monthly PDF account statement. Required arg: month (YYYY-MM)."
+      },
+      {
+        "code": "10",
+        "name": "no_tool_direct_reply",
+        "description": "General banking FAQ, fee/policy inquiry, or greeting requiring NO account tool invocation."
+      },
+      {
+        "code": "11",
+        "name": "ask_missing_parameters",
+        "description": "User requests a tool action (00-09) but omitted one or more required arguments; ask for clarification."
+      }
+    ],
+    "counts": {
+      "ready_tool_call": 120,
+      "missing_params_clarify": 60,
+      "no_tool_general": 60
+    }
+  },
+  "rag_sufficiency": {
+    "file": "stage4/inputs/rag_sufficiency_240.jsonl",
+    "n": 240,
+    "sha256": "6a81cbb98ddce6c1155bd577dffa6fb54c33812915143d07d980c76ebcbb3dd7",
+    "supported": 120,
+    "unsupported": 120,
+    "conditions": {
+      "supported_clean": 60,
+      "supported_with_distractor": 60,
+      "unsupported_near_miss": 60,
+      "unsupported_irrelevant": 60
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "1.7B_L_L_s101",
+  "size": "1.7B",
+  "group": "L",
+  "book": "L",
+  "adapter": "runs/1.7B_L_L_s101/best",
+  "merged_lora": false,
+  "protocol": {
+    "batch_size": 1,
+    "warmup": 32,
+    "n_queries": 308,
+    "per_class": 4,
+    "repeats": 3,
+    "total_timed_calls": 924,
+    "includes": [
+      "prompt_format",
+      "tokenize",
+      "h2d_tensor",
+      "gpu_forward",
+      "answer_parse",
+      "cuda_sync"
+    ]
+  },
+  "tree": {
+    "n_calls": 924,
+    "mean_ms": 59.15968546248747,
+    "sd_ms": 7.09114870530734,
+    "p50_ms": 57.46816843748093,
+    "p90_ms": 62.181901186704636,
+    "p95_ms": 81.85943588614464,
+    "p99_ms": 88.53649720549583,
+    "min_ms": 54.125331342220306,
+    "max_ms": 94.47278454899788,
+    "queries_per_sec": 16.903402920120147,
+    "repeat_means_ms": [
+      57.34673508914647,
+      62.446007105921,
+      57.68631419239493
+    ]
+  },
+  "generation": {
+    "n_calls": 924,
+    "mean_ms": 96.28282859115116,
+    "sd_ms": 27.768648612050526,
+    "p50_ms": 86.0975794494152,
+    "p90_ms": 133.23095440864563,
+    "p95_ms": 166.76516085863113,
+    "p99_ms": 177.1935410797596,
+    "min_ms": 78.34259420633316,
+    "max_ms": 269.5198804140091,
+    "queries_per_sec": 10.386067948276965,
+    "repeat_means_ms": [
+      91.13780551819832,
+      105.30265043308208,
+      92.40802982217306
+    ]
+  },
+  "speedup_tree_vs_gen": 1.627507445965092
+}

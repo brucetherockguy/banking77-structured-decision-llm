@@ -1,0 +1,16 @@
+SFT loss 11.817298889160156 grad norm 2.1245710849761963
+Tree loss 4.413686752319336 grad norm 1.3473289012908936
+/root/autodl-tmp/banking77/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:295: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/root/autodl-tmp/banking77/gpu_check.py", line 44, in <module>
+    main(a.parse_args().tokenizer)
+  File "/root/autodl-tmp/banking77/gpu_check.py", line 39, in main
+    torch.testing.assert_close(score,other,atol=1e-5,rtol=1e-5)
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/testing/_comparison.py", line 1631, in assert_close
+    raise error_metas[0].to_error(msg)
+AssertionError: Tensor-likes are not close!
+
+Mismatched elements: 589 / 616 (95.6%)
+Greatest absolute difference: 0.005624294281005859 at index (1, 55) (up to 1e-05 allowed)
+Greatest relative difference: 0.0016683412250131369 at index (1, 55) (up to 1e-05 allowed)

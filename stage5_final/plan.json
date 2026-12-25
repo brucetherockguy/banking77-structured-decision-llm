@@ -1,0 +1,15 @@
+{
+  "boot": "db32cdec691bfeac41a021b3d7a45d718f2a3b9474ce7cb964977d3a622f4676",
+  "stages": [
+    "test_eval_s5",
+    "latency_s5"
+  ],
+  "source_hashes": {
+    "stage5_final/__init__.py": "bcaa5c565fbb775e1acb36548160d3f827500a9e64cb2701b340e9b7059b7fdd",
+    "stage5_final/config_s5.py": "ff3b2c13102ef4989ff72da3f4863fe1b6b7e78df581b591ed0f5e353cb8a7a6",
+    "stage5_final/latency_s5.py": "fcfaedd33b7b33d3e1852597a97d86cfdd16679780a0a6f9e2dabda62dbe8703",
+    "stage5_final/supervise_s5.py": "081b7432508a2416d23a37aff363cf0f085b8124e1bb9da16e1e9fcc3d0a3669",
+    "stage5_final/test_eval_s5.py": "d8ee9c84feb03ad4d8c01319d9fca6eb02f3b8eefd08026de530a0b97e848eb7"
+  },
+  "poweroff_after_verified_archive": true
+}

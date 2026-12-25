@@ -1,0 +1,7 @@
+{
+  "time": "2026-12-25T01:08:11+08:00",
+  "pid": 20652,
+  "phase": "shutdown_requested",
+  "archive_sha256": "8e527bd84bb55918e63feb07b3bdc6e9f69039fb7ff58d0bcbf7bb49c9a0a76d",
+  "training_jobs": 10
+}

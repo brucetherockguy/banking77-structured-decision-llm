@@ -1,0 +1,39 @@
+{
+  "run": "1.7B_D_D43_s103",
+  "group": "D",
+  "seed": 103,
+  "book": "D43",
+  "objective": "Tree",
+  "folder": "runs",
+  "epoch": 2,
+  "n": 770,
+  "reload_changed": 0,
+  "max_logp_delta": 0.0,
+  "tree_ms_per_sample": 34.74730783468717,
+  "gen_ms_per_sample": 54.45212405416873,
+  "root_nll": 0.3266472816467285,
+  "units_nll": 0.07974401116371155,
+  "root_accuracy": 0.9077922105789185,
+  "dev_selected_macro_f1": 0.9014293311174348,
+  "weights_sha256": "5fc5fce4686c73a38abe3eba7bd6cbf901689ce4c926bdf056a48e2a68d4c078",
+  "tree": {
+    "correct": 695,
+    "accuracy": 0.9025974025974026,
+    "macro_f1": 0.9014293311174348,
+    "invalid": 0,
+    "ece15": 0.02723201160113533
+  },
+  "generation": {
+    "correct": 409,
+    "accuracy": 0.5311688311688312,
+    "macro_f1": 0.5897946954961147,
+    "invalid": 319,
+    "ece15": 0.23302287349221334
+  },
+  "left_only": 286,
+  "right_only": 0,
+  "changes": 319,
+  "recovered_invalid": 286,
+  "delta_macro_f1": 0.3116346356213201,
+  "sha256": "59b86c658af4315fa1dc16f472cb94c013721f4e1bb4de963af3169cbbff8b9c"
+}

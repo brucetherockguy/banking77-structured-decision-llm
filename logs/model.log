@@ -1,0 +1,42 @@
+fetch fetchLICENSE  11343config.json
+ 726
+fetchfetch generation_config.json 239
+ merges.txt 1671853
+verified generation_config.json
+fetch model-00001-of-00002.safetensors 3441185608
+verified LICENSE
+fetch model-00002-of-00002.safetensors 622329984
+verified config.json
+fetch model.safetensors.index.json 25605
+verified merges.txt
+fetch tokenizer.json 11422654
+verified model.safetensors.index.json
+fetch tokenizer_config.json 9732
+verified tokenizer_config.json
+fetch vocab.json 2776833
+verified tokenizer.json
+verified vocab.json
+Traceback (most recent call last):
+  File "/root/autodl-tmp/banking77/fetch_model.py", line 31, in <module>
+    list(pool.map(fetch,json.loads(meta.read_text())['Data']['Files']))
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/banking77/fetch_model.py", line 26, in fetch
+    get(f'https://www.modelscope.cn/models/Qwen/{name}/resolve/master/{k}', tmp)
+  File "/root/autodl-tmp/banking77/fetch_model.py", line 10, in get
+    subprocess.run(['curl','-fsSL','--connect-timeout','12','--max-time','900','--retry','3','--retry-all-errors','--output',str(path),url],check=True)
+  File "/root/miniconda3/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['curl', '-fsSL', '--connect-timeout', '12', '--max-time', '900', '--retry', '3', '--retry-all-errors', '--output', 'models/Qwen3-1.7B/model-00001-of-00002.safetensors.part', 'https://www.modelscope.cn/models/Qwen/Qwen3-1.7B/resolve/master/model-00001-of-00002.safetensors']' died with <Signals.SIGTERM: 15>.

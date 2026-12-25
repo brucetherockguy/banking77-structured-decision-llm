@@ -1,0 +1,84 @@
+{"time": "2026-12-24T19:41:34+08:00", "pid": 2723, "phase": "training", "run": "1.7B_LP_L_s101", "group": "LP", "seed": 101, "micro": 2}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 75.63it/s]
+{"time": "2026-12-24T20:02:54+08:00", "pid": 2723, "phase": "verified_run", "run": "1.7B_LP_L_s101", "tree_acc": 0.824675, "tree_macro_f1": 0.817629, "gen_acc": 0.090909}
+{"time": "2026-12-24T20:02:54+08:00", "pid": 2723, "phase": "training", "run": "1.7B_LRN_L_s101", "group": "LRN", "seed": 101, "micro": 2}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 78.16it/s]
+{"time": "2026-12-24T20:35:17+08:00", "pid": 2723, "phase": "verified_run", "run": "1.7B_LRN_L_s101", "tree_acc": 0.898701, "tree_macro_f1": 0.898461, "gen_acc": 0.794805}
+{"time": "2026-12-24T20:35:17+08:00", "pid": 2723, "phase": "training", "run": "1.7B_LHN_L_s101", "group": "LHN", "seed": 101, "micro": 2}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 80.54it/s]
+{"time": "2026-12-24T21:09:16+08:00", "pid": 2723, "phase": "verified_run", "run": "1.7B_LHN_L_s101", "tree_acc": 0.9, "tree_macro_f1": 0.899835, "gen_acc": 0.892208}
+{"time": "2026-12-24T21:09:16+08:00", "pid": 2723, "phase": "training", "run": "1.7B_LKL_L_s101", "group": "LKL", "seed": 101, "micro": 2}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 79.23it/s]
+{"time": "2026-12-24T21:36:30+08:00", "pid": 2723, "phase": "verified_run", "run": "1.7B_LKL_L_s101", "tree_acc": 0.902597, "tree_macro_f1": 0.902304, "gen_acc": 0.811688}
+{"time": "2026-12-24T21:36:30+08:00", "pid": 2723, "phase": "evaluating_seed101"}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 124.96it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 126.61it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 114.76it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 119.23it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 122.30it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 127.17it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 123.35it/s]
+{"time": "2026-12-24T21:42:58+08:00", "pid": 2723, "phase": "scored", "run": "Qwen3-1.7B", "overall_accuracy": 0.544089, "subject_macro_accuracy": 0.55435}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 137.34it/s]
+{"time": "2026-12-24T21:43:13+08:00", "pid": 2723, "phase": "scored", "run": "1.7B_S_L_s101", "overall_accuracy": 0.555846, "subject_macro_accuracy": 0.577434}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 125.50it/s]
+{"time": "2026-12-24T21:43:30+08:00", "pid": 2723, "phase": "scored", "run": "1.7B_L_L_s101", "overall_accuracy": 0.557152, "subject_macro_accuracy": 0.580108}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 126.53it/s]
+{"time": "2026-12-24T21:43:46+08:00", "pid": 2723, "phase": "scored", "run": "1.7B_SR_R17_s101", "overall_accuracy": 0.561724, "subject_macro_accuracy": 0.581416}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 124.64it/s]
+{"time": "2026-12-24T21:44:02+08:00", "pid": 2723, "phase": "scored", "run": "1.7B_LKL_L_s101", "overall_accuracy": 0.568909, "subject_macro_accuracy": 0.590795}
+{"time": "2026-12-24T21:44:02+08:00", "pid": 2723, "phase": "replication_decided", "replicate_groups": ["LRN", "LHN", "LKL"], "extra_runs": 6}
+{"time": "2026-12-24T21:44:02+08:00", "pid": 2723, "phase": "training", "run": "1.7B_LRN_L_s102", "group": "LRN", "seed": 102, "micro": 2}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 79.29it/s]
+{"time": "2026-12-24T22:17:05+08:00", "pid": 2723, "phase": "verified_run", "run": "1.7B_LRN_L_s102", "tree_acc": 0.894805, "tree_macro_f1": 0.894216, "gen_acc": 0.815584}
+{"time": "2026-12-24T22:17:05+08:00", "pid": 2723, "phase": "training", "run": "1.7B_LHN_L_s102", "group": "LHN", "seed": 102, "micro": 2}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 78.11it/s]
+{"time": "2026-12-24T22:50:51+08:00", "pid": 2723, "phase": "verified_run", "run": "1.7B_LHN_L_s102", "tree_acc": 0.890909, "tree_macro_f1": 0.890138, "gen_acc": 0.805195}
+{"time": "2026-12-24T22:50:52+08:00", "pid": 2723, "phase": "training", "run": "1.7B_LKL_L_s102", "group": "LKL", "seed": 102, "micro": 2}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 78.42it/s]
+{"time": "2026-12-24T23:19:27+08:00", "pid": 2723, "phase": "verified_run", "run": "1.7B_LKL_L_s102", "tree_acc": 0.905195, "tree_macro_f1": 0.904951, "gen_acc": 0.444156}
+{"time": "2026-12-24T23:19:27+08:00", "pid": 2723, "phase": "training", "run": "1.7B_LRN_L_s103", "group": "LRN", "seed": 103, "micro": 2}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 81.36it/s]
+{"time": "2026-12-24T23:56:19+08:00", "pid": 2723, "phase": "verified_run", "run": "1.7B_LRN_L_s103", "tree_acc": 0.892208, "tree_macro_f1": 0.89176, "gen_acc": 0.888312}
+{"time": "2026-12-24T23:56:19+08:00", "pid": 2723, "phase": "training", "run": "1.7B_LHN_L_s103", "group": "LHN", "seed": 103, "micro": 2}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 76.98it/s]
+{"time": "2026-12-25T00:33:04+08:00", "pid": 2723, "phase": "verified_run", "run": "1.7B_LHN_L_s103", "tree_acc": 0.896104, "tree_macro_f1": 0.896381, "gen_acc": 0.828571}
+{"time": "2026-12-25T00:33:04+08:00", "pid": 2723, "phase": "training", "run": "1.7B_LKL_L_s103", "group": "LKL", "seed": 103, "micro": 2}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 79.68it/s]
+{"time": "2026-12-25T01:01:48+08:00", "pid": 2723, "phase": "verified_run", "run": "1.7B_LKL_L_s103", "tree_acc": 0.9, "tree_macro_f1": 0.899349, "gen_acc": 0.733766}
+{"time": "2026-12-25T01:01:48+08:00", "pid": 2723, "phase": "finalizing_evaluations", "neg_seeds": [101, 102, 103], "perm_seeds": [101], "kl_seeds": [101, 102, 103]}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 120.65it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 112.36it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 118.22it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 119.20it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 119.52it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 114.09it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 119.66it/s]
+{"time": "2026-12-25T01:05:51+08:00", "pid": 2723, "phase": "scored", "run": "1.7B_L_L_s102", "overall_accuracy": 0.559765, "subject_macro_accuracy": 0.581022}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 120.30it/s]
+{"time": "2026-12-25T01:06:07+08:00", "pid": 2723, "phase": "scored", "run": "1.7B_LKL_L_s102", "overall_accuracy": 0.557152, "subject_macro_accuracy": 0.580181}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 123.92it/s]
+{"time": "2026-12-25T01:06:23+08:00", "pid": 2723, "phase": "scored", "run": "1.7B_L_L_s103", "overall_accuracy": 0.544089, "subject_macro_accuracy": 0.564344}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 124.79it/s]
+{"time": "2026-12-25T01:06:39+08:00", "pid": 2723, "phase": "scored", "run": "1.7B_LKL_L_s103", "overall_accuracy": 0.551274, "subject_macro_accuracy": 0.570882}
+{"time": "2026-12-25T01:06:40+08:00", "pid": 2723, "phase": "archiving", "training_jobs": 10, "dev_readout_rows": 7700, "permutation_models": 2, "new_boolq_models": 10, "mmlu_models": 9, "mmlu_predictions": 13779, "test_used": false, "calibration_used": false}
+{"time": "2026-12-25T01:06:44+08:00", "pid": 2723, "phase": "archive_verified", "status": "archive_verified", "archive": "stage3/BANKING77-Stage3-1.7B.zip", "archive_sha256": "8e527bd84bb55918e63feb07b3bdc6e9f69039fb7ff58d0bcbf7bb49c9a0a76d", "archive_bytes": 718506338, "training_jobs": 10, "dev_readout_rows": 7700, "permutation_models": 2, "new_boolq_models": 10, "mmlu_models": 9, "mmlu_predictions": 13779, "test_used": false, "calibration_used": false}
+{"time": "2026-12-25T01:06:44+08:00", "pid": 2723, "phase": "stopped", "error": "GPU became busy during pre-shutdown grace window"}
+Traceback (most recent call last):
+  File "/root/autodl-tmp/banking77/stage3/supervise_s3.py", line 498, in <module>
+    run_pipeline(a.boot, do_shutdown=a.run_and_shutdown)
+  File "/root/autodl-tmp/banking77/stage3/supervise_s3.py", line 469, in run_pipeline
+    require(not gpu_pids(), 'GPU became busy during pre-shutdown grace window')
+  File "/root/autodl-tmp/banking77/stage3/config.py", line 34, in require
+    raise ValueError(msg)
+ValueError: GPU became busy during pre-shutdown grace window
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/autodl-tmp/banking77/stage3/supervise_s3.py", line 498, in <module>
+    run_pipeline(a.boot, do_shutdown=a.run_and_shutdown)
+  File "/root/autodl-tmp/banking77/stage3/supervise_s3.py", line 469, in run_pipeline
+    require(not gpu_pids(), 'GPU became busy during pre-shutdown grace window')
+  File "/root/autodl-tmp/banking77/stage3/config.py", line 34, in require
+    raise ValueError(msg)
+ValueError: GPU became busy during pre-shutdown grace window

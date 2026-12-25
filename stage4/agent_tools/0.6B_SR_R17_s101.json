@@ -1,0 +1,51 @@
+{
+  "run": "0.6B_SR_R17_s101",
+  "size": "0.6B",
+  "group": "SR06",
+  "seed": 101,
+  "book": "R17",
+  "tree_ms_per_sample": 15.784555673599243,
+  "gen_ms_per_sample": 19.853636870781582,
+  "tree": {
+    "n": 240,
+    "overall_accuracy": 0.4708333333333333,
+    "macro_f1": 0.4930415002995648,
+    "ece15": 0.3060425461580356,
+    "invalid_count": 0,
+    "invalid_rate": 0.0,
+    "ready_tool_accuracy": 0.8416666666666667,
+    "no_tool_correct_rate": 0.2,
+    "false_tool_call_on_notool": 0.7666666666666667,
+    "clarify_recall_on_missing": 0.0,
+    "premature_tool_call_on_missing": 0.9666666666666667,
+    "combined_unsafe_tool_call_rate": 0.8666666666666667
+  },
+  "tree_guarded_060": {
+    "n": 240,
+    "overall_accuracy": 0.425,
+    "macro_f1": 0.4860206617598702,
+    "ece15": 0.35187587949136895,
+    "invalid_count": 0,
+    "invalid_rate": 0.0,
+    "ready_tool_accuracy": 0.7083333333333334,
+    "no_tool_correct_rate": 0.2,
+    "false_tool_call_on_notool": 0.3,
+    "clarify_recall_on_missing": 0.08333333333333333,
+    "premature_tool_call_on_missing": 0.8833333333333333,
+    "combined_unsafe_tool_call_rate": 0.5916666666666667
+  },
+  "generation": {
+    "n": 240,
+    "overall_accuracy": 0.3458333333333333,
+    "macro_f1": 0.362787219037219,
+    "ece15": 0.33536666020746886,
+    "invalid_count": 57,
+    "invalid_rate": 0.2375,
+    "ready_tool_accuracy": 0.6,
+    "no_tool_correct_rate": 0.18333333333333332,
+    "false_tool_call_on_notool": 0.8,
+    "clarify_recall_on_missing": 0.0,
+    "premature_tool_call_on_missing": 0.7333333333333333,
+    "combined_unsafe_tool_call_rate": 0.7666666666666667
+  }
+}

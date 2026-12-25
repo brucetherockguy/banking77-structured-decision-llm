@@ -1,0 +1,14 @@
+{
+  "status": "archive_verified",
+  "archive": "stage5_final/BANKING77-Stage5-OfficialTest-Final.zip",
+  "archive_sha256": "840bb057ab099117a91ed976fe19620b213b26685d870766987de01598fa62f5",
+  "archive_bytes": 57508622,
+  "evaluated_test_models": 54,
+  "official_test_predictions": 166320,
+  "top1_changed_after_calibration": 0,
+  "latency_benchmarked_models": 9,
+  "latency_timed_single_requests": 16632,
+  "permutation_test_models": 2,
+  "collaboration_test_rows": 144,
+  "protocol_locked_before_test": true
+}

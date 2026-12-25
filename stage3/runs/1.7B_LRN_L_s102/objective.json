@@ -1,0 +1,19 @@
+{
+  "design": {
+    "run": "1.7B_LRN_L_s102",
+    "group": "LRN",
+    "seed": 102,
+    "book": "L",
+    "objective": "TreeRandomNeg",
+    "order_perturb": false,
+    "neg_kind": "control",
+    "neg_weight": 0.2,
+    "kl_weight": 0.0
+  },
+  "negative_config": {
+    "kind": "control",
+    "weight": 0.2,
+    "pairs_sha256": "fd7e1b2590eaf848b278c6da7413ec1967acaac5e9b2e6420cd3d43307b76395"
+  },
+  "source_sha256": "551e5c1302925ebe53e41c0302b00b82f6ac04049ac315c6e432ca3ccbb1be6b"
+}

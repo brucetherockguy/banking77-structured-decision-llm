@@ -1,0 +1,52 @@
+{
+  "validation": {
+    "1.7B_B_dev": {
+      "tree": {
+        "correct": 153,
+        "accuracy": 0.1987012987012987,
+        "macro_f1": 0.16250072482305405,
+        "invalid": 0
+      },
+      "raw2": {
+        "correct": 153,
+        "accuracy": 0.1987012987012987,
+        "macro_f1": 0.16250072482305405,
+        "invalid": 0
+      },
+      "tree_minus_raw2": {
+        "left_only": 0,
+        "right_only": 0,
+        "changes": 1,
+        "recovered_invalid": 0,
+        "delta_macro_f1": 0.0
+      },
+      "corrected": {
+        "correct": 153,
+        "accuracy": 0.1987012987012987,
+        "macro_f1": 0.16250072482305405,
+        "invalid": 0
+      },
+      "tree_minus_corrected": {
+        "left_only": 0,
+        "right_only": 0,
+        "changes": 0,
+        "recovered_invalid": 0,
+        "delta_macro_f1": 0.0
+      },
+      "generation": {
+        "correct": 140,
+        "accuracy": 0.18181818181818182,
+        "macro_f1": 0.15297042568481886,
+        "invalid": 45
+      },
+      "tree_minus_generation": {
+        "left_only": 13,
+        "right_only": 0,
+        "changes": 55,
+        "recovered_invalid": 10,
+        "delta_macro_f1": 0.009530299138235193
+      }
+    }
+  },
+  "paired": {}
+}

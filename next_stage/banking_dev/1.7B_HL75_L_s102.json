@@ -1,0 +1,40 @@
+{
+  "run": "1.7B_HL75_L_s102",
+  "group": "HL75",
+  "book": "L",
+  "seed": 102,
+  "objective": "Hybrid",
+  "tree_weight": 0.75,
+  "folder": "next_stage/runs",
+  "epoch": 2,
+  "n": 770,
+  "reload_changed": 0,
+  "max_logp_delta": 0.0,
+  "tree_ms_per_sample": 34.752238832123865,
+  "gen_ms_per_sample": 41.0164704377001,
+  "root_nll": 0.3082013428211212,
+  "units_nll": 0.11835655570030212,
+  "root_accuracy": 0.9103896021842957,
+  "dev_selected_macro_f1": 0.8921808082248476,
+  "weights_sha256": "8148877229dd9cda55d0d5b5717ba131fc554ad8d0b5255f493fe17d5dbc678e",
+  "tree": {
+    "correct": 688,
+    "accuracy": 0.8935064935064935,
+    "macro_f1": 0.8921808082248476,
+    "invalid": 0,
+    "ece15": 0.036431271244179116
+  },
+  "generation": {
+    "correct": 686,
+    "accuracy": 0.8909090909090909,
+    "macro_f1": 0.8894800033850054,
+    "invalid": 0,
+    "ece15": 0.037166011693123065
+  },
+  "left_only": 2,
+  "right_only": 0,
+  "changes": 3,
+  "recovered_invalid": 0,
+  "delta_macro_f1": 0.0027008048398421414,
+  "sha256": "d2fe3b252591cfe8f3a3cf6438808e526da902fe1b0932c962bf420885d6176a"
+}

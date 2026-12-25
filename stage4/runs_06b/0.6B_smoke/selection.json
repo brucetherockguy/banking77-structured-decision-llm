@@ -1,0 +1,5 @@
+{
+  "epoch": 24,
+  "criterion": "fit_acc",
+  "value": 1.0
+}

@@ -1,0 +1,13 @@
+{
+  "status": "archive_verified",
+  "archive": "stage4/BANKING77-Stage4-Scale-Calib-Apps.zip",
+  "archive_sha256": "cfb1d6bde8121cf6545a7f9570352ee979f03f26b2305a913efb439f5ee55469",
+  "archive_bytes": 440134529,
+  "trained_06b_jobs": 9,
+  "calibrated_models": 54,
+  "collaboration_rows": 144,
+  "agent_models": 17,
+  "rag_models": 17,
+  "calibration_used": true,
+  "test_used": false
+}

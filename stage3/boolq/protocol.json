@@ -1,0 +1,19 @@
+{
+  "original": {
+    "proto": "<|im_start|>user\nRead the passage and answer the question. Respond with only Yes or No.\n\nPassage: {passage}\n\nQuestion: {question}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "no": "No",
+    "yes": "Yes",
+    "candidates": [
+      2753,
+      9454
+    ],
+    "longest": 1292,
+    "batches": 80,
+    "n": 3270,
+    "total_tokens": 550483,
+    "tie": "No",
+    "truncated": 0,
+    "batch_token_limit": 8192,
+    "max_batch": 48
+  }
+}

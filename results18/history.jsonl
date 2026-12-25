@@ -1,0 +1,8 @@
+{"time": "2026-12-23T12:49:06+08:00", "phase": "waiting_for_first_five", "pid": 5954}
+{"time": "2026-12-23T13:39:48+08:00", "phase": "checking_first_five"}
+{"time": "2026-12-23T13:39:50+08:00", "phase": "running_remaining_13", "verified": 5}
+{"time": "2026-12-23T18:08:33+08:00", "phase": "checking_all_18"}
+{"time": "2026-12-23T18:08:39+08:00", "phase": "archiving_on_data_disk", "verified": 18}
+{"time": "2026-12-23T18:09:07+08:00", "phase": "archive_verified", "verified": 18, "sha256": "bef1b754e9f6ddedbd9d06644f2fbe049f068c009b948a661ef4a8ed3737a2ca", "bytes": 1359812777}
+{"time": "2026-12-23T18:09:22+08:00", "phase": "shutdown_requested", "verified": 18, "sha256": "bef1b754e9f6ddedbd9d06644f2fbe049f068c009b948a661ef4a8ed3737a2ca"}
+{"time": "2026-12-23T18:09:22+08:00", "phase": "shutdown_command_returned", "verified": 18, "sha256": "bef1b754e9f6ddedbd9d06644f2fbe049f068c009b948a661ef4a8ed3737a2ca"}

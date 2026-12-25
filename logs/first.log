@@ -1,0 +1,17 @@
+{"time": "2026-12-23T11:53:36+08:00", "event": "waiting_for_weights"}
+{"time": "2026-12-23T11:53:51+08:00", "event": "verified", "files": ["config.json", "generation_config.json", "tokenizer.json", "tokenizer_config.json", "vocab.json", "merges.txt", "model.safetensors.index.json", "model-00001-of-00002.safetensors", "model-00002-of-00002.safetensors"]}
+{"time": "2026-12-23T11:53:51+08:00", "event": "starting", "run": "1.7B_smoke", "command": ["/root/autodl-tmp/banking77/.venv/bin/python", "-u", "run.py", "--out", "runs/1.7B_smoke", "--model", "models/Qwen3-1.7B", "--micro", "4", "--eval-batch", "4", "--mode", "smoke"]}
+{"time": "2026-12-23T11:55:03+08:00", "event": "finished", "run": "1.7B_smoke"}
+{"time": "2026-12-23T11:55:03+08:00", "event": "starting", "run": "1.7B_B_dev", "command": ["/root/autodl-tmp/banking77/.venv/bin/python", "-u", "run.py", "--out", "runs/1.7B_B_dev", "--model", "models/Qwen3-1.7B", "--micro", "4", "--eval-batch", "4", "--mode", "base"]}
+{"time": "2026-12-23T11:56:02+08:00", "event": "finished", "run": "1.7B_B_dev"}
+{"time": "2026-12-23T11:56:02+08:00", "event": "starting", "run": "1.7B_S_L_s101", "command": ["/root/autodl-tmp/banking77/.venv/bin/python", "-u", "run.py", "--out", "runs/1.7B_S_L_s101", "--model", "models/Qwen3-1.7B", "--micro", "4", "--eval-batch", "4", "--mode", "train", "--seed", "101", "--objective", "SFT", "--book", "L", "--epochs", "2", "--effective", "32"]}
+{"time": "2026-12-23T12:16:32+08:00", "event": "finished", "run": "1.7B_S_L_s101"}
+{"time": "2026-12-23T12:16:32+08:00", "event": "starting", "run": "1.7B_L_L_s101", "command": ["/root/autodl-tmp/banking77/.venv/bin/python", "-u", "run.py", "--out", "runs/1.7B_L_L_s101", "--model", "models/Qwen3-1.7B", "--micro", "4", "--eval-batch", "4", "--mode", "train", "--seed", "101", "--objective", "Tree", "--book", "L", "--epochs", "2", "--effective", "32"]}
+{"time": "2026-12-23T12:36:56+08:00", "event": "finished", "run": "1.7B_L_L_s101"}
+{"time": "2026-12-23T12:36:56+08:00", "event": "starting", "run": "1.7B_R_R17_s101", "command": ["/root/autodl-tmp/banking77/.venv/bin/python", "-u", "run.py", "--out", "runs/1.7B_R_R17_s101", "--model", "models/Qwen3-1.7B", "--micro", "4", "--eval-batch", "4", "--mode", "train", "--seed", "101", "--objective", "Tree", "--book", "R17", "--epochs", "2", "--effective", "32"]}
+{"time": "2026-12-23T12:58:32+08:00", "event": "finished", "run": "1.7B_R_R17_s101"}
+{"time": "2026-12-23T12:58:32+08:00", "event": "starting", "run": "1.7B_C_C17_s101", "command": ["/root/autodl-tmp/banking77/.venv/bin/python", "-u", "run.py", "--out", "runs/1.7B_C_C17_s101", "--model", "models/Qwen3-1.7B", "--micro", "4", "--eval-batch", "4", "--mode", "train", "--seed", "101", "--objective", "Tree", "--book", "C17", "--epochs", "2", "--effective", "32"]}
+{"time": "2026-12-23T13:18:44+08:00", "event": "finished", "run": "1.7B_C_C17_s101"}
+{"time": "2026-12-23T13:18:44+08:00", "event": "starting", "run": "1.7B_D_D17_s101", "command": ["/root/autodl-tmp/banking77/.venv/bin/python", "-u", "run.py", "--out", "runs/1.7B_D_D17_s101", "--model", "models/Qwen3-1.7B", "--micro", "4", "--eval-batch", "4", "--mode", "train", "--seed", "101", "--objective", "Tree", "--book", "D17", "--epochs", "2", "--effective", "32"]}
+{"time": "2026-12-23T13:39:35+08:00", "event": "finished", "run": "1.7B_D_D17_s101"}
+{"time": "2026-12-23T13:39:35+08:00", "event": "queue_complete", "training_runs": 5}

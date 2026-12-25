@@ -1,0 +1,14 @@
+{
+  "status": "archive_verified",
+  "archive": "stage3/BANKING77-Stage3-1.7B.zip",
+  "archive_sha256": "8e527bd84bb55918e63feb07b3bdc6e9f69039fb7ff58d0bcbf7bb49c9a0a76d",
+  "archive_bytes": 718506338,
+  "training_jobs": 10,
+  "dev_readout_rows": 7700,
+  "permutation_models": 2,
+  "new_boolq_models": 10,
+  "mmlu_models": 9,
+  "mmlu_predictions": 13779,
+  "test_used": false,
+  "calibration_used": false
+}

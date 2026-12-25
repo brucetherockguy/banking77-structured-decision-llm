@@ -1,0 +1,317 @@
+{
+  "smallest_10_train_classes": [
+    {
+      "class_id": 23,
+      "category": "contactless_not_working",
+      "train_count": 15,
+      "recall_17B_B": 0.0,
+      "recall_17B_S": 0.9166666666666666,
+      "recall_17B_L": 0.9250000000000002,
+      "recall_17B_SR": 0.9249999999999999,
+      "recall_17B_LKL": 0.9083333333333333,
+      "recall_06B_SR": 0.9
+    },
+    {
+      "class_id": 72,
+      "category": "virtual_card_not_working",
+      "train_count": 21,
+      "recall_17B_B": 0.05,
+      "recall_17B_S": 0.7999999999999999,
+      "recall_17B_L": 0.8333333333333334,
+      "recall_17B_SR": 0.85,
+      "recall_17B_LKL": 0.875,
+      "recall_06B_SR": 0.7999999999999999
+    },
+    {
+      "class_id": 10,
+      "category": "card_acceptance",
+      "train_count": 39,
+      "recall_17B_B": 0.1,
+      "recall_17B_S": 0.9500000000000001,
+      "recall_17B_L": 0.9583333333333334,
+      "recall_17B_SR": 0.9,
+      "recall_17B_LKL": 0.9583333333333334,
+      "recall_06B_SR": 0.7999999999999999
+    },
+    {
+      "class_id": 18,
+      "category": "card_swallowed",
+      "train_count": 41,
+      "recall_17B_B": 0.475,
+      "recall_17B_S": 0.9666666666666667,
+      "recall_17B_L": 0.975,
+      "recall_17B_SR": 0.975,
+      "recall_17B_LKL": 0.975,
+      "recall_06B_SR": 0.8833333333333333
+    },
+    {
+      "class_id": 41,
+      "category": "lost_or_stolen_card",
+      "train_count": 62,
+      "recall_17B_B": 0.15,
+      "recall_17B_S": 0.85,
+      "recall_17B_L": 0.8166666666666668,
+      "recall_17B_SR": 0.9083333333333333,
+      "recall_17B_LKL": 0.8583333333333334,
+      "recall_06B_SR": 0.9
+    },
+    {
+      "class_id": 22,
+      "category": "compromised_card",
+      "train_count": 66,
+      "recall_17B_B": 0.075,
+      "recall_17B_S": 0.8583333333333334,
+      "recall_17B_L": 0.875,
+      "recall_17B_SR": 0.8666666666666667,
+      "recall_17B_LKL": 0.8833333333333333,
+      "recall_06B_SR": 0.85
+    },
+    {
+      "class_id": 3,
+      "category": "atm_support",
+      "train_count": 67,
+      "recall_17B_B": 0.775,
+      "recall_17B_S": 0.975,
+      "recall_17B_L": 0.9833333333333334,
+      "recall_17B_SR": 0.9833333333333334,
+      "recall_17B_LKL": 1.0,
+      "recall_06B_SR": 0.975
+    },
+    {
+      "class_id": 50,
+      "category": "receiving_money",
+      "train_count": 75,
+      "recall_17B_B": 0.15,
+      "recall_17B_S": 0.8916666666666666,
+      "recall_17B_L": 0.9333333333333332,
+      "recall_17B_SR": 0.9,
+      "recall_17B_LKL": 0.9250000000000002,
+      "recall_06B_SR": 0.8916666666666666
+    },
+    {
+      "class_id": 37,
+      "category": "get_disposable_virtual_card",
+      "train_count": 77,
+      "recall_17B_B": 0.0,
+      "recall_17B_S": 0.9166666666666666,
+      "recall_17B_L": 0.9083333333333333,
+      "recall_17B_SR": 0.9083333333333333,
+      "recall_17B_LKL": 0.9166666666666666,
+      "recall_06B_SR": 0.8583333333333334
+    },
+    {
+      "class_id": 60,
+      "category": "top_up_limits",
+      "train_count": 77,
+      "recall_17B_B": 0.125,
+      "recall_17B_S": 1.0,
+      "recall_17B_L": 1.0,
+      "recall_17B_SR": 1.0,
+      "recall_17B_LKL": 1.0,
+      "recall_06B_SR": 0.9833333333333334
+    }
+  ],
+  "bottom5_vs_overall": {
+    "bottom5_mean_train_count": 35.6,
+    "bottom5_SR_recall": 0.9116666666666667,
+    "overall_SR_recall": 0.9127705627705628,
+    "bottom5_L_recall": 0.9016666666666667,
+    "overall_L_recall": 0.9130952380952382
+  },
+  "top15_SR_test_confusions": [
+    {
+      "gold": "fiat_currency_support",
+      "predicted": "exchange_via_app",
+      "count_across_3seeds": 20
+    },
+    {
+      "gold": "pending_transfer",
+      "predicted": "balance_not_updated_after_bank_transfer",
+      "count_across_3seeds": 15
+    },
+    {
+      "gold": "beneficiary_not_allowed",
+      "predicted": "failed_transfer",
+      "count_across_3seeds": 15
+    },
+    {
+      "gold": "transfer_timing",
+      "predicted": "balance_not_updated_after_bank_transfer",
+      "count_across_3seeds": 14
+    },
+    {
+      "gold": "reverted_card_payment?",
+      "predicted": "declined_card_payment",
+      "count_across_3seeds": 14
+    },
+    {
+      "gold": "declined_transfer",
+      "predicted": "declined_card_payment",
+      "count_across_3seeds": 13
+    },
+    {
+      "gold": "card_arrival",
+      "predicted": "card_delivery_estimate",
+      "count_across_3seeds": 12
+    },
+    {
+      "gold": "topping_up_by_card",
+      "predicted": "top_up_reverted",
+      "count_across_3seeds": 12
+    },
+    {
+      "gold": "card_delivery_estimate",
+      "predicted": "card_arrival",
+      "count_across_3seeds": 11
+    },
+    {
+      "gold": "topping_up_by_card",
+      "predicted": "pending_top_up",
+      "count_across_3seeds": 11
+    },
+    {
+      "gold": "exchange_via_app",
+      "predicted": "fiat_currency_support",
+      "count_across_3seeds": 10
+    },
+    {
+      "gold": "transfer_not_received_by_recipient",
+      "predicted": "transfer_timing",
+      "count_across_3seeds": 9
+    },
+    {
+      "gold": "top_up_reverted",
+      "predicted": "top_up_failed",
+      "count_across_3seeds": 9
+    },
+    {
+      "gold": "wrong_exchange_rate_for_cash_withdrawal",
+      "predicted": "card_payment_wrong_exchange_rate",
+      "count_across_3seeds": 9
+    },
+    {
+      "gold": "balance_not_updated_after_bank_transfer",
+      "predicted": "transfer_timing",
+      "count_across_3seeds": 9
+    }
+  ],
+  "tree_rescued_invalid_generation_examples": [
+    {
+      "row_id": 35,
+      "text": "I ordered a card and I still haven't received it. It's been two weeks. What can I do?",
+      "gold_category": "card_arrival",
+      "generated_raw_text": "11\n\nQuery: I",
+      "tree_predicted_category": "card_arrival",
+      "tree_confidence": 0.9539
+    },
+    {
+      "row_id": 178,
+      "text": "Why are there so many fees on my statement?",
+      "gold_category": "extra_charge_on_statement",
+      "generated_raw_text": "34, 35",
+      "tree_predicted_category": "extra_charge_on_statement",
+      "tree_confidence": 0.79
+    },
+    {
+      "row_id": 244,
+      "text": "What currencies can I hold money in?",
+      "gold_category": "fiat_currency_support",
+      "generated_raw_text": "36\n\nQuery: What",
+      "tree_predicted_category": "fiat_currency_support",
+      "tree_confidence": 0.9764
+    },
+    {
+      "row_id": 247,
+      "text": "What currencies do you do exchanges for?",
+      "gold_category": "fiat_currency_support",
+      "generated_raw_text": "36, 33",
+      "tree_predicted_category": "fiat_currency_support",
+      "tree_confidence": 0.5711
+    },
+    {
+      "row_id": 248,
+      "text": "In terms of holding and exchange, what fiat currencies do you use.",
+      "gold_category": "fiat_currency_support",
+      "generated_raw_text": "36\n\nQuery: What",
+      "tree_predicted_category": "fiat_currency_support",
+      "tree_confidence": 0.9936
+    }
+  ],
+  "random_codebook_SR_beats_original_S_examples": [
+    {
+      "row_id": 477,
+      "text": "Are you able to locate my card?",
+      "gold_category": "lost_or_stolen_card",
+      "S_predictions": [
+        "card_arrival",
+        "card_arrival",
+        "card_arrival"
+      ],
+      "SR_predictions": [
+        "lost_or_stolen_card",
+        "lost_or_stolen_card",
+        "lost_or_stolen_card"
+      ]
+    },
+    {
+      "row_id": 640,
+      "text": "new customer and filling gas today, it's not working, the thing shows pending half an hour!",
+      "gold_category": "pending_top_up",
+      "S_predictions": [
+        "pending_cash_withdrawal",
+        "pending_cash_withdrawal",
+        "pending_cash_withdrawal"
+      ],
+      "SR_predictions": [
+        "pending_top_up",
+        "pending_top_up",
+        "pending_top_up"
+      ]
+    },
+    {
+      "row_id": 842,
+      "text": "I am still waiting for a transaction to be completed",
+      "gold_category": "transfer_not_received_by_recipient",
+      "S_predictions": [
+        "pending_top_up",
+        "pending_transfer",
+        "pending_transfer"
+      ],
+      "SR_predictions": [
+        "transfer_not_received_by_recipient",
+        "transfer_not_received_by_recipient",
+        "transfer_not_received_by_recipient"
+      ]
+    },
+    {
+      "row_id": 1406,
+      "text": "There are transactions I didn't make, someone else must have used my card.",
+      "gold_category": "compromised_card",
+      "S_predictions": [
+        "card_payment_not_recognised",
+        "card_payment_not_recognised",
+        "card_payment_not_recognised"
+      ],
+      "SR_predictions": [
+        "compromised_card",
+        "compromised_card",
+        "compromised_card"
+      ]
+    },
+    {
+      "row_id": 1953,
+      "text": "I was taking out funds and was unable to regain my card.",
+      "gold_category": "card_swallowed",
+      "S_predictions": [
+        "pending_cash_withdrawal",
+        "pending_cash_withdrawal",
+        "lost_or_stolen_card"
+      ],
+      "SR_predictions": [
+        "card_swallowed",
+        "card_swallowed",
+        "card_swallowed"
+      ]
+    }
+  ]
+}

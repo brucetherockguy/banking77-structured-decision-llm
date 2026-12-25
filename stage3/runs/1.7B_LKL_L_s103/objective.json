@@ -1,0 +1,15 @@
+{
+  "design": {
+    "run": "1.7B_LKL_L_s103",
+    "group": "LKL",
+    "seed": 103,
+    "book": "L",
+    "objective": "TreeKL",
+    "order_perturb": false,
+    "neg_kind": null,
+    "neg_weight": 0.0,
+    "kl_weight": 0.1
+  },
+  "negative_config": null,
+  "source_sha256": "551e5c1302925ebe53e41c0302b00b82f6ac04049ac315c6e432ca3ccbb1be6b"
+}

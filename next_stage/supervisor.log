@@ -1,0 +1,53 @@
+{"time": "2026-12-23T23:31:46+08:00", "pid": 1925, "phase": "waiting_for_six_controls"}
+{"time": "2026-12-24T01:00:47+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HL50_L_s101", "finished": 6, "total": 27}
+{"time": "2026-12-24T01:16:52+08:00", "pid": 1925, "phase": "verified_training", "finished": 7, "total": 27, "run": "1.7B_HL50_L_s101", "macro_f1": 0.903874315074543}
+{"time": "2026-12-24T01:16:52+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HC50_C17_s101", "finished": 7, "total": 27}
+{"time": "2026-12-24T01:32:57+08:00", "pid": 1925, "phase": "verified_training", "finished": 8, "total": 27, "run": "1.7B_HC50_C17_s101", "macro_f1": 0.9051144270582135}
+{"time": "2026-12-24T01:32:57+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HL50_L_s102", "finished": 8, "total": 27}
+{"time": "2026-12-24T01:49:01+08:00", "pid": 1925, "phase": "verified_training", "finished": 9, "total": 27, "run": "1.7B_HL50_L_s102", "macro_f1": 0.8968925388740767}
+{"time": "2026-12-24T01:49:01+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HC50_C29_s102", "finished": 9, "total": 27}
+{"time": "2026-12-24T02:05:06+08:00", "pid": 1925, "phase": "verified_training", "finished": 10, "total": 27, "run": "1.7B_HC50_C29_s102", "macro_f1": 0.9049619234951201}
+{"time": "2026-12-24T02:05:06+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HL50_L_s103", "finished": 10, "total": 27}
+{"time": "2026-12-24T02:21:14+08:00", "pid": 1925, "phase": "verified_training", "finished": 11, "total": 27, "run": "1.7B_HL50_L_s103", "macro_f1": 0.8974847681884689}
+{"time": "2026-12-24T02:21:14+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HC50_C43_s103", "finished": 11, "total": 27}
+{"time": "2026-12-24T02:37:20+08:00", "pid": 1925, "phase": "verified_training", "finished": 12, "total": 27, "run": "1.7B_HC50_C43_s103", "macro_f1": 0.9045221307313703}
+{"time": "2026-12-24T02:37:20+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HL25_L_s101", "finished": 12, "total": 27}
+{"time": "2026-12-24T02:53:24+08:00", "pid": 1925, "phase": "verified_training", "finished": 13, "total": 27, "run": "1.7B_HL25_L_s101", "macro_f1": 0.8942297712372516}
+{"time": "2026-12-24T02:53:24+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HC25_C17_s101", "finished": 13, "total": 27}
+{"time": "2026-12-24T03:09:28+08:00", "pid": 1925, "phase": "verified_training", "finished": 14, "total": 27, "run": "1.7B_HC25_C17_s101", "macro_f1": 0.9077639801752221}
+{"time": "2026-12-24T03:09:28+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HL25_L_s102", "finished": 14, "total": 27}
+{"time": "2026-12-24T03:25:30+08:00", "pid": 1925, "phase": "verified_training", "finished": 15, "total": 27, "run": "1.7B_HL25_L_s102", "macro_f1": 0.9030793599786996}
+{"time": "2026-12-24T03:25:30+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HC25_C29_s102", "finished": 15, "total": 27}
+{"time": "2026-12-24T03:41:33+08:00", "pid": 1925, "phase": "verified_training", "finished": 16, "total": 27, "run": "1.7B_HC25_C29_s102", "macro_f1": 0.9087874573397261}
+{"time": "2026-12-24T03:41:33+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HL25_L_s103", "finished": 16, "total": 27}
+{"time": "2026-12-24T03:57:35+08:00", "pid": 1925, "phase": "verified_training", "finished": 17, "total": 27, "run": "1.7B_HL25_L_s103", "macro_f1": 0.894129959161959}
+{"time": "2026-12-24T03:57:35+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HC25_C43_s103", "finished": 17, "total": 27}
+{"time": "2026-12-24T04:13:38+08:00", "pid": 1925, "phase": "verified_training", "finished": 18, "total": 27, "run": "1.7B_HC25_C43_s103", "macro_f1": 0.9058628726626027}
+{"time": "2026-12-24T04:13:38+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HL75_L_s101", "finished": 18, "total": 27}
+{"time": "2026-12-24T04:29:46+08:00", "pid": 1925, "phase": "verified_training", "finished": 19, "total": 27, "run": "1.7B_HL75_L_s101", "macro_f1": 0.909071321476375}
+{"time": "2026-12-24T04:29:46+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HC75_C17_s101", "finished": 19, "total": 27}
+{"time": "2026-12-24T04:45:48+08:00", "pid": 1925, "phase": "verified_training", "finished": 20, "total": 27, "run": "1.7B_HC75_C17_s101", "macro_f1": 0.903893313704461}
+{"time": "2026-12-24T04:45:48+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HL75_L_s102", "finished": 20, "total": 27}
+{"time": "2026-12-24T05:01:53+08:00", "pid": 1925, "phase": "verified_training", "finished": 21, "total": 27, "run": "1.7B_HL75_L_s102", "macro_f1": 0.8921808082248476}
+{"time": "2026-12-24T05:01:53+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HC75_C29_s102", "finished": 21, "total": 27}
+{"time": "2026-12-24T05:17:56+08:00", "pid": 1925, "phase": "verified_training", "finished": 22, "total": 27, "run": "1.7B_HC75_C29_s102", "macro_f1": 0.9010084215996287}
+{"time": "2026-12-24T05:17:56+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HL75_L_s103", "finished": 22, "total": 27}
+{"time": "2026-12-24T05:34:00+08:00", "pid": 1925, "phase": "verified_training", "finished": 23, "total": 27, "run": "1.7B_HL75_L_s103", "macro_f1": 0.9004637730803878}
+{"time": "2026-12-24T05:34:00+08:00", "pid": 1925, "phase": "training", "run": "1.7B_HC75_C43_s103", "finished": 23, "total": 27}
+{"time": "2026-12-24T05:50:06+08:00", "pid": 1925, "phase": "verified_training", "finished": 24, "total": 27, "run": "1.7B_HC75_C43_s103", "macro_f1": 0.9087628123221348}
+{"time": "2026-12-24T05:50:06+08:00", "pid": 1925, "phase": "training", "run": "1.7B_S2_L_s101", "finished": 24, "total": 27}
+{"time": "2026-12-24T06:06:10+08:00", "pid": 1925, "phase": "verified_training", "finished": 25, "total": 27, "run": "1.7B_S2_L_s101", "macro_f1": 0.8956100375484396}
+{"time": "2026-12-24T06:06:10+08:00", "pid": 1925, "phase": "training", "run": "1.7B_S2_L_s102", "finished": 25, "total": 27}
+{"time": "2026-12-24T06:22:12+08:00", "pid": 1925, "phase": "verified_training", "finished": 26, "total": 27, "run": "1.7B_S2_L_s102", "macro_f1": 0.8959170621278839}
+{"time": "2026-12-24T06:22:12+08:00", "pid": 1925, "phase": "training", "run": "1.7B_S2_L_s103", "finished": 26, "total": 27}
+{"time": "2026-12-24T06:38:16+08:00", "pid": 1925, "phase": "verified_training", "finished": 27, "total": 27, "run": "1.7B_S2_L_s103", "macro_f1": 0.8968669931047102}
+{"time": "2026-12-24T06:38:16+08:00", "pid": 1925, "phase": "running_readout"}
+{"time": "2026-12-24T07:26:21+08:00", "pid": 1925, "phase": "finished_readout", "log": "next_stage/logs/readout_1798065496254443527.log"}
+{"time": "2026-12-24T07:26:21+08:00", "pid": 1925, "phase": "running_robust"}
+{"time": "2026-12-24T08:34:28+08:00", "pid": 1925, "phase": "finished_robust", "log": "next_stage/logs/robust_1798068381144071902.log"}
+{"time": "2026-12-24T08:34:28+08:00", "pid": 1925, "phase": "running_report"}
+{"time": "2026-12-24T08:34:43+08:00", "pid": 1925, "phase": "finished_report", "log": "next_stage/logs/report_1798072468210733272.log"}
+{"time": "2026-12-24T08:34:49+08:00", "pid": 1925, "phase": "archiving", "bank_checkpoints": 45, "dev_pairs": 34650, "boolq_evaluations": 146, "new_boolq_evaluations": 127, "new_boolq_rows": 415290, "training_jobs": 27, "test_used": false, "calibration_used": false}
+{"time": "2026-12-24T08:34:58+08:00", "pid": 1925, "phase": "archive_verified", "sha256": "cc5d455124c1f07d9820438915b6f135eefa66754509afeea972e6c731874f50", "bytes": 1943785501}
+{"time": "2026-12-24T08:35:12+08:00", "pid": 1925, "phase": "shutdown_requested", "sha256": "cc5d455124c1f07d9820438915b6f135eefa66754509afeea972e6c731874f50", "bank_checkpoints": 45, "dev_pairs": 34650, "boolq_evaluations": 146, "new_boolq_evaluations": 127, "new_boolq_rows": 415290, "training_jobs": 27, "test_used": false, "calibration_used": false}
+{"time": "2026-12-24T08:35:12+08:00", "pid": 1925, "phase": "shutdown_command_returned", "sha256": "cc5d455124c1f07d9820438915b6f135eefa66754509afeea972e6c731874f50"}

@@ -1,0 +1,50 @@
+[
+  {
+    "stage": "Stage 1 (18x 1.7B LoRA & Dev)",
+    "path": "/root/autodl-tmp/banking77/results18/BANKING77-Qwen3-1.7B-18.zip",
+    "filename": "BANKING77-Qwen3-1.7B-18.zip",
+    "bytes": 1359812777,
+    "size_mb": 1296.82,
+    "sha256": "bef1b754e9f6ddedbd9d06644f2fbe049f068c009b948a661ef4a8ed3737a2ca"
+  },
+  {
+    "stage": "Stage 1 (BoolQ 19-Model Eval)",
+    "path": "/root/autodl-tmp/banking77/boolq/BoolQ-Qwen3-1.7B-19.zip",
+    "filename": "BoolQ-Qwen3-1.7B-19.zip",
+    "bytes": 1057140,
+    "size_mb": 1.01,
+    "sha256": "abf55a1da4a33fd1405be04b5726fdf8920af6c4e0d4f3c6a227e68b48674510"
+  },
+  {
+    "stage": "Stage 2 (27x 1.7B LoRA & 127x BoolQ)",
+    "path": "/root/autodl-tmp/banking77/next_stage/BANKING77-BoolQ-followup.zip",
+    "filename": "BANKING77-BoolQ-followup.zip",
+    "bytes": 1943785501,
+    "size_mb": 1853.74,
+    "sha256": "cc5d455124c1f07d9820438915b6f135eefa66754509afeea972e6c731874f50"
+  },
+  {
+    "stage": "Stage 3 (10x 1.7B LoRA: KL/HardNeg/Order & MMLU)",
+    "path": "/root/autodl-tmp/banking77/stage3/BANKING77-Stage3-1.7B.zip",
+    "filename": "BANKING77-Stage3-1.7B.zip",
+    "bytes": 718506338,
+    "size_mb": 685.22,
+    "sha256": "8e527bd84bb55918e63feb07b3bdc6e9f69039fb7ff58d0bcbf7bb49c9a0a76d"
+  },
+  {
+    "stage": "Stage 4 (9x 0.6B LoRA, 54-Model Calib, Collab, Agent, RAG)",
+    "path": "/root/autodl-tmp/banking77/stage4/BANKING77-Stage4-Scale-Calib-Apps.zip",
+    "filename": "BANKING77-Stage4-Scale-Calib-Apps.zip",
+    "bytes": 440134529,
+    "size_mb": 419.74,
+    "sha256": "cfb1d6bde8121cf6545a7f9570352ee979f03f26b2305a913efb439f5ee55469"
+  },
+  {
+    "stage": "Stage 5 (Official 3,080-Row Test Set & Formal Latency)",
+    "path": "/root/autodl-tmp/banking77/stage5_final/BANKING77-Stage5-OfficialTest-Final.zip",
+    "filename": "BANKING77-Stage5-OfficialTest-Final.zip",
+    "bytes": 57508622,
+    "size_mb": 54.84,
+    "sha256": "840bb057ab099117a91ed976fe19620b213b26685d870766987de01598fa62f5"
+  }
+]

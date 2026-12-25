@@ -1,0 +1,19 @@
+{
+  "dataset": "cais/mmlu",
+  "config": "all",
+  "split": "validation",
+  "source": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/all/validation-00000-of-00001.parquet",
+  "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "parquet_sha256": "66cdf0b090ccb657d18d13cd81e31fdc55c3467da9642ffb178653268a97c8ef",
+  "jsonl_sha256": "6b16bb40f891984040514cfed326624283c4549609fbe5dd20bab2b8fc2eaf0d",
+  "n": 1531,
+  "n_subjects": 57,
+  "answer_counts": {
+    "0": 381,
+    "1": 379,
+    "2": 387,
+    "3": 384
+  },
+  "license": "MIT",
+  "changes": "Exported question, subject, choices, and answer from cais/mmlu all/validation parquet to deterministic JSONL.gz."
+}

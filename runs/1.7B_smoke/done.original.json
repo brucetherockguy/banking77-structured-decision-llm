@@ -1,0 +1,7 @@
+{
+  "best_epoch": 1.0,
+  "best_score": 1.0,
+  "steps": 96,
+  "training_wall_s": 63.93577990401536,
+  "peak_GiB": 11.806313514709473
+}

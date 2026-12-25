@@ -1,0 +1,66 @@
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Collecting transformers==4.57.6
+  Downloading http://mirrors.aliyun.com/pypi/packages/03/b8/e484ef633af3887baeeb4b6ad12743363af7cce68ae51e938e00aaa0529d/transformers-4.57.6-py3-none-any.whl (12.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 452.1 kB/s eta 0:00:00
+Collecting accelerate==1.12.0
+  Downloading http://mirrors.aliyun.com/pypi/packages/9f/d2/c581486aa6c4fbd7394c23c47b83fa1a919d34194e16944241daf9e762dd/accelerate-1.12.0-py3-none-any.whl (380 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 380.9/380.9 kB 462.3 kB/s eta 0:00:00
+Collecting peft==0.18.1
+  Downloading http://mirrors.aliyun.com/pypi/packages/b3/14/b4e3f574acf349ae6f61f9c000a77f97a3b315b4bb6ad03791e79ae4a568/peft-0.18.1-py3-none-any.whl (556 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 557.0/557.0 kB 543.0 kB/s eta 0:00:00
+Requirement already satisfied: filelock in /root/miniconda3/lib/python3.12/site-packages (from transformers==4.57.6) (3.29.4)
+Collecting huggingface-hub<1.0,>=0.34.0 (from transformers==4.57.6)
+  Downloading http://mirrors.aliyun.com/pypi/packages/a8/af/48ac8483240de756d2438c380746e7130d1c6f75802ef22f3c6d49982787/huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 461.2 kB/s eta 0:00:00
+Requirement already satisfied: numpy>=1.17 in /root/miniconda3/lib/python3.12/site-packages (from transformers==4.57.6) (2.4.6)
+Requirement already satisfied: packaging>=20.0 in /root/miniconda3/lib/python3.12/site-packages (from transformers==4.57.6) (23.2)
+Requirement already satisfied: pyyaml>=5.1 in /root/miniconda3/lib/python3.12/site-packages (from transformers==4.57.6) (6.0.3)
+Collecting regex!=2019.12.17 (from transformers==4.57.6)
+  Downloading http://mirrors.aliyun.com/pypi/packages/a9/46/ebf3ddced122a9b687e50e95840e124b164b6481de0c65ca197ae4dc8e69/regex-2026.12.19-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (829 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 829.4/829.4 kB 332.5 kB/s eta 0:00:00
+Requirement already satisfied: requests in /root/miniconda3/lib/python3.12/site-packages (from transformers==4.57.6) (2.31.0)
+Collecting tokenizers<=0.23.0,>=0.22.0 (from transformers==4.57.6)
+  Downloading http://mirrors.aliyun.com/pypi/packages/2e/76/932be4b50ef6ccedf9d3c6639b056a967a86258c6d9200643f01269211ca/tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 232.5 kB/s eta 0:00:00
+Collecting safetensors>=0.4.3 (from transformers==4.57.6)
+  Downloading http://mirrors.aliyun.com/pypi/packages/28/50/f203ff3a3ddfe19308efc83c5a3a29ed02bf786732ec35e68bf9162f3365/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 516.0/516.0 kB 181.6 kB/s eta 0:00:00
+Requirement already satisfied: tqdm>=4.27 in /root/miniconda3/lib/python3.12/site-packages (from transformers==4.57.6) (4.66.2)
+Requirement already satisfied: psutil in /root/miniconda3/lib/python3.12/site-packages (from accelerate==1.12.0) (7.2.2)
+Requirement already satisfied: torch>=2.0.0 in /root/miniconda3/lib/python3.12/site-packages (from accelerate==1.12.0) (2.12.1+cu130)
+Requirement already satisfied: fsspec>=2023.5.0 in /root/miniconda3/lib/python3.12/site-packages (from huggingface-hub<1.0,>=0.34.0->transformers==4.57.6) (2026.6.0)
+Collecting hf-xet<2.0.0,>=1.1.3 (from huggingface-hub<1.0,>=0.34.0->transformers==4.57.6)
+  Downloading http://mirrors.aliyun.com/pypi/packages/5c/10/512cf2d89ed1c9bd559ad6d7c44ef79f956d0ef44cb3817977244c201332/hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 216.7 kB/s eta 0:00:00
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /root/miniconda3/lib/python3.12/site-packages (from huggingface-hub<1.0,>=0.34.0->transformers==4.57.6) (4.15.0)
+Requirement already satisfied: setuptools<82 in /root/miniconda3/lib/python3.12/site-packages (from torch>=2.0.0->accelerate==1.12.0) (69.5.1)
+Requirement already satisfied: sympy>=1.13.3 in /root/miniconda3/lib/python3.12/site-packages (from torch>=2.0.0->accelerate==1.12.0) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in /root/miniconda3/lib/python3.12/site-packages (from torch>=2.0.0->accelerate==1.12.0) (3.6.1)
+Requirement already satisfied: jinja2 in /root/miniconda3/lib/python3.12/site-packages (from torch>=2.0.0->accelerate==1.12.0) (3.1.6)
+Requirement already satisfied: cuda-toolkit==13.0.2 in /root/miniconda3/lib/python3.12/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.0.0->accelerate==1.12.0) (13.0.2)
+Requirement already satisfied: nvidia-cublas<=13.1.1.3,>=13.1.0.3 in /root/miniconda3/lib/python3.12/site-packages (from torch>=2.0.0->accelerate==1.12.0) (13.1.1.3)
+Requirement already satisfied: cuda-bindings<14,>=13.0.3 in /root/miniconda3/lib/python3.12/site-packages (from torch>=2.0.0->accelerate==1.12.0) (13.3.1)
+Requirement already satisfied: nvidia-cudnn-cu13==9.20.0.48 in /root/miniconda3/lib/python3.12/site-packages (from torch>=2.0.0->accelerate==1.12.0) (9.20.0.48)
+Requirement already satisfied: nvidia-cusparselt-cu13==0.8.1 in /root/miniconda3/lib/python3.12/site-packages (from torch>=2.0.0->accelerate==1.12.0) (0.8.1)
+Requirement already satisfied: nvidia-nccl-cu13==2.29.7 in /root/miniconda3/lib/python3.12/site-packages (from torch>=2.0.0->accelerate==1.12.0) (2.29.7)
+Requirement already satisfied: nvidia-nvshmem-cu13==3.4.5 in /root/miniconda3/lib/python3.12/site-packages (from torch>=2.0.0->accelerate==1.12.0) (3.4.5)
+Requirement already satisfied: triton==3.7.1 in /root/miniconda3/lib/python3.12/site-packages (from torch>=2.0.0->accelerate==1.12.0) (3.7.1)
+Requirement already satisfied: nvidia-cuda-runtime==13.0.96.* in /root/miniconda3/lib/python3.12/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.0.0->accelerate==1.12.0) (13.0.96)
+Requirement already satisfied: nvidia-cufft==12.0.0.61.* in /root/miniconda3/lib/python3.12/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.0.0->accelerate==1.12.0) (12.0.0.61)
+Requirement already satisfied: nvidia-cufile==1.15.1.6.* in /root/miniconda3/lib/python3.12/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.0.0->accelerate==1.12.0) (1.15.1.6)
+Requirement already satisfied: nvidia-cuda-cupti==13.0.85.* in /root/miniconda3/lib/python3.12/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.0.0->accelerate==1.12.0) (13.0.85)
+Requirement already satisfied: nvidia-curand==10.4.0.35.* in /root/miniconda3/lib/python3.12/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.0.0->accelerate==1.12.0) (10.4.0.35)
+Requirement already satisfied: nvidia-cusolver==12.0.4.66.* in /root/miniconda3/lib/python3.12/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.0.0->accelerate==1.12.0) (12.0.4.66)
+Requirement already satisfied: nvidia-cusparse==12.6.3.3.* in /root/miniconda3/lib/python3.12/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.0.0->accelerate==1.12.0) (12.6.3.3)
+Requirement already satisfied: nvidia-nvjitlink==13.0.88.* in /root/miniconda3/lib/python3.12/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.0.0->accelerate==1.12.0) (13.0.88)
+Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88.* in /root/miniconda3/lib/python3.12/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.0.0->accelerate==1.12.0) (13.0.88)
+Requirement already satisfied: nvidia-nvtx==13.0.85.* in /root/miniconda3/lib/python3.12/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.0.0->accelerate==1.12.0) (13.0.85)
+Requirement already satisfied: charset-normalizer<4,>=2 in /root/miniconda3/lib/python3.12/site-packages (from requests->transformers==4.57.6) (2.0.4)
+Requirement already satisfied: idna<4,>=2.5 in /root/miniconda3/lib/python3.12/site-packages (from requests->transformers==4.57.6) (3.7)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /root/miniconda3/lib/python3.12/site-packages (from requests->transformers==4.57.6) (2.1.0)
+Requirement already satisfied: certifi>=2017.4.17 in /root/miniconda3/lib/python3.12/site-packages (from requests->transformers==4.57.6) (2024.2.2)
+Requirement already satisfied: cuda-pathfinder>=1.4.2 in /root/miniconda3/lib/python3.12/site-packages (from cuda-bindings<14,>=13.0.3->torch>=2.0.0->accelerate==1.12.0) (1.5.5)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /root/miniconda3/lib/python3.12/site-packages (from sympy>=1.13.3->torch>=2.0.0->accelerate==1.12.0) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /root/miniconda3/lib/python3.12/site-packages (from jinja2->torch>=2.0.0->accelerate==1.12.0) (3.0.3)
+Installing collected packages: safetensors, regex, hf-xet, huggingface-hub, tokenizers, transformers, accelerate, peft
+Successfully installed accelerate-1.12.0 hf-xet-1.8.2 huggingface-hub-0.36.2 peft-0.18.1 regex-2026.12.19 safetensors-0.8.0 tokenizers-0.22.2 transformers-4.57.6

@@ -1,0 +1,60 @@
+{"time": "2026-12-25T10:43:49+08:00", "pid": 1875, "phase": "running_scale06b", "log": "stage4/logs/scale06b_1798166629.log"}
+{"time": "2026-12-25T10:43:53+08:00", "pid": 1883, "phase": "smoke"}
+{"time": "2026-12-25T10:44:40+08:00", "pid": 1883, "phase": "base_dev"}
+{"time": "2026-12-25T10:45:23+08:00", "pid": 1883, "phase": "training", "run": "0.6B_S_L_s101", "index": 1, "total": 9}
+{"time": "2026-12-25T10:59:21+08:00", "pid": 1883, "phase": "verified_run", "run": "0.6B_S_L_s101", "index": 1, "tree_acc": 0.885714, "macro_f1": 0.885361}
+{"time": "2026-12-25T10:59:21+08:00", "pid": 1883, "phase": "training", "run": "0.6B_L_L_s101", "index": 2, "total": 9}
+{"time": "2026-12-25T11:12:06+08:00", "pid": 1883, "phase": "verified_run", "run": "0.6B_L_L_s101", "index": 2, "tree_acc": 0.884416, "macro_f1": 0.883815}
+{"time": "2026-12-25T11:12:06+08:00", "pid": 1883, "phase": "training", "run": "0.6B_SR_R17_s101", "index": 3, "total": 9}
+{"time": "2026-12-25T11:24:47+08:00", "pid": 1883, "phase": "verified_run", "run": "0.6B_SR_R17_s101", "index": 3, "tree_acc": 0.890909, "macro_f1": 0.890842}
+{"time": "2026-12-25T11:24:47+08:00", "pid": 1883, "phase": "training", "run": "0.6B_S_L_s102", "index": 4, "total": 9}
+{"time": "2026-12-25T11:37:17+08:00", "pid": 1883, "phase": "verified_run", "run": "0.6B_S_L_s102", "index": 4, "tree_acc": 0.887013, "macro_f1": 0.886702}
+{"time": "2026-12-25T11:37:17+08:00", "pid": 1883, "phase": "training", "run": "0.6B_L_L_s102", "index": 5, "total": 9}
+{"time": "2026-12-25T11:49:55+08:00", "pid": 1883, "phase": "verified_run", "run": "0.6B_L_L_s102", "index": 5, "tree_acc": 0.898701, "macro_f1": 0.898199}
+{"time": "2026-12-25T11:49:55+08:00", "pid": 1883, "phase": "training", "run": "0.6B_SR_R29_s102", "index": 6, "total": 9}
+{"time": "2026-12-25T12:02:15+08:00", "pid": 1883, "phase": "verified_run", "run": "0.6B_SR_R29_s102", "index": 6, "tree_acc": 0.881818, "macro_f1": 0.880946}
+{"time": "2026-12-25T12:02:15+08:00", "pid": 1883, "phase": "training", "run": "0.6B_S_L_s103", "index": 7, "total": 9}
+{"time": "2026-12-25T12:14:33+08:00", "pid": 1883, "phase": "verified_run", "run": "0.6B_S_L_s103", "index": 7, "tree_acc": 0.894805, "macro_f1": 0.894761}
+{"time": "2026-12-25T12:14:33+08:00", "pid": 1883, "phase": "training", "run": "0.6B_L_L_s103", "index": 8, "total": 9}
+{"time": "2026-12-25T12:27:07+08:00", "pid": 1883, "phase": "verified_run", "run": "0.6B_L_L_s103", "index": 8, "tree_acc": 0.884416, "macro_f1": 0.884172}
+{"time": "2026-12-25T12:27:07+08:00", "pid": 1883, "phase": "training", "run": "0.6B_SR_R43_s103", "index": 9, "total": 9}
+{"time": "2026-12-25T12:38:51+08:00", "pid": 1883, "phase": "verified_run", "run": "0.6B_SR_R43_s103", "index": 9, "tree_acc": 0.877922, "macro_f1": 0.877072}
+{"time": "2026-12-25T12:38:51+08:00", "pid": 1883, "phase": "transfer_eval"}
+{"time": "2026-12-25T12:42:41+08:00", "pid": 1883, "phase": "complete", "trained": 9}
+{"time": "2026-12-25T12:42:42+08:00", "pid": 1875, "phase": "finished_scale06b", "log": "stage4/logs/scale06b_1798166629.log"}
+{"time": "2026-12-25T12:42:42+08:00", "pid": 1875, "phase": "running_calibrate", "log": "stage4/logs/calibrate_1798173762.log"}
+{"time": "2026-12-25T12:48:09+08:00", "pid": 16205, "phase": "progress", "done": 10, "total": 54, "last_run": "1.7B_R_R43_s103", "T": 1.1163, "dev_ece_before": 0.0239, "dev_ece_after": 0.0186}
+{"time": "2026-12-25T12:53:48+08:00", "pid": 16205, "phase": "progress", "done": 20, "total": 54, "last_run": "1.7B_SR_R17_s101", "T": 1.1499, "dev_ece_before": 0.0291, "dev_ece_after": 0.0323}
+{"time": "2026-12-25T12:59:17+08:00", "pid": 16205, "phase": "progress", "done": 30, "total": 54, "last_run": "1.7B_HC25_C29_s102", "T": 1.1115, "dev_ece_before": 0.0184, "dev_ece_after": 0.0167}
+{"time": "2026-12-25T13:04:41+08:00", "pid": 16205, "phase": "progress", "done": 40, "total": 54, "last_run": "1.7B_LHN_L_s103", "T": 1.0917, "dev_ece_before": 0.0217, "dev_ece_after": 0.0256}
+{"time": "2026-12-25T13:09:02+08:00", "pid": 16205, "phase": "progress", "done": 50, "total": 54, "last_run": "0.6B_L_L_s102", "T": 1.1177, "dev_ece_before": 0.0244, "dev_ece_after": 0.0242}
+{"time": "2026-12-25T13:10:32+08:00", "pid": 16205, "phase": "progress", "done": 54, "total": 54, "last_run": "0.6B_SR_R43_s103", "T": 1.0657, "dev_ece_before": 0.0205, "dev_ece_after": 0.0229}
+{"time": "2026-12-25T13:10:32+08:00", "pid": 16205, "phase": "complete", "n_models": 54}
+{"time": "2026-12-25T13:10:33+08:00", "pid": 1875, "phase": "finished_calibrate", "log": "stage4/logs/calibrate_1798173762.log"}
+{"time": "2026-12-25T13:10:33+08:00", "pid": 1875, "phase": "running_collaborate", "log": "stage4/logs/collaborate_1798175433.log"}
+{"time": "2026-12-25T13:11:45+08:00", "pid": 17062, "phase": "complete", "rows": 144, "groups": 48, "t_06b_ms": 80.72, "t_17b_ms": 70.02}
+{"time": "2026-12-25T13:11:46+08:00", "pid": 1875, "phase": "finished_collaborate", "log": "stage4/logs/collaborate_1798175433.log"}
+{"time": "2026-12-25T13:11:46+08:00", "pid": 1875, "phase": "running_apps_eval", "log": "stage4/logs/apps_eval_1798175506.log"}
+{"time": "2026-12-25T13:12:14+08:00", "pid": 17256, "phase": "scored", "index": 1, "total": 17, "run": "Qwen3-1.7B", "agent_tree_acc": 0.6542, "agent_gen_acc": 0.6417, "rag_2stage_acc": 0.9542, "rag_direct_acc": 0.5}
+{"time": "2026-12-25T13:12:47+08:00", "pid": 17256, "phase": "scored", "index": 2, "total": 17, "run": "1.7B_S_L_s101", "agent_tree_acc": 0.5917, "agent_gen_acc": 0.5917, "rag_2stage_acc": 0.95, "rag_direct_acc": 0.5}
+{"time": "2026-12-25T13:13:21+08:00", "pid": 17256, "phase": "scored", "index": 3, "total": 17, "run": "1.7B_L_L_s101", "agent_tree_acc": 0.5917, "agent_gen_acc": 0.5667, "rag_2stage_acc": 0.9458, "rag_direct_acc": 0.4958}
+{"time": "2026-12-25T13:13:50+08:00", "pid": 17256, "phase": "scored", "index": 4, "total": 17, "run": "1.7B_SR_R17_s101", "agent_tree_acc": 0.6208, "agent_gen_acc": 0.5542, "rag_2stage_acc": 0.9625, "rag_direct_acc": 0.5}
+{"time": "2026-12-25T13:14:24+08:00", "pid": 17256, "phase": "scored", "index": 5, "total": 17, "run": "1.7B_LKL_L_s101", "agent_tree_acc": 0.6167, "agent_gen_acc": 0.5958, "rag_2stage_acc": 0.9625, "rag_direct_acc": 0.5}
+{"time": "2026-12-25T13:15:00+08:00", "pid": 17256, "phase": "scored", "index": 6, "total": 17, "run": "1.7B_S_L_s102", "agent_tree_acc": 0.6083, "agent_gen_acc": 0.5792, "rag_2stage_acc": 0.9542, "rag_direct_acc": 0.5}
+{"time": "2026-12-25T13:15:36+08:00", "pid": 17256, "phase": "scored", "index": 7, "total": 17, "run": "1.7B_L_L_s102", "agent_tree_acc": 0.6208, "agent_gen_acc": 0.6125, "rag_2stage_acc": 0.9625, "rag_direct_acc": 0.4958}
+{"time": "2026-12-25T13:16:06+08:00", "pid": 17256, "phase": "scored", "index": 8, "total": 17, "run": "1.7B_SR_R29_s102", "agent_tree_acc": 0.7125, "agent_gen_acc": 0.6042, "rag_2stage_acc": 0.925, "rag_direct_acc": 0.5}
+{"time": "2026-12-25T13:16:44+08:00", "pid": 17256, "phase": "scored", "index": 9, "total": 17, "run": "1.7B_LKL_L_s102", "agent_tree_acc": 0.6083, "agent_gen_acc": 0.2917, "rag_2stage_acc": 0.9708, "rag_direct_acc": 0.5}
+{"time": "2026-12-25T13:17:16+08:00", "pid": 17256, "phase": "scored", "index": 10, "total": 17, "run": "1.7B_S_L_s103", "agent_tree_acc": 0.6208, "agent_gen_acc": 0.5917, "rag_2stage_acc": 0.9417, "rag_direct_acc": 0.5}
+{"time": "2026-12-25T13:17:51+08:00", "pid": 17256, "phase": "scored", "index": 11, "total": 17, "run": "1.7B_L_L_s103", "agent_tree_acc": 0.6542, "agent_gen_acc": 0.6208, "rag_2stage_acc": 0.9625, "rag_direct_acc": 0.5}
+{"time": "2026-12-25T13:18:21+08:00", "pid": 17256, "phase": "scored", "index": 12, "total": 17, "run": "1.7B_SR_R43_s103", "agent_tree_acc": 0.6083, "agent_gen_acc": 0.5458, "rag_2stage_acc": 0.9542, "rag_direct_acc": 0.4958}
+{"time": "2026-12-25T13:18:56+08:00", "pid": 17256, "phase": "scored", "index": 13, "total": 17, "run": "1.7B_LKL_L_s103", "agent_tree_acc": 0.6625, "agent_gen_acc": 0.4167, "rag_2stage_acc": 0.9333, "rag_direct_acc": 0.5}
+{"time": "2026-12-25T13:19:09+08:00", "pid": 17256, "phase": "scored", "index": 14, "total": 17, "run": "Qwen3-0.6B", "agent_tree_acc": 0.6167, "agent_gen_acc": 0.6, "rag_2stage_acc": 0.9042, "rag_direct_acc": 0.4375}
+{"time": "2026-12-25T13:19:26+08:00", "pid": 17256, "phase": "scored", "index": 15, "total": 17, "run": "0.6B_SR_R17_s101", "agent_tree_acc": 0.4708, "agent_gen_acc": 0.3458, "rag_2stage_acc": 0.8333, "rag_direct_acc": 0.4667}
+{"time": "2026-12-25T13:19:45+08:00", "pid": 17256, "phase": "scored", "index": 16, "total": 17, "run": "0.6B_SR_R29_s102", "agent_tree_acc": 0.5292, "agent_gen_acc": 0.275, "rag_2stage_acc": 0.8667, "rag_direct_acc": 0.4667}
+{"time": "2026-12-25T13:20:05+08:00", "pid": 17256, "phase": "scored", "index": 17, "total": 17, "run": "0.6B_SR_R43_s103", "agent_tree_acc": 0.5167, "agent_gen_acc": 0.3958, "rag_2stage_acc": 0.7125, "rag_direct_acc": 0.4417}
+{"time": "2026-12-25T13:20:05+08:00", "pid": 17256, "phase": "complete", "models": 17}
+{"time": "2026-12-25T13:20:06+08:00", "pid": 1875, "phase": "finished_apps_eval", "log": "stage4/logs/apps_eval_1798175506.log"}
+{"time": "2026-12-25T13:20:06+08:00", "pid": 1875, "phase": "building_reports"}
+{"time": "2026-12-25T13:20:12+08:00", "pid": 1875, "phase": "archiving", "trained_06b_jobs": 9, "calibrated_models": 54, "collaboration_rows": 144, "agent_models": 17, "rag_models": 17, "calibration_used": true, "test_used": false}
+{"time": "2026-12-25T13:20:21+08:00", "pid": 1875, "phase": "archive_verified", "status": "archive_verified", "archive": "stage4/BANKING77-Stage4-Scale-Calib-Apps.zip", "archive_sha256": "cfb1d6bde8121cf6545a7f9570352ee979f03f26b2305a913efb439f5ee55469", "archive_bytes": 440134529, "trained_06b_jobs": 9, "calibrated_models": 54, "collaboration_rows": 144, "agent_models": 17, "rag_models": 17, "calibration_used": true, "test_used": false}
+{"time": "2026-12-25T13:21:08+08:00", "pid": 1875, "phase": "shutdown_requested", "archive_sha256": "cfb1d6bde8121cf6545a7f9570352ee979f03f26b2305a913efb439f5ee55469", "trained_06b_jobs": 9, "calibrated_models": 54, "collaboration_rows": 144, "agent_models": 17, "rag_models": 17, "calibration_used": true, "test_used": false}

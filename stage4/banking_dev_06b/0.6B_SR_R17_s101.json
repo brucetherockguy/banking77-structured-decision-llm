@@ -1,0 +1,42 @@
+{
+  "run": "0.6B_SR_R17_s101",
+  "size": "0.6B",
+  "model": "models/Qwen3-0.6B",
+  "group": "SR",
+  "seed": 101,
+  "book": "R17",
+  "objective": "SFT",
+  "folder": "stage4/runs_06b",
+  "epoch": 2,
+  "n": 770,
+  "reload_changed": 0,
+  "max_logp_delta": 0.0,
+  "tree_ms_per_sample": 24.01814277876507,
+  "gen_ms_per_sample": 31.302799686015426,
+  "root_nll": 0.33412039279937744,
+  "units_nll": 0.09282752871513367,
+  "root_accuracy": 0.8987013101577759,
+  "tree_nll": 0.4269479215145111,
+  "dev_selected_macro_f1": 0.8908421302972841,
+  "weights_sha256": "07e92b8d9c08ae79cb000ee01d0ef996f7ba5438a7b6766523a1d7f5f2e60317",
+  "sha256": "6815f8a36a09044ad7295a986c0ca3e1d369808c927e3213c131057d3a5e6d38",
+  "tree": {
+    "correct": 686,
+    "accuracy": 0.8909090909090909,
+    "macro_f1": 0.8908421302972841,
+    "invalid": 0,
+    "ece15": 0.023858571458946574
+  },
+  "generation": {
+    "correct": 686,
+    "accuracy": 0.8909090909090909,
+    "macro_f1": 0.890845385187757,
+    "invalid": 0,
+    "ece15": 0.02409604854139211
+  },
+  "left_only": 0,
+  "right_only": 0,
+  "changes": 1,
+  "recovered_invalid": 0,
+  "delta_macro_f1": -3.254890472925709e-06
+}

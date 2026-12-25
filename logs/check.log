@@ -1,0 +1,4 @@
+Reference, normalization, gradients and metrics OK
+Tiny Qwen3 cache vs 8 branches, both objectives and backward OK
+Ten mappings checked; train 8463 tokens 4500849 longest 614
+CHECK_OK

@@ -1,0 +1,9 @@
+{"time": "2026-12-23T19:27:31+08:00", "stage": "waiting_for_inference", "pid": 3035}
+{"time": "2026-12-23T19:32:13+08:00", "stage": "stopped", "reason": "evaluation failed"}
+{"time": "2026-12-23T19:35:29+08:00", "stage": "numerical_audit"}
+{"time": "2026-12-23T19:39:36+08:00", "stage": "numerics_verified", "models": 19}
+{"time": "2026-12-23T19:39:38+08:00", "stage": "waiting_for_inference", "pid": 4070}
+{"time": "2026-12-23T19:39:38+08:00", "stage": "verifying"}
+{"time": "2026-12-23T19:39:41+08:00", "stage": "archive_verified", "models": 19, "sha256": "abf55a1da4a33fd1405be04b5726fdf8920af6c4e0d4f3c6a227e68b48674510", "bytes": 1057140}
+{"time": "2026-12-23T19:40:26+08:00", "stage": "shutdown_requested", "models": 19}
+{"time": "2026-12-23T19:40:26+08:00", "stage": "shutdown_command_returned", "models": 19}

@@ -1,0 +1,9 @@
+{
+  "phase": "verified",
+  "n": 19,
+  "rows": 62130,
+  "archive": "boolq/BoolQ-Qwen3-1.7B-19.zip",
+  "bytes": 1057140,
+  "sha256": "abf55a1da4a33fd1405be04b5726fdf8920af6c4e0d4f3c6a227e68b48674510",
+  "time": "2026-12-23T19:39:41+08:00"
+}

@@ -1,0 +1,39 @@
+{
+  "run": "1.7B_SC_C29_s102",
+  "group": "SC",
+  "seed": 102,
+  "book": "C29",
+  "objective": "SFT",
+  "folder": "runs",
+  "epoch": 2,
+  "n": 770,
+  "reload_changed": 0,
+  "max_logp_delta": 0.0,
+  "tree_ms_per_sample": 34.69157280860009,
+  "gen_ms_per_sample": 41.36582583963097,
+  "root_nll": 0.10883339494466782,
+  "units_nll": 0.26743117719888687,
+  "root_accuracy": 0.9727272987365723,
+  "dev_selected_macro_f1": 0.9100709923573289,
+  "weights_sha256": "41200563bab9bafb971ffe8f5470d50bc2ee22eb0e66c53b41b21d8f6effc28a",
+  "tree": {
+    "correct": 701,
+    "accuracy": 0.9103896103896104,
+    "macro_f1": 0.9100709923573289,
+    "invalid": 0,
+    "ece15": 0.017857604406096718
+  },
+  "generation": {
+    "correct": 701,
+    "accuracy": 0.9103896103896104,
+    "macro_f1": 0.9100709923573289,
+    "invalid": 0,
+    "ece15": 0.016914588724567983
+  },
+  "left_only": 0,
+  "right_only": 0,
+  "changes": 0,
+  "recovered_invalid": 0,
+  "delta_macro_f1": 0.0,
+  "sha256": "923dc15c9bb8facfa95efd2426ed3661085f11d5f05e4b56c0ebb05843745298"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "0.6B_SR_R17_s101",
+  "size": "0.6B",
+  "group": "SR06",
+  "book": "R17",
+  "adapter": "stage4/runs_06b/0.6B_SR_R17_s101/best",
+  "merged_lora": false,
+  "protocol": {
+    "batch_size": 1,
+    "warmup": 32,
+    "n_queries": 308,
+    "per_class": 4,
+    "repeats": 3,
+    "total_timed_calls": 924,
+    "includes": [
+      "prompt_format",
+      "tokenize",
+      "h2d_tensor",
+      "gpu_forward",
+      "answer_parse",
+      "cuda_sync"
+    ]
+  },
+  "tree": {
+    "n_calls": 924,
+    "mean_ms": 57.18774764971945,
+    "sd_ms": 7.804961183224539,
+    "p50_ms": 55.98925054073334,
+    "p90_ms": 61.949361115694046,
+    "p95_ms": 83.10356736183167,
+    "p99_ms": 89.61013704538345,
+    "min_ms": 49.15618896484375,
+    "max_ms": 94.29100155830383,
+    "queries_per_sec": 17.486263073781082,
+    "repeat_means_ms": [
+      54.87546858123758,
+      61.32584130512429,
+      55.36193306279647
+    ]
+  },
+  "generation": {
+    "n_calls": 924,
+    "mean_ms": 80.3400438351484,
+    "sd_ms": 4.456248868365506,
+    "p50_ms": 80.44146001338959,
+    "p90_ms": 85.77271178364754,
+    "p95_ms": 87.34089136123657,
+    "p99_ms": 91.54529124498367,
+    "min_ms": 72.87490740418434,
+    "max_ms": 112.94658109545708,
+    "queries_per_sec": 12.447093034351875,
+    "repeat_means_ms": [
+      80.50461326326642,
+      81.07422010416721,
+      79.44129813801159
+    ]
+  },
+  "speedup_tree_vs_gen": 1.404847141860509
+}

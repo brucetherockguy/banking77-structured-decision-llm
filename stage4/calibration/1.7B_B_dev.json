@@ -1,0 +1,578 @@
+{
+  "run": "1.7B_B_dev",
+  "size": "1.7B",
+  "group": "B",
+  "seed": null,
+  "book": "L",
+  "weights_sha256": null,
+  "calib_jsonl_sha256": "1151fcc73acfdf3ca28ce2eccac68e68295b5791b3a97b28dcc49bb5a5b589aa",
+  "temperature": 6.815447058492835,
+  "calib_top1_changed": 0,
+  "dev_top1_changed": 0,
+  "calib_accuracy": 0.19350649350649352,
+  "calib_ece15_before": 0.6786351298282112,
+  "calib_ece15_after": 0.05481586201166757,
+  "calib_delta_ece15": -0.6238192678165436,
+  "calib_nll_before": 11.534410686966797,
+  "calib_nll_after": 3.4437595257931584,
+  "calib_delta_nll": -8.09065116117364,
+  "dev_accuracy": 0.1987012987012987,
+  "dev_ece15_before": 0.6821461537978712,
+  "dev_ece15_after": 0.05342502725235858,
+  "dev_delta_ece15": -0.6287211265455127,
+  "dev_nll_before": 11.422894526809426,
+  "dev_nll_after": 3.4201126070058474,
+  "dev_delta_nll": -8.002781919803578,
+  "dev_brier_before": 1.4338568141571197,
+  "dev_brier_after": 0.9158271835035191,
+  "dev_overconf_before": 0.6821461537978712,
+  "dev_overconf_after": 0.006108879126614286,
+  "dev_bins_before": [
+    {
+      "bin": 0,
+      "low": 0.0,
+      "high": 0.0667,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 1,
+      "low": 0.0667,
+      "high": 0.1333,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 2,
+      "low": 0.1333,
+      "high": 0.2,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 3,
+      "low": 0.2,
+      "high": 0.2667,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 4,
+      "low": 0.2667,
+      "high": 0.3333,
+      "count": 4,
+      "accuracy": 0.0,
+      "confidence": 0.3222059791461882,
+      "gap": 0.3222059791461882
+    },
+    {
+      "bin": 5,
+      "low": 0.3333,
+      "high": 0.4,
+      "count": 4,
+      "accuracy": 0.25,
+      "confidence": 0.3855236315058678,
+      "gap": 0.13552363150586783
+    },
+    {
+      "bin": 6,
+      "low": 0.4,
+      "high": 0.4667,
+      "count": 18,
+      "accuracy": 0.2222222222222222,
+      "confidence": 0.4331110661270154,
+      "gap": 0.21088884390479318
+    },
+    {
+      "bin": 7,
+      "low": 0.4667,
+      "high": 0.5333,
+      "count": 23,
+      "accuracy": 0.13043478260869565,
+      "confidence": 0.4978208208184106,
+      "gap": 0.36738603820971494
+    },
+    {
+      "bin": 8,
+      "low": 0.5333,
+      "high": 0.6,
+      "count": 25,
+      "accuracy": 0.16,
+      "confidence": 0.5588953401950909,
+      "gap": 0.3988953401950909
+    },
+    {
+      "bin": 9,
+      "low": 0.6,
+      "high": 0.6667,
+      "count": 37,
+      "accuracy": 0.08108108108108109,
+      "confidence": 0.6327995772087502,
+      "gap": 0.5517184961276691
+    },
+    {
+      "bin": 10,
+      "low": 0.6667,
+      "high": 0.7333,
+      "count": 48,
+      "accuracy": 0.08333333333333333,
+      "confidence": 0.7025655666063546,
+      "gap": 0.6192322332730212
+    },
+    {
+      "bin": 11,
+      "low": 0.7333,
+      "high": 0.8,
+      "count": 32,
+      "accuracy": 0.0625,
+      "confidence": 0.772027838785758,
+      "gap": 0.709527838785758
+    },
+    {
+      "bin": 12,
+      "low": 0.8,
+      "high": 0.8667,
+      "count": 35,
+      "accuracy": 0.17142857142857143,
+      "confidence": 0.835639184768806,
+      "gap": 0.6642106133402346
+    },
+    {
+      "bin": 13,
+      "low": 0.8667,
+      "high": 0.9333,
+      "count": 85,
+      "accuracy": 0.11764705882352941,
+      "confidence": 0.9033462096021103,
+      "gap": 0.7856991507785809
+    },
+    {
+      "bin": 14,
+      "low": 0.9333,
+      "high": 1.0,
+      "count": 459,
+      "accuracy": 0.25272331154684097,
+      "confidence": 0.9898255702172222,
+      "gap": 0.7371022586703813
+    }
+  ],
+  "dev_bins_after": [
+    {
+      "bin": 0,
+      "low": 0.0,
+      "high": 0.0667,
+      "count": 29,
+      "accuracy": 0.034482758620689655,
+      "confidence": 0.05481350662497911,
+      "gap": 0.020330748004289453
+    },
+    {
+      "bin": 1,
+      "low": 0.0667,
+      "high": 0.1333,
+      "count": 243,
+      "accuracy": 0.13580246913580246,
+      "confidence": 0.09884275305485063,
+      "gap": 0.03695971608095183
+    },
+    {
+      "bin": 2,
+      "low": 0.1333,
+      "high": 0.2,
+      "count": 222,
+      "accuracy": 0.18468468468468469,
+      "confidence": 0.16540762355150193,
+      "gap": 0.019277061133182755
+    },
+    {
+      "bin": 3,
+      "low": 0.2,
+      "high": 0.2667,
+      "count": 86,
+      "accuracy": 0.18604651162790697,
+      "confidence": 0.2277961291843747,
+      "gap": 0.04174961755646772
+    },
+    {
+      "bin": 4,
+      "low": 0.2667,
+      "high": 0.3333,
+      "count": 63,
+      "accuracy": 0.23809523809523808,
+      "confidence": 0.29541000379613735,
+      "gap": 0.05731476570089927
+    },
+    {
+      "bin": 5,
+      "low": 0.3333,
+      "high": 0.4,
+      "count": 43,
+      "accuracy": 0.13953488372093023,
+      "confidence": 0.361542172281288,
+      "gap": 0.22200728856035776
+    },
+    {
+      "bin": 6,
+      "low": 0.4,
+      "high": 0.4667,
+      "count": 38,
+      "accuracy": 0.2894736842105263,
+      "confidence": 0.4364039870176817,
+      "gap": 0.14693030280715536
+    },
+    {
+      "bin": 7,
+      "low": 0.4667,
+      "high": 0.5333,
+      "count": 23,
+      "accuracy": 0.5652173913043478,
+      "confidence": 0.4975845508032606,
+      "gap": 0.0676328405010872
+    },
+    {
+      "bin": 8,
+      "low": 0.5333,
+      "high": 0.6,
+      "count": 13,
+      "accuracy": 0.6923076923076923,
+      "confidence": 0.56130773794016,
+      "gap": 0.1309999543675323
+    },
+    {
+      "bin": 9,
+      "low": 0.6,
+      "high": 0.6667,
+      "count": 9,
+      "accuracy": 0.7777777777777778,
+      "confidence": 0.6242594657016491,
+      "gap": 0.15351831207612865
+    },
+    {
+      "bin": 10,
+      "low": 0.6667,
+      "high": 0.7333,
+      "count": 1,
+      "accuracy": 1.0,
+      "confidence": 0.6842210978144032,
+      "gap": 0.3157789021855968
+    },
+    {
+      "bin": 11,
+      "low": 0.7333,
+      "high": 0.8,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 12,
+      "low": 0.8,
+      "high": 0.8667,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 13,
+      "low": 0.8667,
+      "high": 0.9333,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 14,
+      "low": 0.9333,
+      "high": 1.0,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    }
+  ],
+  "calib_bins_before": [
+    {
+      "bin": 0,
+      "low": 0.0,
+      "high": 0.0667,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 1,
+      "low": 0.0667,
+      "high": 0.1333,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 2,
+      "low": 0.1333,
+      "high": 0.2,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 3,
+      "low": 0.2,
+      "high": 0.2667,
+      "count": 1,
+      "accuracy": 0.0,
+      "confidence": 0.2665993739739016,
+      "gap": 0.2665993739739016
+    },
+    {
+      "bin": 4,
+      "low": 0.2667,
+      "high": 0.3333,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 5,
+      "low": 0.3333,
+      "high": 0.4,
+      "count": 7,
+      "accuracy": 0.0,
+      "confidence": 0.3718211388001345,
+      "gap": 0.3718211388001345
+    },
+    {
+      "bin": 6,
+      "low": 0.4,
+      "high": 0.4667,
+      "count": 17,
+      "accuracy": 0.11764705882352941,
+      "confidence": 0.44610367706221693,
+      "gap": 0.32845661823868755
+    },
+    {
+      "bin": 7,
+      "low": 0.4667,
+      "high": 0.5333,
+      "count": 36,
+      "accuracy": 0.16666666666666666,
+      "confidence": 0.4996509020844798,
+      "gap": 0.3329842354178132
+    },
+    {
+      "bin": 8,
+      "low": 0.5333,
+      "high": 0.6,
+      "count": 40,
+      "accuracy": 0.1,
+      "confidence": 0.5595326301369947,
+      "gap": 0.45953263013699475
+    },
+    {
+      "bin": 9,
+      "low": 0.6,
+      "high": 0.6667,
+      "count": 24,
+      "accuracy": 0.20833333333333334,
+      "confidence": 0.6363452689056971,
+      "gap": 0.4280119355723637
+    },
+    {
+      "bin": 10,
+      "low": 0.6667,
+      "high": 0.7333,
+      "count": 44,
+      "accuracy": 0.18181818181818182,
+      "confidence": 0.7042290513281072,
+      "gap": 0.5224108695099254
+    },
+    {
+      "bin": 11,
+      "low": 0.7333,
+      "high": 0.8,
+      "count": 34,
+      "accuracy": 0.17647058823529413,
+      "confidence": 0.7680799898030538,
+      "gap": 0.5916094015677597
+    },
+    {
+      "bin": 12,
+      "low": 0.8,
+      "high": 0.8667,
+      "count": 45,
+      "accuracy": 0.13333333333333333,
+      "confidence": 0.8348362497795704,
+      "gap": 0.7015029164462371
+    },
+    {
+      "bin": 13,
+      "low": 0.8667,
+      "high": 0.9333,
+      "count": 68,
+      "accuracy": 0.058823529411764705,
+      "confidence": 0.9055957345139264,
+      "gap": 0.8467722051021617
+    },
+    {
+      "bin": 14,
+      "low": 0.9333,
+      "high": 1.0,
+      "count": 454,
+      "accuracy": 0.23788546255506607,
+      "confidence": 0.9894404777071895,
+      "gap": 0.7515550151521234
+    }
+  ],
+  "calib_bins_after": [
+    {
+      "bin": 0,
+      "low": 0.0,
+      "high": 0.0667,
+      "count": 39,
+      "accuracy": 0.05128205128205128,
+      "confidence": 0.05750387301898993,
+      "gap": 0.006221821736938651
+    },
+    {
+      "bin": 1,
+      "low": 0.0667,
+      "high": 0.1333,
+      "count": 246,
+      "accuracy": 0.12601626016260162,
+      "confidence": 0.09978231092048218,
+      "gap": 0.026233949242119442
+    },
+    {
+      "bin": 2,
+      "low": 0.1333,
+      "high": 0.2,
+      "count": 187,
+      "accuracy": 0.17647058823529413,
+      "confidence": 0.16470813228896647,
+      "gap": 0.01176245594632766
+    },
+    {
+      "bin": 3,
+      "low": 0.2,
+      "high": 0.2667,
+      "count": 118,
+      "accuracy": 0.16101694915254236,
+      "confidence": 0.22891320049990233,
+      "gap": 0.06789625134735996
+    },
+    {
+      "bin": 4,
+      "low": 0.2667,
+      "high": 0.3333,
+      "count": 68,
+      "accuracy": 0.16176470588235295,
+      "confidence": 0.29831240747332993,
+      "gap": 0.13654770159097698
+    },
+    {
+      "bin": 5,
+      "low": 0.3333,
+      "high": 0.4,
+      "count": 32,
+      "accuracy": 0.25,
+      "confidence": 0.36269911403563604,
+      "gap": 0.11269911403563604
+    },
+    {
+      "bin": 6,
+      "low": 0.4,
+      "high": 0.4667,
+      "count": 32,
+      "accuracy": 0.3125,
+      "confidence": 0.4310680742569938,
+      "gap": 0.11856807425699378
+    },
+    {
+      "bin": 7,
+      "low": 0.4667,
+      "high": 0.5333,
+      "count": 22,
+      "accuracy": 0.5454545454545454,
+      "confidence": 0.499057686099678,
+      "gap": 0.046396859354867426
+    },
+    {
+      "bin": 8,
+      "low": 0.5333,
+      "high": 0.6,
+      "count": 17,
+      "accuracy": 0.8235294117647058,
+      "confidence": 0.5692917916866241,
+      "gap": 0.2542376200780817
+    },
+    {
+      "bin": 9,
+      "low": 0.6,
+      "high": 0.6667,
+      "count": 8,
+      "accuracy": 1.0,
+      "confidence": 0.6294970316200093,
+      "gap": 0.37050296837999075
+    },
+    {
+      "bin": 10,
+      "low": 0.6667,
+      "high": 0.7333,
+      "count": 1,
+      "accuracy": 1.0,
+      "confidence": 0.6919136609946904,
+      "gap": 0.3080863390053096
+    },
+    {
+      "bin": 11,
+      "low": 0.7333,
+      "high": 0.8,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 12,
+      "low": 0.8,
+      "high": 0.8667,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 13,
+      "low": 0.8667,
+      "high": 0.9333,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    },
+    {
+      "bin": 14,
+      "low": 0.9333,
+      "high": 1.0,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null,
+      "gap": 0.0
+    }
+  ]
+}

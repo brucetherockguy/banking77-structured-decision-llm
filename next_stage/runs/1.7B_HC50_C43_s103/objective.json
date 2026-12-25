@@ -1,0 +1,13 @@
+{
+  "design": {
+    "run": "1.7B_HC50_C43_s103",
+    "group": "HC50",
+    "book": "C43",
+    "seed": 103,
+    "objective": "Hybrid",
+    "tree_weight": 0.5
+  },
+  "source": "22b922ee75e38a1481cdd66971c14aac529c302a90f925e7b03e5ddca830ecde",
+  "sft_tokens": 3,
+  "tree_divisor": 2
+}

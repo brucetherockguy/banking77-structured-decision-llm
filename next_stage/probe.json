@@ -1,0 +1,93 @@
+{
+  "models": 46,
+  "existing": 19,
+  "new": 127,
+  "train": 27,
+  "summaries": {
+    "original": {
+      "proto": "<|im_start|>user\nRead the passage and answer the question. Respond with only Yes or No.\n\nPassage: {passage}\n\nQuestion: {question}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "no": "No",
+      "yes": "Yes",
+      "candidates": [
+        2753,
+        9454
+      ],
+      "longest": 1292,
+      "batches": 80,
+      "n": 3270,
+      "total_tokens": 550483,
+      "tie": "No",
+      "truncated": 0,
+      "batch_token_limit": 8192,
+      "max_batch": 48
+    },
+    "reverse": {
+      "proto": "<|im_start|>user\nRead the passage and answer the question. Respond with only No or Yes.\n\nPassage: {passage}\n\nQuestion: {question}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "no": "No",
+      "yes": "Yes",
+      "candidates": [
+        2753,
+        9454
+      ],
+      "longest": 1292,
+      "batches": 80,
+      "n": 3270,
+      "total_tokens": 550483,
+      "tie": "No",
+      "truncated": 0,
+      "batch_token_limit": 8192,
+      "max_batch": 48
+    },
+    "wording": {
+      "proto": "<|im_start|>user\nBased on the passage, answer the question. Respond with only Yes or No.\n\nPassage: {passage}\n\nQuestion: {question}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "no": "No",
+      "yes": "Yes",
+      "candidates": [
+        2753,
+        9454
+      ],
+      "longest": 1293,
+      "batches": 81,
+      "n": 3270,
+      "total_tokens": 553753,
+      "tie": "No",
+      "truncated": 0,
+      "batch_token_limit": 8192,
+      "max_batch": 48
+    },
+    "a_yes": {
+      "proto": "<|im_start|>user\nRead the passage and answer the question. A means Yes and B means No. Respond with only A or B.\n\nPassage: {passage}\n\nQuestion: {question}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "no": "B",
+      "yes": "A",
+      "candidates": [
+        33,
+        32
+      ],
+      "longest": 1300,
+      "batches": 82,
+      "n": 3270,
+      "total_tokens": 576643,
+      "tie": "No",
+      "truncated": 0,
+      "batch_token_limit": 8192,
+      "max_batch": 48
+    },
+    "a_no": {
+      "proto": "<|im_start|>user\nRead the passage and answer the question. A means No and B means Yes. Respond with only A or B.\n\nPassage: {passage}\n\nQuestion: {question}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "no": "A",
+      "yes": "B",
+      "candidates": [
+        32,
+        33
+      ],
+      "longest": 1300,
+      "batches": 82,
+      "n": 3270,
+      "total_tokens": 576643,
+      "tie": "No",
+      "truncated": 0,
+      "batch_token_limit": 8192,
+      "max_batch": 48
+    }
+  }
+}

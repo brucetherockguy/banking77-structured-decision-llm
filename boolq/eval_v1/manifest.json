@@ -1,0 +1,219 @@
+{
+  "runs": [
+    {
+      "run": "Qwen3-1.7B",
+      "group": "B",
+      "seed": null,
+      "book": null
+    },
+    {
+      "run": "1.7B_S_L_s101",
+      "group": "S",
+      "seed": 101,
+      "book": "L",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.8948051948051948,
+      "adapter_sha256": "112abc894f809cd5498de6b4a21c2891862fb85b2d4a4df6c5999826b0ee8120"
+    },
+    {
+      "run": "1.7B_L_L_s101",
+      "group": "L",
+      "seed": 101,
+      "book": "L",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.9,
+      "adapter_sha256": "a90da78ff4dc6b82697c37305503c18f685115b469c1c44399135f48b65be2e7"
+    },
+    {
+      "run": "1.7B_R_R17_s101",
+      "group": "R",
+      "seed": 101,
+      "book": "R17",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.9077922077922078,
+      "adapter_sha256": "49e1f04746a03da8986a8067e713243f849b38e8f5de985fb81abb153e788054"
+    },
+    {
+      "run": "1.7B_C_C17_s101",
+      "group": "C",
+      "seed": 101,
+      "book": "C17",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.8961038961038961,
+      "adapter_sha256": "8a8ae725dd72bc2c997c8c46b0462879d82bec68811ac58c38b1bd67621c30ca"
+    },
+    {
+      "run": "1.7B_D_D17_s101",
+      "group": "D",
+      "seed": 101,
+      "book": "D17",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.8987012987012987,
+      "adapter_sha256": "611438e4c4a52cb1ece8456d53112179d10fee528187180cccf45a3bc6836833"
+    },
+    {
+      "run": "1.7B_SC_C17_s101",
+      "group": "SC",
+      "seed": 101,
+      "book": "C17",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.9025974025974026,
+      "adapter_sha256": "f7ed584679f1822abfacd9e042f0116031f8a40f28d5696156f36fcf6fc74ba4"
+    },
+    {
+      "run": "1.7B_S_L_s102",
+      "group": "S",
+      "seed": 102,
+      "book": "L",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.8922077922077922,
+      "adapter_sha256": "5b3ae7cfb6ea6d76e4bbaf5476284ea190a8e411d26b66ef8820b9e5c98163bc"
+    },
+    {
+      "run": "1.7B_L_L_s102",
+      "group": "L",
+      "seed": 102,
+      "book": "L",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.8922077922077922,
+      "adapter_sha256": "f11930d4f2b94376a14caaf59d6c6d5e5a390e0f96885c9573ca3c1c11892012"
+    },
+    {
+      "run": "1.7B_R_R29_s102",
+      "group": "R",
+      "seed": 102,
+      "book": "R29",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.8987012987012987,
+      "adapter_sha256": "b541739b47bfc96e922b56834c2825ddc6695cebe43391a64328f7f2a511e6f9"
+    },
+    {
+      "run": "1.7B_C_C29_s102",
+      "group": "C",
+      "seed": 102,
+      "book": "C29",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.9,
+      "adapter_sha256": "f96118818c0624e072015834025303e6449a1a7dab107bcfb0e5570a48299f0b"
+    },
+    {
+      "run": "1.7B_D_D29_s102",
+      "group": "D",
+      "seed": 102,
+      "book": "D29",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.9012987012987013,
+      "adapter_sha256": "529a15a30d5b4bbc24a9485f6334ab2fe7ca15ec8621a3dd8a0b459837f4682b"
+    },
+    {
+      "run": "1.7B_SC_C29_s102",
+      "group": "SC",
+      "seed": 102,
+      "book": "C29",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.9103896103896104,
+      "adapter_sha256": "41200563bab9bafb971ffe8f5470d50bc2ee22eb0e66c53b41b21d8f6effc28a"
+    },
+    {
+      "run": "1.7B_S_L_s103",
+      "group": "S",
+      "seed": 103,
+      "book": "L",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.8987012987012987,
+      "adapter_sha256": "2200ebc86b598ae097f2d39d9585aa540e68d01845f522391c9748d5d6a15b7e"
+    },
+    {
+      "run": "1.7B_L_L_s103",
+      "group": "L",
+      "seed": 103,
+      "book": "L",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.8974025974025974,
+      "adapter_sha256": "97e55a3f1cd04fc4c4010d05575cc8e745c72c1658272e1deb9030ccdc8f3460"
+    },
+    {
+      "run": "1.7B_R_R43_s103",
+      "group": "R",
+      "seed": 103,
+      "book": "R43",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.8987012987012987,
+      "adapter_sha256": "61fa8df0ad3991ca0a307223943db99bfd2e981749f8a558190c2cf0f9528974"
+    },
+    {
+      "run": "1.7B_C_C43_s103",
+      "group": "C",
+      "seed": 103,
+      "book": "C43",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.9090909090909091,
+      "adapter_sha256": "200945189c46a571c3123f004fb056d21e15d58a146a3c841f8e52329c9bd613"
+    },
+    {
+      "run": "1.7B_D_D43_s103",
+      "group": "D",
+      "seed": 103,
+      "book": "D43",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.9025974025974026,
+      "adapter_sha256": "5fc5fce4686c73a38abe3eba7bd6cbf901689ce4c926bdf056a48e2a68d4c078"
+    },
+    {
+      "run": "1.7B_SC_C43_s103",
+      "group": "SC",
+      "seed": 103,
+      "book": "C43",
+      "epoch": 2,
+      "banking_dev_accuracy": 0.9103896103896104,
+      "adapter_sha256": "ebc643c8ec42984e585c8fce5feed0e332b5535d1676a5a85c3e7c8c0f6b4a27"
+    }
+  ],
+  "model": "models/Qwen3-1.7B",
+  "base_hashes": {
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197",
+    "model.safetensors.index.json": "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d",
+    "model-00001-of-00002.safetensors": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+    "model-00002-of-00002.safetensors": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9"
+  },
+  "source": {
+    "source": "https://huggingface.co/datasets/google/boolq/resolve/35b264d03638db9f4ce671b711558bf7ff0f80d5/data/validation-00000-of-00001.parquet",
+    "revision": "35b264d03638db9f4ce671b711558bf7ff0f80d5",
+    "parquet_sha256": "52355d11524b4b874a9b9dcc278feb10f672d52c4f4eff9872e695ede59820f8",
+    "jsonl_sha256": "ff4cc691d180321b236379f0140dae287709c1d6f74549deb429b6f6bb2b30d5",
+    "n": 3270,
+    "positives": 2033,
+    "license": "CC BY-SA 3.0",
+    "changes": "Exported passage, question and answer to JSONL, preserving original row order."
+  },
+  "protocol": {
+    "prompt": "<|im_start|>user\nRead the passage and answer the question. Respond with only Yes or No.\n\nPassage: {passage}\n\nQuestion: {question}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "candidates": {
+      "No": 2753,
+      "Yes": 9454
+    },
+    "tie": "No",
+    "n": 3270,
+    "positive": 2033,
+    "max_tokens": 1292,
+    "total_tokens": 550483,
+    "batches": 80,
+    "truncated": 0,
+    "max_batch": 48,
+    "token_budget": 8192
+  },
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "framework": {
+    "torch": "2.12.1+cu130",
+    "transformers": "4.57.6",
+    "peft": "0.18.1"
+  },
+  "scripts": {
+    "boolq/evaluate.py": "1a837d0e6359ecd82c47eaa90fbb564b0212562236749359e569d5931bb3d29b",
+    "run.py": "94b376ad79fe273e16024cfafdcc8252d309f37070669756980414978b08d57e",
+    "adapters.py": "c188adb6870dd1cd945e2e12c24af79a4b699e4f39923b1acd23a3a29ee1ea01",
+    "decision.py": "7579365839124312e6bdc80baef3b7637754bcdece001b4bd68908127da8b928"
+  }
+}

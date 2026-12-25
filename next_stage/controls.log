@@ -1,0 +1,15 @@
+{"time": "2026-12-23T23:24:18+08:00", "pid": 1441, "phase": "preflight", "count": 6}
+{"time": "2026-12-23T23:24:22+08:00", "pid": 1441, "phase": "verified", "files": ["config.json", "generation_config.json", "tokenizer.json", "tokenizer_config.json", "vocab.json", "merges.txt", "model.safetensors.index.json", "model-00001-of-00002.safetensors", "model-00002-of-00002.safetensors"]}
+{"time": "2026-12-23T23:24:22+08:00", "pid": 1441, "phase": "training", "run": "1.7B_SR_R17_s101", "finished": 0, "total": 6}
+{"time": "2026-12-23T23:40:26+08:00", "pid": 1441, "phase": "verified_run", "run": "1.7B_SR_R17_s101", "finished": 1, "macro_f1": 0.9121741035238158}
+{"time": "2026-12-23T23:40:26+08:00", "pid": 1441, "phase": "training", "run": "1.7B_SD_D17_s101", "finished": 1, "total": 6}
+{"time": "2026-12-23T23:56:28+08:00", "pid": 1441, "phase": "verified_run", "run": "1.7B_SD_D17_s101", "finished": 2, "macro_f1": 0.8983188419444281}
+{"time": "2026-12-23T23:56:28+08:00", "pid": 1441, "phase": "training", "run": "1.7B_SR_R29_s102", "finished": 2, "total": 6}
+{"time": "2026-12-24T00:12:31+08:00", "pid": 1441, "phase": "verified_run", "run": "1.7B_SR_R29_s102", "finished": 3, "macro_f1": 0.908641841919992}
+{"time": "2026-12-24T00:12:31+08:00", "pid": 1441, "phase": "training", "run": "1.7B_SD_D29_s102", "finished": 3, "total": 6}
+{"time": "2026-12-24T00:28:33+08:00", "pid": 1441, "phase": "verified_run", "run": "1.7B_SD_D29_s102", "finished": 4, "macro_f1": 0.8921638447285919}
+{"time": "2026-12-24T00:28:33+08:00", "pid": 1441, "phase": "training", "run": "1.7B_SR_R43_s103", "finished": 4, "total": 6}
+{"time": "2026-12-24T00:44:36+08:00", "pid": 1441, "phase": "verified_run", "run": "1.7B_SR_R43_s103", "finished": 5, "macro_f1": 0.9140557368372897}
+{"time": "2026-12-24T00:44:36+08:00", "pid": 1441, "phase": "training", "run": "1.7B_SD_D43_s103", "finished": 5, "total": 6}
+{"time": "2026-12-24T01:00:40+08:00", "pid": 1441, "phase": "verified_run", "run": "1.7B_SD_D43_s103", "finished": 6, "macro_f1": 0.9022523494586732}
+{"time": "2026-12-24T01:00:40+08:00", "pid": 1441, "phase": "complete", "finished": 6}

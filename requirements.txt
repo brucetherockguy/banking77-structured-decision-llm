@@ -1,0 +1,4 @@
+# Use the preinstalled CUDA build of PyTorch.
+transformers==4.57.6
+peft==0.18.1
+accelerate==1.12.0

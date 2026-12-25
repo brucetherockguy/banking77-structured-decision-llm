@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+models/
+*.safetensors
+*.zip
+*.tar.gz
+*.lock
+*.tmp
+*.partial
+.DS_Store

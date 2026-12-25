@@ -1,0 +1,40 @@
+{
+  "run": "1.7B_HC50_C17_s101",
+  "group": "HC50",
+  "book": "C17",
+  "seed": 101,
+  "objective": "Hybrid",
+  "tree_weight": 0.5,
+  "folder": "next_stage/runs",
+  "epoch": 2,
+  "n": 770,
+  "reload_changed": 0,
+  "max_logp_delta": 0.0,
+  "tree_ms_per_sample": 34.83549982502863,
+  "gen_ms_per_sample": 41.62731961189927,
+  "root_nll": 0.12295469641685486,
+  "units_nll": 0.2495567798614502,
+  "root_accuracy": 0.9662337899208069,
+  "dev_selected_macro_f1": 0.9051144270582135,
+  "weights_sha256": "dfafb103f4af56998c0430b4ac41ce5cf297b69530945a37e92be3b911415ef6",
+  "tree": {
+    "correct": 697,
+    "accuracy": 0.9051948051948052,
+    "macro_f1": 0.9051144270582135,
+    "invalid": 0,
+    "ece15": 0.030501650060926165
+  },
+  "generation": {
+    "correct": 697,
+    "accuracy": 0.9051948051948052,
+    "macro_f1": 0.9047892422345818,
+    "invalid": 0,
+    "ece15": 0.026672383834469737
+  },
+  "left_only": 1,
+  "right_only": 1,
+  "changes": 6,
+  "recovered_invalid": 0,
+  "delta_macro_f1": 0.0003251848236317523,
+  "sha256": "7acca5544d5ffff9db86533493761318bafce0bd35745f76d45287a2709ba354"
+}

@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-24T08:34:27+08:00",
+  "pid": 15548,
+  "phase": "scored",
+  "model": 46,
+  "run": "1.7B_S2_L_s103",
+  "variant": "original",
+  "accuracy": 0.7960244648318043,
+  "scored": 127
+}

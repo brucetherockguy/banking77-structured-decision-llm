@@ -1,0 +1,108 @@
+{
+  "scope": "训练集内部五折 TF-IDF 最近类中心预实验。仅用于构建编号，非 Qwen 或下游测试结果。",
+  "row_id": "Zero-based record index of original train.csv, excluding header.",
+  "train_sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+  "split_seed": 42,
+  "map_seeds": [
+    17,
+    29,
+    43
+  ],
+  "split_sizes": {
+    "train": 8463,
+    "dev": 770,
+    "calib": 770
+  },
+  "duplicate_groups_in_train": 4,
+  "fold_sizes": [
+    1687,
+    1692,
+    1696,
+    1692,
+    1696
+  ],
+  "oof_n": 8463,
+  "oof_errors": 1835,
+  "oof_accuracy": 0.7831738154318799,
+  "graph_edges_nonzero": 547,
+  "top5_confusions": [
+    {
+      "a": "disposable_card_limits",
+      "b": "get_disposable_virtual_card",
+      "weight": 33
+    },
+    {
+      "a": "beneficiary_not_allowed",
+      "b": "failed_transfer",
+      "weight": 27
+    },
+    {
+      "a": "card_payment_wrong_exchange_rate",
+      "b": "wrong_exchange_rate_for_cash_withdrawal",
+      "weight": 25
+    },
+    {
+      "a": "top_up_failed",
+      "b": "top_up_reverted",
+      "weight": 25
+    },
+    {
+      "a": "card_payment_not_recognised",
+      "b": "direct_debit_payment_not_recognised",
+      "weight": 23
+    }
+  ],
+  "objective": "Sum undirected error weights within a shared tens digit. C maximizes and D minimizes from matched R, using local pair swaps.",
+  "codebooks": {
+    "L": {
+      "same_prefix_errors": 315,
+      "fraction_of_errors": 0.17166212534059946,
+      "improving_swaps": 0
+    },
+    "R17": {
+      "same_prefix_errors": 128,
+      "fraction_of_errors": 0.06975476839237058,
+      "improving_swaps": 0
+    },
+    "C17": {
+      "same_prefix_errors": 1091,
+      "fraction_of_errors": 0.5945504087193461,
+      "improving_swaps": 40
+    },
+    "D17": {
+      "same_prefix_errors": 3,
+      "fraction_of_errors": 0.0016348773841961854,
+      "improving_swaps": 22
+    },
+    "R29": {
+      "same_prefix_errors": 190,
+      "fraction_of_errors": 0.10354223433242507,
+      "improving_swaps": 0
+    },
+    "C29": {
+      "same_prefix_errors": 1023,
+      "fraction_of_errors": 0.5574931880108992,
+      "improving_swaps": 32
+    },
+    "D29": {
+      "same_prefix_errors": 2,
+      "fraction_of_errors": 0.0010899182561307902,
+      "improving_swaps": 23
+    },
+    "R43": {
+      "same_prefix_errors": 263,
+      "fraction_of_errors": 0.14332425068119892,
+      "improving_swaps": 0
+    },
+    "C43": {
+      "same_prefix_errors": 1042,
+      "fraction_of_errors": 0.5678474114441416,
+      "improving_swaps": 29
+    },
+    "D43": {
+      "same_prefix_errors": 11,
+      "fraction_of_errors": 0.005994550408719346,
+      "improving_swaps": 23
+    }
+  }
+}

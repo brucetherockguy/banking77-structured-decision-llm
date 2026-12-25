@@ -1,0 +1,62 @@
+{"time": "2026-12-23T19:22:27+08:00", "phase": "preflight"}
+{"time": "2026-12-23T19:22:34+08:00", "phase": "ready", "models": 19, "batches": 80, "n": 3270, "max_tokens": 1292, "total_tokens": 550483}
+{"time": "2026-12-23T19:22:36+08:00", "phase": "evaluating", "run": "Qwen3-1.7B", "index": 1, "pad_check_delta": 1.0}
+{"time": "2026-12-23T19:22:47+08:00", "phase": "progress", "run": "Qwen3-1.7B", "index": 1, "rows": 2366, "seconds": 12.5}
+{"time": "2026-12-23T19:22:55+08:00", "phase": "scored", "index": 1, "run": "Qwen3-1.7B", "correct": 2561, "accuracy": 0.78318, "ece": 0.19868, "peak_gib": 3.64, "seconds": 20.57}
+{"time": "2026-12-23T19:22:56+08:00", "phase": "evaluating", "run": "1.7B_S_L_s101", "index": 2, "pad_check_delta": 0.5}
+{"time": "2026-12-23T19:23:14+08:00", "phase": "progress", "run": "1.7B_S_L_s101", "index": 2, "rows": 2366, "seconds": 19.1}
+{"time": "2026-12-23T19:23:27+08:00", "phase": "scored", "index": 2, "run": "1.7B_S_L_s101", "correct": 2653, "accuracy": 0.811315, "ece": 0.14053, "peak_gib": 4.05, "seconds": 32.4}
+{"time": "2026-12-23T19:23:29+08:00", "phase": "evaluating", "run": "1.7B_L_L_s101", "index": 3, "pad_check_delta": 0.25}
+{"time": "2026-12-23T19:23:47+08:00", "phase": "progress", "run": "1.7B_L_L_s101", "index": 3, "rows": 2366, "seconds": 19.1}
+{"time": "2026-12-23T19:24:00+08:00", "phase": "scored", "index": 3, "run": "1.7B_L_L_s101", "correct": 2655, "accuracy": 0.811927, "ece": 0.15008, "peak_gib": 4.05, "seconds": 32.4}
+{"time": "2026-12-23T19:24:02+08:00", "phase": "evaluating", "run": "1.7B_R_R17_s101", "index": 4, "pad_check_delta": 0.625}
+{"time": "2026-12-23T19:24:19+08:00", "phase": "progress", "run": "1.7B_R_R17_s101", "index": 4, "rows": 2366, "seconds": 19.1}
+{"time": "2026-12-23T19:24:33+08:00", "phase": "scored", "index": 4, "run": "1.7B_R_R17_s101", "correct": 2651, "accuracy": 0.810703, "ece": 0.15368, "peak_gib": 4.05, "seconds": 32.49}
+{"time": "2026-12-23T19:24:34+08:00", "phase": "evaluating", "run": "1.7B_C_C17_s101", "index": 5, "pad_check_delta": 0.375}
+{"time": "2026-12-23T19:24:52+08:00", "phase": "progress", "run": "1.7B_C_C17_s101", "index": 5, "rows": 2366, "seconds": 19.1}
+{"time": "2026-12-23T19:25:05+08:00", "phase": "scored", "index": 5, "run": "1.7B_C_C17_s101", "correct": 2660, "accuracy": 0.813456, "ece": 0.13894, "peak_gib": 4.05, "seconds": 32.48}
+{"time": "2026-12-23T19:25:07+08:00", "phase": "evaluating", "run": "1.7B_D_D17_s101", "index": 6, "pad_check_delta": 0.375}
+{"time": "2026-12-23T19:25:25+08:00", "phase": "progress", "run": "1.7B_D_D17_s101", "index": 6, "rows": 2366, "seconds": 19.1}
+{"time": "2026-12-23T19:25:38+08:00", "phase": "scored", "index": 6, "run": "1.7B_D_D17_s101", "correct": 2654, "accuracy": 0.811621, "ece": 0.14385, "peak_gib": 4.05, "seconds": 32.46}
+{"time": "2026-12-23T19:25:40+08:00", "phase": "evaluating", "run": "1.7B_SC_C17_s101", "index": 7, "pad_check_delta": 0.25}
+{"time": "2026-12-23T19:25:57+08:00", "phase": "progress", "run": "1.7B_SC_C17_s101", "index": 7, "rows": 2366, "seconds": 19.1}
+{"time": "2026-12-23T19:26:11+08:00", "phase": "scored", "index": 7, "run": "1.7B_SC_C17_s101", "correct": 2661, "accuracy": 0.813761, "ece": 0.14901, "peak_gib": 4.05, "seconds": 32.48}
+{"time": "2026-12-23T19:26:12+08:00", "phase": "evaluating", "run": "1.7B_S_L_s102", "index": 8, "pad_check_delta": 0.25}
+{"time": "2026-12-23T19:26:30+08:00", "phase": "progress", "run": "1.7B_S_L_s102", "index": 8, "rows": 2366, "seconds": 19.2}
+{"time": "2026-12-23T19:26:44+08:00", "phase": "scored", "index": 8, "run": "1.7B_S_L_s102", "correct": 2644, "accuracy": 0.808563, "ece": 0.15101, "peak_gib": 4.05, "seconds": 32.53}
+{"time": "2026-12-23T19:26:45+08:00", "phase": "evaluating", "run": "1.7B_L_L_s102", "index": 9, "pad_check_delta": 0.25}
+{"time": "2026-12-23T19:27:03+08:00", "phase": "progress", "run": "1.7B_L_L_s102", "index": 9, "rows": 2366, "seconds": 19.2}
+{"time": "2026-12-23T19:27:16+08:00", "phase": "scored", "index": 9, "run": "1.7B_L_L_s102", "correct": 2658, "accuracy": 0.812844, "ece": 0.1508, "peak_gib": 4.05, "seconds": 32.6}
+{"time": "2026-12-23T19:27:18+08:00", "phase": "evaluating", "run": "1.7B_R_R29_s102", "index": 10, "pad_check_delta": 0.25}
+{"time": "2026-12-23T19:27:36+08:00", "phase": "progress", "run": "1.7B_R_R29_s102", "index": 10, "rows": 2366, "seconds": 19.2}
+{"time": "2026-12-23T19:27:49+08:00", "phase": "scored", "index": 10, "run": "1.7B_R_R29_s102", "correct": 2656, "accuracy": 0.812232, "ece": 0.15135, "peak_gib": 4.05, "seconds": 32.59}
+{"time": "2026-12-23T19:27:51+08:00", "phase": "evaluating", "run": "1.7B_C_C29_s102", "index": 11, "pad_check_delta": 0.375}
+{"time": "2026-12-23T19:28:09+08:00", "phase": "progress", "run": "1.7B_C_C29_s102", "index": 11, "rows": 2366, "seconds": 19.2}
+{"time": "2026-12-23T19:28:22+08:00", "phase": "scored", "index": 11, "run": "1.7B_C_C29_s102", "correct": 2647, "accuracy": 0.80948, "ece": 0.14415, "peak_gib": 4.05, "seconds": 32.55}
+{"time": "2026-12-23T19:28:23+08:00", "phase": "evaluating", "run": "1.7B_D_D29_s102", "index": 12, "pad_check_delta": 0.5}
+{"time": "2026-12-23T19:28:41+08:00", "phase": "progress", "run": "1.7B_D_D29_s102", "index": 12, "rows": 2366, "seconds": 19.1}
+{"time": "2026-12-23T19:28:55+08:00", "phase": "scored", "index": 12, "run": "1.7B_D_D29_s102", "correct": 2672, "accuracy": 0.817125, "ece": 0.14542, "peak_gib": 4.05, "seconds": 32.49}
+{"time": "2026-12-23T19:28:56+08:00", "phase": "evaluating", "run": "1.7B_SC_C29_s102", "index": 13, "pad_check_delta": 0.75}
+{"time": "2026-12-23T19:29:14+08:00", "phase": "progress", "run": "1.7B_SC_C29_s102", "index": 13, "rows": 2366, "seconds": 19.1}
+{"time": "2026-12-23T19:29:27+08:00", "phase": "scored", "index": 13, "run": "1.7B_SC_C29_s102", "correct": 2650, "accuracy": 0.810398, "ece": 0.1481, "peak_gib": 4.05, "seconds": 32.47}
+{"time": "2026-12-23T19:29:29+08:00", "phase": "evaluating", "run": "1.7B_S_L_s103", "index": 14, "pad_check_delta": 0.5}
+{"time": "2026-12-23T19:29:47+08:00", "phase": "progress", "run": "1.7B_S_L_s103", "index": 14, "rows": 2366, "seconds": 19.1}
+{"time": "2026-12-23T19:30:00+08:00", "phase": "scored", "index": 14, "run": "1.7B_S_L_s103", "correct": 2643, "accuracy": 0.808257, "ece": 0.14397, "peak_gib": 4.05, "seconds": 32.51}
+{"time": "2026-12-23T19:30:01+08:00", "phase": "evaluating", "run": "1.7B_L_L_s103", "index": 15, "pad_check_delta": 0.125}
+{"time": "2026-12-23T19:30:19+08:00", "phase": "progress", "run": "1.7B_L_L_s103", "index": 15, "rows": 2366, "seconds": 19.2}
+{"time": "2026-12-23T19:30:33+08:00", "phase": "scored", "index": 15, "run": "1.7B_L_L_s103", "correct": 2646, "accuracy": 0.809174, "ece": 0.13661, "peak_gib": 4.05, "seconds": 32.52}
+{"time": "2026-12-23T19:30:34+08:00", "phase": "evaluating", "run": "1.7B_R_R43_s103", "index": 16, "pad_check_delta": 0.75}
+{"time": "2026-12-23T19:30:52+08:00", "phase": "progress", "run": "1.7B_R_R43_s103", "index": 16, "rows": 2366, "seconds": 19.3}
+{"time": "2026-12-23T19:31:06+08:00", "phase": "scored", "index": 16, "run": "1.7B_R_R43_s103", "correct": 2678, "accuracy": 0.81896, "ece": 0.13845, "peak_gib": 4.05, "seconds": 32.64}
+{"time": "2026-12-23T19:31:07+08:00", "phase": "evaluating", "run": "1.7B_C_C43_s103", "index": 17, "pad_check_delta": 0.75}
+{"time": "2026-12-23T19:31:25+08:00", "phase": "progress", "run": "1.7B_C_C43_s103", "index": 17, "rows": 2366, "seconds": 19.1}
+{"time": "2026-12-23T19:31:38+08:00", "phase": "scored", "index": 17, "run": "1.7B_C_C43_s103", "correct": 2652, "accuracy": 0.811009, "ece": 0.15458, "peak_gib": 4.05, "seconds": 32.47}
+{"time": "2026-12-23T19:31:40+08:00", "phase": "evaluating", "run": "1.7B_D_D43_s103", "index": 18, "pad_check_delta": 0.25}
+{"time": "2026-12-23T19:31:58+08:00", "phase": "progress", "run": "1.7B_D_D43_s103", "index": 18, "rows": 2366, "seconds": 19.2}
+{"time": "2026-12-23T19:32:11+08:00", "phase": "scored", "index": 18, "run": "1.7B_D_D43_s103", "correct": 2680, "accuracy": 0.819572, "ece": 0.1397, "peak_gib": 4.05, "seconds": 32.53}
+{"time": "2026-12-23T19:32:12+08:00", "phase": "failed", "error": "unexpected padded batch drift"}
+{"time": "2026-12-23T19:34:27+08:00", "phase": "resuming", "reason": "FP32 reference matched; preserve original BF16 protocol for all", "probe": {"bf16": {"index": 3240, "batch_logits": [39.75, 38.5], "single_logits": [39.25, 40.0], "margin_difference": 2.0}, "fp32": {"index": 3240, "batch_logits": [39.4854850769043, 39.54828643798828], "single_logits": [39.48548126220703, 39.548091888427734], "margin_difference": 0.00019073486328125}}}
+{"time": "2026-12-23T19:34:29+08:00", "phase": "evaluating", "run": "1.7B_SC_C43_s103", "index": 19, "pad_check_delta": 1.5}
+{"time": "2026-12-23T19:34:47+08:00", "phase": "progress", "run": "1.7B_SC_C43_s103", "index": 19, "rows": 2366, "seconds": 19.5}
+{"time": "2026-12-23T19:35:00+08:00", "phase": "scored", "index": 19, "run": "1.7B_SC_C43_s103", "correct": 2652, "accuracy": 0.811009, "ece": 0.1562, "peak_gib": 4.05, "seconds": 32.82}
+{"time": "2026-12-23T19:35:00+08:00", "phase": "predictions_complete", "models": 19, "predictions": 62130, "resumed": true}

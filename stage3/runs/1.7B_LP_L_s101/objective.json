@@ -1,0 +1,15 @@
+{
+  "design": {
+    "run": "1.7B_LP_L_s101",
+    "group": "LP",
+    "seed": 101,
+    "book": "L",
+    "objective": "TreeOrderPerturb",
+    "order_perturb": true,
+    "neg_kind": null,
+    "neg_weight": 0.0,
+    "kl_weight": 0.0
+  },
+  "negative_config": null,
+  "source_sha256": "551e5c1302925ebe53e41c0302b00b82f6ac04049ac315c6e432ca3ccbb1be6b"
+}

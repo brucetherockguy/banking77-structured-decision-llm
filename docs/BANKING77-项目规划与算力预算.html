@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BANKING77 结构化决策项目方案与算力测算</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:94px}
+:root{--ink:#122f36;--body:#29424b;--dull:#536972;--paper:#fff;--canvas:#f4f7f6;--line:#dce5e5;--mint:#047565;--wash:#e6f5ef;--gold:#875314;--source:#f2f6fa}
+body{margin:0;background:var(--canvas);color:var(--body);font:16px/1.86 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,nav,footer{width:min(calc(100% - 44px),1000px);margin:auto}header{position:sticky;top:0;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);z-index:10}
+nav,.actions,.head,.frow,.labelrow{display:flex;align-items:center;justify-content:space-between;gap:14px}nav{min-height:62px;font-size:14px}nav .links{display:flex;gap:22px}nav a,nav a:visited{color:var(--ink);text-decoration:none}nav a:hover{color:var(--mint)}
+.brand,.caps{letter-spacing:.1em;font-size:12px;font-weight:720;color:var(--mint)}.brand{font-size:15px;color:var(--ink)}.brand:before{content:"";display:inline-block;width:9px;height:9px;background:var(--mint);box-shadow:5px -5px 0 #94d3bc;margin:0 15px 0 2px}
+.hero{margin:26px 0 20px;padding:36px 42px 32px;background:#103b40;color:#e0f1ef;border-radius:18px}.hero strong{color:white}.hero .caps{color:#9bd7c8}.hero h1{color:white;font-size:clamp(26px,3vw,35px);line-height:1.4;letter-spacing:.01em;margin:12px 0 15px}.hero p{margin:0}.hero .actions{justify-content:flex-start;margin-top:22px;gap:20px}.hero a{color:#cbf6ec;text-decoration:none;font-size:14px}.hero .call{background:#acf1d3;color:#103b40;border-radius:7px;font-weight:650;padding:7px 16px}
+section{padding:36px 42px;margin:20px 0;background:white;border:1px solid var(--line);border-radius:16px}h2,h3,strong{color:var(--ink)}h2{margin:0 0 16px;font-size:24px;line-height:1.44}h3{font-size:18px;margin:28px 0 10px}h2 span{font-size:15px;color:var(--mint);margin-right:14px;vertical-align:3px;letter-spacing:.08em}.copy p{margin:12px 0}.copy ul,.copy ol{margin:10px 0 17px;padding-left:1.5rem}li{margin:9px 0;padding-left:4px}li::marker{color:var(--mint);font-weight:600}a{color:#006c65;text-underline-offset:4px}a:hover{color:#0e8783}code{font-size:.92em;border-radius:4px;padding:2px 4px;background:var(--source);overflow-wrap:anywhere}
+.scroller{overflow-x:auto;overscroll-behavior-x:contain;margin:18px 0}table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.65}th{color:#23494c;background:#edf4f3;text-align:left}th,td{padding:12px 13px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:1px solid #c2d3d4}td:first-child,th:first-child{font-weight:600;color:var(--ink);width:17%;min-width:110px}table tbody tr:hover{background:#f5f9f7}
+#evidence td:first-child{min-width:120px}#evidence .scroller td:nth-child(4){background-image:linear-gradient(to right,#d3f3e6 var(--n),transparent var(--n));background-size:100% 50%;background-repeat:no-repeat;background-position:center;text-align:right}#evidence .scroller td:nth-child(3){text-align:right}small,.small{font-size:13px;line-height:1.65;color:var(--dull)}
+#calc{border-color:#a0cabe}.head{flex-wrap:wrap;align-items:start}#calc h2{margin:0 0 5px}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #c2d2d3;border-radius:7px;min-height:38px;padding:6px 10px;font-size:14.5px;line-height:1.5}button,select{cursor:pointer}button:hover{border-color:var(--mint)}input{width:100%;font-variant-numeric:tabular-nums}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #7bd6b0;outline-offset:2px}
+.quick{display:flex;gap:8px;margin:20px 0 12px;flex-wrap:wrap}.quick button{flex:1;min-width:max-content}.quick button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}.inputs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}.inputs select{width:100%}label{display:block;color:#415d62;font-size:13px}label input,label select{margin-top:4px;color:var(--ink)}.numbers{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;margin:15px 0 10px;border:1px solid var(--line);border-radius:10px;background:var(--line);overflow:hidden}.numbers div{padding:15px 18px;background:#f3f8f6;display:flex;flex-direction:column}.numbers b{font-size:25px;color:var(--ink);letter-spacing:-.02em;line-height:1.5;overflow-wrap:anywhere}.numbers div:last-child{background:var(--wash)}.numbers div:last-child b{color:var(--mint)}.meter{height:9px;border-radius:6px;background:#eaf0ef;overflow:hidden;position:relative;margin-top:8px}.meter i{height:100%;background:#0f886c;display:block}.meter em{position:absolute;top:0;width:2px;height:100%;background:var(--gold)}#message{background:#eff8f4;padding:12px 16px;color:#135e4e;border-radius:8px;line-height:1.65;font-size:14px;margin:15px 0}#message.alert{background:#fff3de;color:#71440c}
+#calc table{font-size:14px}#calc td,#calc th{padding:9px 8px;white-space:nowrap;text-align:right}#calc td:first-child,#calc th:first-child{text-align:left;width:auto}#calc tr.total td{background:#f4f7f6;font-weight:650}summary{cursor:pointer;color:var(--mint);font-size:14px;font-weight:600}details{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}details[open] summary{margin-bottom:10px}.params{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 15px}.params.three{grid-template-columns:repeat(3,1fr)}.platform{margin:13px 0 4px;font-weight:650;color:var(--ink);font-size:14px}.params input{margin:4px 0 0}.calc-foot{margin:12px 0 0}.outlink{font-weight:550}footer{font-size:13px;color:var(--dull);padding:0 2px 34px;text-align:center}.fine{font-size:13px;color:var(--dull);padding:0;margin:0}
+@media(max-width:760px){main,nav,footer{width:calc(100% - 24px)}nav .links{gap:13px}nav{font-size:13px;min-height:52px}.brand{font-size:12px;letter-spacing:.035em}.brand:before{display:none}body{font-size:15px}.hero,section{padding:22px 18px;border-radius:12px;margin:13px 0}h2{font-size:22px}table{min-width:615px}#calc table{min-width:530px}.numbers div{padding:12px 9px}.numbers b{font-size:20px}.numbers small,.numbers span{font-size:12px}.inputs,.params,.params.three{grid-template-columns:1fr 1fr}.inputs label:first-child{grid-column:span 2}.quick button{font-size:13px}.head{gap:9px}.head>button{padding:4px 10px;font-size:13px}.hero .actions{gap:14px}.hero h1{margin-top:10px}.meter{margin:6px 0}.labelrow{font-size:12px;gap:6px}.labelrow span:last-child{text-align:right}.hero .actions a{font-size:13px}h2 span{margin-right:10px}}
+@media(max-width:430px){.numbers{grid-template-columns:1fr 1fr}.numbers div:last-child{grid-column:span 2}.numbers b{font-size:22px}.brand{display:none}nav .links{width:100%;justify-content:space-between}.quick{gap:6px}.quick button{flex:1 1 30%;padding:6px 5px}.platform{font-size:13px}}
+@media print{body{font-size:10.5pt;background:white;color:black}header,.actions,button,.quick,footer{display:none!important}main{width:100%}.hero,section{margin:0;padding:6pt 0 10pt;background:none;border:none;color:black}.hero h1,.hero .caps,.hero strong{color:var(--ink)}.hero h1{font-size:18pt}h2{font-size:15pt}h3{font-size:12pt}h2,h3,summary{break-after:avoid}tr,.numbers,.meter,#message{break-inside:avoid}.scroller{overflow:visible}table,#calc table{min-width:0;font-size:9.5pt}th,td{padding:5pt!important}a{text-decoration:none}#calc,#design,#team{break-before:page}.copy p{orphans:3;widows:3}details{display:block}select,input{appearance:none;padding:2px;border:0;min-height:20px}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+.hero blockquote{margin:18px 0;padding:0 0 0 16px;border-left:3px solid #7ddfbb}.hero blockquote p+p{margin-top:8px}.hero code{background:#275258;color:#effffc}.hero .actions{flex-wrap:wrap}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--source);padding:15px;border-radius:8px;line-height:1.65}pre code{padding:0}.copy input[type=checkbox]{width:14px;min-height:0;margin-left:-6px}li:has(input[type=checkbox]){list-style:none}.copy{overflow-wrap:anywhere}#s2 table:last-child td{font-variant-numeric:tabular-nums}@media(max-width:760px){.inputs label{min-width:0}input{min-width:0} .inputs{grid-template-columns:repeat(2,minmax(0,1fr))}}@media print{.hero code{color:#122f36;background:none}}
+</style></head><body id="top">
+<header><nav><a href="#top" class="brand">BANKING77</a><div class="links"><a href="#s2">验证结果</a><a href="#s4">实验设计</a><a href="#calc">预算</a><a href="#s6">训练队列</a><a href="#s7">分工</a></div></nav></header>
+<main><div class="hero"><div class="caps">NLP　 /　 BANKING77　 /　 RTX 4090D</div><h1>BANKING77 项目计划：基于混淆矩阵的树形决策与大语言模型后训练</h1>
+<p>自然语言处理课程大作业 · 选题三<br>单卡执行版，5 人小组，建议周期 14 天</p>
+<blockquote>
+<p><strong>研究问题</strong>　把易混类别安排在同一个十位下，能否改善 Qwen3 的银行客服意图识别和概率校准？</p>
+<p><strong>当前选择</strong>　在已租用的 AutoDL RTX 4090D 24GB 上串行训练，优先完成 1.7B 的 SFT 和树形决策对照。运行目录为 <code>/root/autodl-tmp/banking77</code>。本次共安排 18 组，首轮 5 组通过检查后自动补齐 13 组。仅在实例数据盘归档，校验通过且 GPU 空闲后自动关机。</p>
+</blockquote>
+<p><strong>首个结果</strong>　SFT 第 1 轮在 770 条验证样本上答对 668 条，准确率 86.75%。其余实验以队列日志为准。</p>
+<p>已完成数据划分、CPU 预实验、77 类概率及梯度核对、GPU 上的 LoRA 保存和重载验证。Qwen3-1.7B 在 32 条训练样本上达到 100% 拟合率，重载前后对数概率最大差为 0，显存峰值 11.81 GiB。这项检查不衡量泛化能力。官方测试集和校准集尚未用于训练或评估。</p>
+<div class="actions"><a class="call" href="#calc">估算卡时与费用</a><a href="./BANKING77-项目计划.md">Markdown 计划 ↗</a><a href="./BANKING77-4090D训练包.zip">训练包 ↗</a></div></div><section class="copy" id="s1"><h2><span>01</span>研究目标</h2>
+<h3>1.1 从一个易混类别对出发</h3>
+<p>训练数据里有两类相似的问题，一类用户想知道一次性虚拟卡有什么使用限制，另一类想知道如何申请一次性虚拟卡。初步分类器在五折预测中把它们互相错认了 33 次。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>方案</th>
+<th align="right">查询使用限制</th>
+<th align="right">申请虚拟卡</th>
+<th>模型在哪一步区分二者</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>集中编号</td>
+<td align="right"><code>12</code></td>
+<td align="right"><code>18</code></td>
+<td>先选十位 1，再用个位区分</td>
+</tr>
+<tr>
+<td>分散编号</td>
+<td align="right"><code>12</code></td>
+<td align="right"><code>40</code></td>
+<td>选择十位时就要区分</td>
+</tr>
+</tbody></table></div>
+<p>如果易混类别共享十位，模型可能更容易选对大组，但组内分类可能更难。我们将分别计算这两步的损失，解释最终性能变化。即使两种编号准确率相近，也能检验两步的难度是否发生了转移。</p>
+<h3>1.2 按优先级安排研究内容</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>优先级</th>
+<th>要回答的问题</th>
+<th>交付结果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>P0 课程必做</td>
+<td>自由生成和结构化概率决策有何差异？SFT 和 Listwise 训练各带来多少改善？</td>
+<td>原模型、SFT、Listwise 对照表，四项课程指标及消融</td>
+</tr>
+<tr>
+<td>P1 主研究</td>
+<td>易混类别的编号分组影响准确率、置信度和决策稳定性吗？</td>
+<td>随机、集中、分散三种编号对照，分步损失图，多种子统计</td>
+</tr>
+<tr>
+<td>P2 泛化与加分</td>
+<td>结论是否随模型规模变化？后训练会损害其他决策能力吗？</td>
+<td>0.6B、1.7B、4B 趋势图，BoolQ 零样本迁移表</td>
+</tr>
+<tr>
+<td>P3 追加实验</td>
+<td>编号变化和训练种子各自影响多大？</td>
+<td>R/C/D 三组分别完成 3 × 3 交叉重复</td>
+</tr>
+</tbody></table></div>
+<p>方法参考 <a href="https://arxiv.org/html/2610.02076v3">LLM-as-Jev 第 3 节</a>及<a href="https://doi.org/10.1016/j.jocs.2018.01.006">基于混淆矩阵构建类别层次的研究</a>。小组重点检验编号设计对树形决策的影响，并公开可重复的构图、分配和评估过程。</p>
+</section><section class="copy" id="s2"><h2><span>02</span>数据与已完成的预实验</h2>
+<h3>2.1 固定划分</h3>
+<p><a href="https://huggingface.co/datasets/PolyAI/banking77">BANKING77</a> 包含 77 个意图。公开训练集共 10,003 条，采用种子 42 分层划分。忽略大小写并合并连续空白后发现 4 组重复文本，均留在训练部分，同组样本进入同一折。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>数据</th>
+<th align="right">数量</th>
+<th>允许用途</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>训练集</td>
+<td align="right">8,463</td>
+<td>构建混淆图、生成编号、训练模型</td>
+</tr>
+<tr>
+<td>验证集</td>
+<td align="right">770</td>
+<td>每类 10 条，选超参数和检查点，诊断错误</td>
+</tr>
+<tr>
+<td>校准集</td>
+<td align="right">770</td>
+<td>每类 10 条，拟合温度参数</td>
+</tr>
+<tr>
+<td>官方测试集</td>
+<td align="right">3,080</td>
+<td>实验清单和模型冻结后统一评估</td>
+</tr>
+</tbody></table></div>
+<p>原始 GitHub 数据与 Hugging Face 的类别顺序不同。跨来源按类别名对齐，使用原始 CSV 时按训练包 <code>data/split.csv</code> 的记录号划分。编号按字符串保存，保留前导零。样本最少的类别划分后只有 15 条训练样本，分析时单列小样本类别的召回率。</p>
+<h3>2.2 构图与编号分配</h3>
+<ol>
+<li>仅在 8,463 条训练样本上做五折预测。每折用另四折拟合词级 unigram、bigram TF-IDF 和类别中心，按余弦相似度分类。</li>
+<li>将类别 i 被错分为 j 和 j 被错分为 i 的次数相加，作为两类之间的边权。</li>
+<li>固定编号为 <code>00</code> 至 <code>76</code>，前七组各 10 类，末组 7 类。以十位相同的类别对之间的边权总和为优化目标。</li>
+<li>用种子 17、29、43 分别生成随机映射。集中方案每轮选择令目标增幅最大的一次交换，分散方案选择降幅最大的一次交换，直到没有改进。这样得到原始映射 1 份、随机映射 3 份、集中及分散映射各 3 份。</li>
+</ol>
+<h3>2.3 预实验结果</h3>
+<p>TF-IDF 分类器的五折折外准确率为 <strong>78.32%</strong>，共错分 1,835 次。固定映射后，在全部训练样本上重新拟合分类器，验证准确率为 <strong>80.13%</strong>，共错分 153 次。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>编号方案</th>
+<th align="right">训练折外错分中，真实类和预测类同十位的比例</th>
+<th align="right">验证错分中，真实类和预测类同十位的比例</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>原始 L</td>
+<td align="right">17.17%</td>
+<td align="right">13.73%</td>
+</tr>
+<tr>
+<td>随机 R</td>
+<td align="right">10.55%</td>
+<td align="right">11.55%</td>
+</tr>
+<tr>
+<td>集中 C</td>
+<td align="right">57.33%</td>
+<td align="right">51.63%</td>
+</tr>
+<tr>
+<td>分散 D</td>
+<td align="right">0.29%</td>
+<td align="right">1.09%</td>
+</tr>
+</tbody></table></div>
+<p>表中分母为错分次数，R、C、D 对三份映射取平均。所有方案使用相同的分类器预测。<strong>这个结果只验证了三种编号确实能把易混类别分到不同位置，不能据此判断 Qwen3 的准确率会提高。</strong></p>
+<h3>2.4 Qwen3-1.7B 原模型的验证结果</h3>
+<p>在同一份 770 条验证样本上，原模型使用原始编号 L，关闭思考模式。下表是微调前的结果。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>决策方式</th>
+<th align="right">答对数</th>
+<th align="right">准确率</th>
+<th align="right">Macro-F1</th>
+<th align="right">ECE（15 箱）</th>
+<th align="right">非法输出</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>自由生成</td>
+<td align="right">140</td>
+<td align="right">18.18%</td>
+<td align="right">0.1530</td>
+<td align="right">0.6881</td>
+<td align="right">45</td>
+</tr>
+<tr>
+<td>树形决策</td>
+<td align="right">153</td>
+<td align="right">19.87%</td>
+<td align="right">0.1625</td>
+<td align="right">0.6821</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>两位全局归一化</td>
+<td align="right">153</td>
+<td align="right">19.87%</td>
+<td align="right">0.1625</td>
+<td align="right">0.6822</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>末组容量校正</td>
+<td align="right">153</td>
+<td align="right">19.87%</td>
+<td align="right">0.1625</td>
+<td align="right">0.6817</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>树形决策多答对 13 条。其中 10 条来自自由生成格式非法的 45 条，另外 3 条来自格式合法但分类错误的样本。自由生成答对的 140 条，树形决策也全部答对。后续对 SFT 和 Listwise 同时比较两种读出，分别统计格式问题和意图识别错误。三种结构化方法的准确率相同，树形和全局归一化仍有 1 条预测不同。</p>
+<p>原模型在此提示下明显落后于 TF-IDF。完成训练后，应先比较模型与 TF-IDF 的验证表现，再判断编号策略有无增益。所有方法的最终对照使用同一份封存测试集。</p>
+<h3>2.5 SFT 首次验证</h3>
+<p>SFT 第 1 轮完成后，采用相同提示和树形决策，在 770 条验证样本上答对 <strong>668 条</strong>，准确率 <strong>86.75%</strong>，Macro-F1 <strong>0.8675</strong>，ECE <strong>0.0107</strong>。相对原模型树形决策，准确率变化为 +66.88 个百分点。对比原模型，522 条由错变对、7 条由对变错。比 TF-IDF 多答对 51 条。这个结果来自两轮训练中的第一个检查点。第 2 轮和其余组别仍需验证，暂不能据此判断训练目标与编号策略的优劣。</p>
+</section><section class="copy" id="s3"><h2><span>03</span>训练与推理方案</h2>
+<h3>3.1 提示和编号</h3>
+<p>已核对 <a href="https://huggingface.co/Qwen/Qwen3-0.6B">Qwen3-0.6B</a>、<a href="https://huggingface.co/Qwen/Qwen3-1.7B">1.7B</a> 和 <a href="https://huggingface.co/Qwen/Qwen3-4B">4B</a> 的分词器及模板文件。直接使用 0–76 时，10 个编号为单 token，67 个为双 token。补零后 77 个编号均为两个 token，便于控制长度差异。</p>
+<p>采用英文模板，关闭思考模式，逐行列出 77 个编号和类别名称，最后放用户问题。实测 10,003 条原始训练样本，含答案和结束符的序列平均 531.74 token，最长 614。建议上限 768，动态填充并检查截断。</p>
+<p>主实验固定类别展示顺序，只替换每行编号和相应训练答案。预测后按当前映射还原类别名。顺序扰动实验单独打乱完整的“编号＋类别名”行，防止混淆编号与位置的影响。</p>
+<h3>3.2 两种决策方式</h3>
+<ul>
+<li><strong>自由生成</strong>　同一提示下贪心生成，最多 6 个新 token，不限制可生成的词。去掉结束符与首尾空白后，结果必须完整匹配 <code>00</code> 至 <code>76</code>。非法输出计错，单列非法率。</li>
+<li><strong>结构化决策</strong>　先计算十位 0–7 的条件概率，再并行计算八种十位前缀下的个位概率。十位为 7 时，只允许个位 0–6。枚举全部 77 个叶子，选联合概率最大的类别。避免先贪心选定十位而漏掉全局最优类别。</li>
+</ul>
+<h3>3.3 两种训练目标</h3>
+<p>设输入为 x，正确编号为 ab。q 表示在当前节点的合法数字上做 softmax 得到的条件概率。</p>
+<ul>
+<li><strong>SFT</strong> 只对答案的两位数字和结束符计算全词表交叉熵，屏蔽输入及填充位置。</li>
+<li><strong>Tree Listwise</strong> 直接最大化正确叶子的概率。教师强制训练只计算正确路径的两个节点，评估时计算完整的 77 类分布。</li>
+</ul>
+<pre><code class="language-text">Q(ab | x) = q(a | x) × q(b | x,a)
+L_tree    = −log q(a | x) − log q(b | x,a)
+</code></pre>
+<p>初始配置为 BF16、LoRA 秩 16、α 32、dropout 0.05，覆盖 q/k/v/o 和 gate/up/down 投影。采用 AdamW，学习率 1e-4，预热 5%，训练 2 轮。微批量 4、梯度累积 8，有效批量 32。每轮按验证集结构化 Macro-F1 选检查点，同分选较早轮次。</p>
+<h3>3.4 两项无需重新训练的消融</h3>
+<ol>
+<li><strong>比较局部和全局归一化。</strong> 在同一组模型输出上，分别使用树内局部归一化，以及两位数字的全词表对数概率之和在 77 类上统一归一化。原论文使用含闭括号的后缀，本项目采用固定两位数字，报告中说明这一差异。</li>
+<li><strong>检查末组偏差。</strong> 所有 logits 为 0 时，前 70 类各得 1/80，末 7 类各得 1/56。尝试给十位 logit 加上该组容量的自然对数，使全零时每类均为 1/77。比较修正前后的末组召回率、Macro-F1 和 ECE。</li>
+</ol>
+</section><section class="copy" id="s4"><h2><span>04</span>实验矩阵与追加条件</h2>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>组别</th>
+<th>训练方式</th>
+<th>编号</th>
+<th>对照目的</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>B</td>
+<td>原模型，不更新</td>
+<td>原始</td>
+<td>生成与结构化决策起点</td>
+</tr>
+<tr>
+<td>S</td>
+<td>SFT</td>
+<td>原始</td>
+<td>常规微调收益</td>
+</tr>
+<tr>
+<td>L</td>
+<td>Tree Listwise</td>
+<td>原始</td>
+<td>固定编号，更换训练目标</td>
+</tr>
+<tr>
+<td>R</td>
+<td>Tree Listwise</td>
+<td>随机</td>
+<td>测量随机编号的波动</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Tree Listwise</td>
+<td>集中</td>
+<td>检验易混类别共享十位的效果</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Tree Listwise</td>
+<td>分散</td>
+<td>检验易混类别提前分开的效果</td>
+</tr>
+<tr>
+<td>SC</td>
+<td>SFT</td>
+<td>集中</td>
+<td>检验 SFT 是否也受益于集中编号</td>
+</tr>
+</tbody></table></div>
+<p><strong>主比较为 C 与 R 在结构化读出下的 Macro-F1 配对差。</strong> D 与 R 检验反方向，L 与 S 比较训练目标，<code>(C−L)−(SC−S)</code> 检查编号影响是否随训练目标变化。每对实验保持基础模型、训练样本顺序、LoRA 初始化和验证规则一致。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>模型和实验组</th>
+<th align="right">新增训练次数</th>
+<th align="right">累计</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>首轮</td>
+<td>1.7B 的 S、L、R、C、D，训练种子 101，映射种子 17</td>
+<td align="right">5</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td>补齐主实验</td>
+<td>加入 SC，补齐 6 组各 3 个训练种子</td>
+<td align="right">13</td>
+<td align="right">18</td>
+</tr>
+<tr>
+<td>规模对照</td>
+<td>0.6B 跑 S/L/R/C/D，4B 跑 S/L/R/C，均用首轮种子</td>
+<td align="right">9</td>
+<td align="right">27</td>
+</tr>
+<tr>
+<td>加强验证</td>
+<td>1.7B 的 R/C/D 各补 6 次，覆盖 3 个映射种子 × 3 个训练种子</td>
+<td align="right">18</td>
+<td align="right">45</td>
+</tr>
+</tbody></table></div>
+<p>各规模另评估原模型 B，不计训练次数。主实验先配对使用 101/17、102/29、103/43。若三组差异方向不一致，优先做完整交叉实验，区分训练种子与映射变化的影响。所有追加决定基于验证集和剩余算力，在查看测试结果前确定。</p>
+<h3>后续单卡扩展</h3>
+<p>计划表的 27 次、45 次是逐步增加的累计数量，已经包含首轮 5 次。当前只安排 1.7B 的 18 组，27 组与 45 组留作备选。若剩余时间允许，分别换到 0.6B 和 4B 验证规模趋势。4B 从微批量 1 和梯度检查点开始，保持有效批量 32，确认显存和耗时后才安排整组。所有规模使用同一张卡。</p>
+</section><section class="copy" id="s5"><h2><span>05</span>评估与报告</h2>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>统一计算方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Accuracy、Macro-F1</td>
+<td>官方测试集 3,080 条，固定 77 类。非法生成计错，保留对应真实类别的假阴性</td>
+</tr>
+<tr>
+<td>ECE</td>
+<td>结构化预测取最高概率，按 15 个等宽区间计算。另报自由生成序列的置信度与 ECE，区分两种置信度含义</td>
+</tr>
+<tr>
+<td>平均推理延迟</td>
+<td>同卡、同精度、batch=1，预热 32 次，每类抽 4 条共 308 条，重复 3 次。前后同步设备，含分词、推理和解析，报告均值与 P95</td>
+</tr>
+<tr>
+<td>校准与可解释性</td>
+<td>用独立校准集最小化 NLL 拟合单一<a href="https://arxiv.org/abs/1706.04599">温度参数</a>，比较校准前后 ECE、NLL。拆分十位和给定真实十位时的个位损失</td>
+</tr>
+<tr>
+<td>顺序稳定性</td>
+<td>1.7B 首轮 B/S/L/R/C/D 各做 3 次固定行重排，记录预测翻转率、平均和最差准确率</td>
+</tr>
+<tr>
+<td>迁移能力</td>
+<td>在 <a href="https://huggingface.co/datasets/google/boolq">BoolQ</a> 公开验证集 3,270 条上评估 B/S/L/C。固定 Yes/No 提示，不再训练或调温度，报告相对 B 的变化</td>
+</tr>
+</tbody></table></div>
+<p>主表展示每次配对差、均值和标准差。对相同样本索引进行 2,000 次配对 bootstrap，给出 95% 区间，注明该区间只反映已训练模型的样本不确定性。跨硬件只比较任务指标，方法延迟统一在同型号设备上重测。</p>
+<p><strong>建议报告图表</strong>　两位决策树与易混对示意图、训练目标与读出的交叉对照表、十位和个位损失分解图、校准可靠性图、模型规模与 BoolQ 迁移表。至少保留一个集中编号改善的实例和一个失败实例，若没有相应实例则如实说明。</p>
+</section><section id="calc"><form id="budget">
+<div class="head"><div><div class="caps">AUTODL　/　RTX 4090D　/　QWEN3-1.7B</div><h2>单卡训练预算</h2></div><button type="reset">恢复实测初值</button></div>
+<p class="small">每组训练两轮，共处理 16,926 条训练样本和 1,540 条验证样本。初始值取自 SFT 第 1 轮训练和验证。可用后续日志里的速度更新估算。</p>
+<div class="quick"><button type="button" data-n="1">单组</button><button type="button" data-n="5">首轮 5 组</button><button type="button" data-n="13">追加 13 组</button><button type="button" data-n="18">累计 18 组</button><button type="button" data-n="36">交叉重复共 36 组</button></div>
+<div class="inputs">
+<label>训练组数<input id="n" type="number" min="1" max="1000" step="1" required value="18"></label>
+<label>训练速度（条 / 秒）<input id="train" type="number" min="0.001" step="any" required value="14.74"></label>
+<label>验证速度（条 / 秒）<input id="valid" type="number" min="0.001" step="any" required value="23.53"></label>
+<label>机动时间（%）<input id="extra" type="number" min="0" step="any" required value="10"></label>
+<label>其他开机时间（分钟）<input id="other" type="number" min="0" step="any" required value="0"></label>
+<label>订单单价（元 / 小时）<input id="price" type="number" min="0" step="any" placeholder="按订单填写"></label></div>
+<div class="numbers" aria-live="polite"><div><small>单组训练与验证</small><b id="unit"></b></div><div><small>预计总开机时间</small><b id="hours"></b></div><div><small>预计租卡费用</small><b id="cash"></b></div></div>
+<p id="message"></p><p class="fine">该表只估算 1.7B 串行实验。单组时间不含机动时间。总开机时间计入机动比例和额外分钟数。环境准备、基线、保存、测试、空闲等时间可填入“其他开机时间”。不含存储等费用。</p></form></section><section class="copy" id="s6"><h2><span>06</span>RTX 4090D 单卡执行与预算</h2>
+<h3>6.1 当前队列</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>运行目录名</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检查</td>
+<td><code>1.7B_smoke</code></td>
+<td>32 条训练样本过拟合与重载一致性，仅检查代码</td>
+</tr>
+<tr>
+<td>原模型</td>
+<td><code>1.7B_B_dev</code></td>
+<td>在全部 770 条验证样本上评估生成和 3 种结构化读出</td>
+</tr>
+<tr>
+<td>1</td>
+<td><code>1.7B_S_L_s101</code></td>
+<td>SFT 原始编号</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>1.7B_L_L_s101</code></td>
+<td>树形训练原始编号</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>1.7B_R_R17_s101</code></td>
+<td>树形训练随机编号</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>1.7B_C_C17_s101</code></td>
+<td>树形训练集中编号</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>1.7B_D_D17_s101</code></td>
+<td>树形训练分散编号</td>
+</tr>
+</tbody></table></div>
+<p>启动参数为训练种子 101、映射种子 17、2 轮、学习率 1e-4。每组 530 次优化器更新。每轮评估树形、全局归一化和末组校正读出，按验证集树形 Macro-F1 保存最佳适配器。该队列不会自动做官方测试、温度校准、BoolQ、额外的自由生成对照或延迟测试。</p>
+<p>在 AutoDL 终端查看状态和日志。</p>
+<pre><code class="language-bash">cd /root/autodl-tmp/banking77
+.venv/bin/python status.py
+cat results18/status.json
+tail -n 12 logs/first.log
+if [ -f logs/main18.log ]; then tail -n 8 logs/main18.log; fi
+</code></pre>
+<p>队列按顺序运行，出错后停止安排新组。在项目目录创建空文件 <code>PAUSE</code> 可让队列在当前任务完成后暂停。首轮 5 组有 4 小时启动限制，后续 13 组独立运行。暂停会中止当前自动续跑与关机流程。普通按量实例在关机前持续计费，关闭终端不会停费，详见 <a href="https://www.autodl.com/docs/price/">AutoDL 计费说明</a>。</p>
+<h3>6.2 按实际速度复算</h3>
+<p>每轮训练集 8,463 条，共 4,500,849 个非填充 token（含两位编号和结束符）。树形训练不需要结束符损失。每组训练处理 16,926 条，加每轮 770 条验证。首轮 5 组共涉及 84,630 条训练样本次和 7,700 条训练期间验证样本次。</p>
+<pre><code class="language-text">每组小时 ≈ (16,926 ÷ 训练条数每秒 + 1,540 ÷ 验证条数每秒) ÷ 3,600
+训练费用 ≈ 开机总小时 × 实例订单每小时单价
+</code></pre>
+<p>SFT 第 1 轮从第 5 步开始统计，训练吞吐中位数为 14.74 条/秒，训练日志记录的峰值显存为 12.61 GiB。带 LoRA 的结构化验证吞吐为 23.53 条/秒。暂按两项速度估算，单组约 20 分钟。加 10% 机动时间后，首轮 5 组约 1.85 小时，补齐 1.7B 的 18 组累计约 6.68 小时。树形训练的速度还需实测。</p>
+<p>上述估算只覆盖训练和每轮验证。环境准备、原模型评估、后续测试和开机空闲时间另计。订单时价未知，交互表中留空，可按实际租价填写。</p>
+<h3>6.3 续跑与关机</h3>
+<p>后台任务 <code>banking77_18</code> 等待首轮通过，复核两次验证、权重和样本编号后，复用已有检查点。第 6 组是 SC，种子 101。第 7 至 18 组分别以 102、103 训练 S/L/R/C/D/SC。模型规模固定为 1.7B，未安排跨规模实验。</p>
+<p>全部完成后，服务器在 <code>results18/</code> 生成 <code>summary.csv</code>、<code>audit.json</code>、<code>BANKING77-Qwen3-1.7B-18.zip</code> 及 <code>SHA256SUMS</code>。压缩包包含各组最优 LoRA 权重、逐题预测、划分、代码和日志，公开基座权重单独保留在实例内。逐文件核验压缩包，确认没有其他 GPU 进程后才调用 <a href="https://api.autodl.com/docs/save_money/">AutoDL 关机命令</a>。若训练失败或核验未通过，保留现场并停止自动关机，开机仍可能计费。</p>
+<p>这批结果只保存在实例数据盘，不下载到个人电脑。压缩包与原始文件同盘，释放实例会丢失这两份数据。参见 <a href="https://api.autodl.com/docs/instance_data/">AutoDL 实例数据保留说明</a>。</p>
+<h3>6.4 实验验收</h3>
+<ul>
+<li><input disabled="" type="checkbox"> 各组都有 <code>done.json</code>、<code>selection.json</code>、两轮验证指标、逐样本分数和 <code>best/adapter_model.safetensors</code>。</li>
+<li><input disabled="" type="checkbox"> 核对 S/L 和 R/C/D 的输入顺序、种子、训练批量一致。依据各自的编号表还原类别后才能比较逐题结果。</li>
+<li><input disabled="" type="checkbox"> 核对实例数据盘的压缩包和校验文件。记录实例计费与剩余时间。</li>
+<li><input disabled="" type="checkbox"> 后续另行决定是否增加规模对照。冻结全部模型与评估协议后，才使用预留校准样本和官方测试集。</li>
+</ul>
+</section><section class="copy" id="s7"><h2><span>07</span>五人分工与 14 天排期</h2>
+<p>具体截止日以课程通知为准。下表用 A–E 作为成员占位，实际贡献比例在收尾时按工作记录填写。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>成员</th>
+<th>负责内容</th>
+<th>可验收成果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A</td>
+<td>数据与编号</td>
+<td>固定划分、混淆图、10 份映射、数据一致性检查</td>
+</tr>
+<tr>
+<td>B</td>
+<td>推理与效率</td>
+<td>自由生成、77 类概率计算、分支修正、同步计时</td>
+</tr>
+<tr>
+<td>C</td>
+<td>训练</td>
+<td>SFT、Tree Listwise、LoRA、检查点与恢复</td>
+</tr>
+<tr>
+<td>D</td>
+<td>算力与复现</td>
+<td>单卡环境、实测卡时、训练队列、费用记录及备份</td>
+</tr>
+<tr>
+<td>E</td>
+<td>统计与展示</td>
+<td>校准、迁移、配对统计、图表、报告与录屏统筹</td>
+</tr>
+</tbody></table></div>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>任务</th>
+<th>完成条件</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>第 1–2 天</td>
+<td>A/B 核对数据与编号，C/D 准备训练环境，E 定义结果表</td>
+<td>标签可往返，概率与参考实现一致，明确主指标</td>
+</tr>
+<tr>
+<td>第 3 天</td>
+<td>C/D 完成单卡小规模试跑</td>
+<td>32 条可过拟合，检查点可重载，更新费用与排期</td>
+</tr>
+<tr>
+<td>第 4–6 天</td>
+<td>B/C/D 跑 1.7B 首轮，A/E 做验证误差分析</td>
+<td>B/S/L/R/C/D 验证结果齐全，定位主要误差来源</td>
+</tr>
+<tr>
+<td>第 7–10 天</td>
+<td>补齐重复、SC 和规模对照，按预算追加实验</td>
+<td>冻结配置、检查点、温度和最终测试清单</td>
+</tr>
+<tr>
+<td>第 11–12 天</td>
+<td>B/E 统一测试，A 复核样本，C/D 核对日志</td>
+<td>四项必做指标、消融、误差分解和 BoolQ 表可从预测文件复算</td>
+</tr>
+<tr>
+<td>第 13–14 天</td>
+<td>全员核对报告、PPT 和录屏</td>
+<td>复核数字、贡献占比和文件版本，预留提交时间</td>
+</tr>
+</tbody></table></div>
+<p>如遇算力或时间不足，依次暂停额外交叉重复、4B 对照。保留原模型、两种训练目标、两种决策方式、核心编号消融和四项课程指标。</p>
+</section><section class="copy" id="s8"><h2><span>08</span>验收与提交</h2>
+<p>课程总分 36 分，报告 20 分，PPT 展示录屏 16 分，其中创新与进一步建模占 6 分。展示从同一对意图的两套编号开始，先解释分歧发生在哪一步，再展示配对结果、反例与迁移表现。</p>
+<ul>
+<li><input disabled="" type="checkbox"> Word 报告和纯文字版内容一致，包含研究问题、算法图、公式或伪代码、实验设置、结果、局限与参考来源。</li>
+<li><input disabled="" type="checkbox"> 代码附环境版本、运行命令、数据划分、映射、种子和指标复算说明。保留每条样本的真实类别、预测编号、77 类对数概率和生成文本。</li>
+<li><input disabled="" type="checkbox"> PPT 与录屏中的数字均能追溯到结果文件。注明五人实际贡献比例，合计 100%。</li>
+<li><input disabled="" type="checkbox"> 将 CPU 预实验、Qwen3 正式结果、费用估算与真实账单分列，未完成的实验只列为后续工作。</li>
+</ul>
+<h3>配套材料</h3>
+<ul>
+<li><a href="./BANKING77-4090D%E8%AE%AD%E7%BB%83%E5%8C%85.zip">单卡训练代码与运行记录</a> 含首轮启动时的代码、配置、公开训练数据、检查和基线记录。该包是早期快照，服务器续跑和自动关机设置以第 6 节为准。模型权重与后续运行结果保存在实例数据盘。</li>
+<li><a href="./BANKING77-%E9%A2%84%E5%AE%9E%E9%AA%8C%E4%B8%8E%E5%88%86%E5%B7%A5%E5%8C%85.zip">预实验与分工包</a> 含划分、TF-IDF 构图、编号映射和独立校验脚本。<code>run_matrix.csv</code> 中的 45 行为备选训练清单，实际进度以服务器日志为准。</li>
+<li><a href="#calc">单卡算力预算表</a> 可按实际速度和单价调整排期。</li>
+</ul>
+</section><footer>Qwen3-1.7B　·　BANKING77　　<a href="#top">回到顶部 ↑</a></footer></main><script>const el=id=>document.getElementById(id),v=id=>Number(el(id).value);
+const form=el('budget'),buttons=Array.from(form.querySelectorAll('[data-n]'));
+function calc(){
+ let n=v('n'), per=(16926/v('train')+1540/v('valid'))/60, total=(per*n*(1+v('extra')/100)+v('other'))/60;
+ const empty=el('price').value==='', ok=form.checkValidity()&&Number.isFinite(total)&&Number.isFinite(total*v('price'));
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.n)===n)));
+ el('unit').textContent=ok?per.toFixed(1)+' 分钟':'—';
+ el('hours').textContent=ok?total.toFixed(2)+' 小时':'—';
+ el('cash').textContent=ok?(empty?'待填单价':'¥'+(total*v('price')).toFixed(2)):'—';
+ el('message').classList.toggle('alert',!ok||total>=4);
+ el('message').textContent=!ok?'请输入正整数训练组数、正数速度和非负时间与单价。':total>=4?'本次安排共 18 组，首轮 5 组通过检查后补齐 13 组。4 小时启动限制仅适用于首轮。':'本次仅在服务器数据盘归档。修改预算表不会改变服务器任务或关机设置。';
+}
+buttons.forEach(b=>b.addEventListener('click',()=>{el('n').value=b.dataset.n;calc()}));
+form.addEventListener('input',calc);form.addEventListener('reset',()=>setTimeout(calc,0));form.addEventListener('submit',e=>e.preventDefault());calc();</script></body></html>

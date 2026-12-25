@@ -1,0 +1,39 @@
+{
+  "run": "1.7B_SR_R43_s103",
+  "group": "SR",
+  "seed": 103,
+  "book": "R43",
+  "objective": "SFT",
+  "folder": "next_stage/runs",
+  "epoch": 2,
+  "n": 770,
+  "reload_changed": 0,
+  "max_logp_delta": 0.0,
+  "tree_ms_per_sample": 34.90634794746126,
+  "gen_ms_per_sample": 41.22675934975798,
+  "root_nll": 0.27680063247680664,
+  "units_nll": 0.12261027097702026,
+  "root_accuracy": 0.9272727370262146,
+  "dev_selected_macro_f1": 0.9140557368372897,
+  "weights_sha256": "05670b82f91ece805304b9d00ffd38ff7d127756c431ad91d20dd9d1bc62dc86",
+  "tree": {
+    "correct": 704,
+    "accuracy": 0.9142857142857143,
+    "macro_f1": 0.9140557368372897,
+    "invalid": 0,
+    "ece15": 0.026901305844257404
+  },
+  "generation": {
+    "correct": 704,
+    "accuracy": 0.9142857142857143,
+    "macro_f1": 0.9139125970817499,
+    "invalid": 0,
+    "ece15": 0.028211684844291866
+  },
+  "left_only": 1,
+  "right_only": 1,
+  "changes": 4,
+  "recovered_invalid": 0,
+  "delta_macro_f1": 0.00014313975553981173,
+  "sha256": "3aadbbe6ede2fc68e92dba9ab7fbafec6486ac7f9f4cf8e08a03278d92a86edf"
+}

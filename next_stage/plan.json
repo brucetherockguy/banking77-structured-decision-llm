@@ -1,0 +1,985 @@
+{
+  "training": [
+    {
+      "run": "1.7B_SR_R17_s101",
+      "group": "SR",
+      "seed": 101,
+      "book": "R17",
+      "objective": "SFT"
+    },
+    {
+      "run": "1.7B_SD_D17_s101",
+      "group": "SD",
+      "seed": 101,
+      "book": "D17",
+      "objective": "SFT"
+    },
+    {
+      "run": "1.7B_SR_R29_s102",
+      "group": "SR",
+      "seed": 102,
+      "book": "R29",
+      "objective": "SFT"
+    },
+    {
+      "run": "1.7B_SD_D29_s102",
+      "group": "SD",
+      "seed": 102,
+      "book": "D29",
+      "objective": "SFT"
+    },
+    {
+      "run": "1.7B_SR_R43_s103",
+      "group": "SR",
+      "seed": 103,
+      "book": "R43",
+      "objective": "SFT"
+    },
+    {
+      "run": "1.7B_SD_D43_s103",
+      "group": "SD",
+      "seed": 103,
+      "book": "D43",
+      "objective": "SFT"
+    },
+    {
+      "run": "1.7B_HL50_L_s101",
+      "group": "HL50",
+      "book": "L",
+      "seed": 101,
+      "objective": "Hybrid",
+      "tree_weight": 0.5
+    },
+    {
+      "run": "1.7B_HC50_C17_s101",
+      "group": "HC50",
+      "book": "C17",
+      "seed": 101,
+      "objective": "Hybrid",
+      "tree_weight": 0.5
+    },
+    {
+      "run": "1.7B_HL50_L_s102",
+      "group": "HL50",
+      "book": "L",
+      "seed": 102,
+      "objective": "Hybrid",
+      "tree_weight": 0.5
+    },
+    {
+      "run": "1.7B_HC50_C29_s102",
+      "group": "HC50",
+      "book": "C29",
+      "seed": 102,
+      "objective": "Hybrid",
+      "tree_weight": 0.5
+    },
+    {
+      "run": "1.7B_HL50_L_s103",
+      "group": "HL50",
+      "book": "L",
+      "seed": 103,
+      "objective": "Hybrid",
+      "tree_weight": 0.5
+    },
+    {
+      "run": "1.7B_HC50_C43_s103",
+      "group": "HC50",
+      "book": "C43",
+      "seed": 103,
+      "objective": "Hybrid",
+      "tree_weight": 0.5
+    },
+    {
+      "run": "1.7B_HL25_L_s101",
+      "group": "HL25",
+      "book": "L",
+      "seed": 101,
+      "objective": "Hybrid",
+      "tree_weight": 0.25
+    },
+    {
+      "run": "1.7B_HC25_C17_s101",
+      "group": "HC25",
+      "book": "C17",
+      "seed": 101,
+      "objective": "Hybrid",
+      "tree_weight": 0.25
+    },
+    {
+      "run": "1.7B_HL25_L_s102",
+      "group": "HL25",
+      "book": "L",
+      "seed": 102,
+      "objective": "Hybrid",
+      "tree_weight": 0.25
+    },
+    {
+      "run": "1.7B_HC25_C29_s102",
+      "group": "HC25",
+      "book": "C29",
+      "seed": 102,
+      "objective": "Hybrid",
+      "tree_weight": 0.25
+    },
+    {
+      "run": "1.7B_HL25_L_s103",
+      "group": "HL25",
+      "book": "L",
+      "seed": 103,
+      "objective": "Hybrid",
+      "tree_weight": 0.25
+    },
+    {
+      "run": "1.7B_HC25_C43_s103",
+      "group": "HC25",
+      "book": "C43",
+      "seed": 103,
+      "objective": "Hybrid",
+      "tree_weight": 0.25
+    },
+    {
+      "run": "1.7B_HL75_L_s101",
+      "group": "HL75",
+      "book": "L",
+      "seed": 101,
+      "objective": "Hybrid",
+      "tree_weight": 0.75
+    },
+    {
+      "run": "1.7B_HC75_C17_s101",
+      "group": "HC75",
+      "book": "C17",
+      "seed": 101,
+      "objective": "Hybrid",
+      "tree_weight": 0.75
+    },
+    {
+      "run": "1.7B_HL75_L_s102",
+      "group": "HL75",
+      "book": "L",
+      "seed": 102,
+      "objective": "Hybrid",
+      "tree_weight": 0.75
+    },
+    {
+      "run": "1.7B_HC75_C29_s102",
+      "group": "HC75",
+      "book": "C29",
+      "seed": 102,
+      "objective": "Hybrid",
+      "tree_weight": 0.75
+    },
+    {
+      "run": "1.7B_HL75_L_s103",
+      "group": "HL75",
+      "book": "L",
+      "seed": 103,
+      "objective": "Hybrid",
+      "tree_weight": 0.75
+    },
+    {
+      "run": "1.7B_HC75_C43_s103",
+      "group": "HC75",
+      "book": "C43",
+      "seed": 103,
+      "objective": "Hybrid",
+      "tree_weight": 0.75
+    },
+    {
+      "run": "1.7B_S2_L_s101",
+      "group": "S2",
+      "book": "L",
+      "seed": 101,
+      "objective": "SFT2"
+    },
+    {
+      "run": "1.7B_S2_L_s102",
+      "group": "S2",
+      "book": "L",
+      "seed": 102,
+      "objective": "SFT2"
+    },
+    {
+      "run": "1.7B_S2_L_s103",
+      "group": "S2",
+      "book": "L",
+      "seed": 103,
+      "objective": "SFT2"
+    }
+  ],
+  "readout": [
+    {
+      "run": "1.7B_S_L_s101",
+      "group": "S",
+      "seed": 101,
+      "book": "L",
+      "objective": "SFT",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_L_L_s101",
+      "group": "L",
+      "seed": 101,
+      "book": "L",
+      "objective": "Tree",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_R_R17_s101",
+      "group": "R",
+      "seed": 101,
+      "book": "R17",
+      "objective": "Tree",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_C_C17_s101",
+      "group": "C",
+      "seed": 101,
+      "book": "C17",
+      "objective": "Tree",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_D_D17_s101",
+      "group": "D",
+      "seed": 101,
+      "book": "D17",
+      "objective": "Tree",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_SC_C17_s101",
+      "group": "SC",
+      "seed": 101,
+      "book": "C17",
+      "objective": "SFT",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_S_L_s102",
+      "group": "S",
+      "seed": 102,
+      "book": "L",
+      "objective": "SFT",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_L_L_s102",
+      "group": "L",
+      "seed": 102,
+      "book": "L",
+      "objective": "Tree",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_R_R29_s102",
+      "group": "R",
+      "seed": 102,
+      "book": "R29",
+      "objective": "Tree",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_C_C29_s102",
+      "group": "C",
+      "seed": 102,
+      "book": "C29",
+      "objective": "Tree",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_D_D29_s102",
+      "group": "D",
+      "seed": 102,
+      "book": "D29",
+      "objective": "Tree",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_SC_C29_s102",
+      "group": "SC",
+      "seed": 102,
+      "book": "C29",
+      "objective": "SFT",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_S_L_s103",
+      "group": "S",
+      "seed": 103,
+      "book": "L",
+      "objective": "SFT",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_L_L_s103",
+      "group": "L",
+      "seed": 103,
+      "book": "L",
+      "objective": "Tree",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_R_R43_s103",
+      "group": "R",
+      "seed": 103,
+      "book": "R43",
+      "objective": "Tree",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_C_C43_s103",
+      "group": "C",
+      "seed": 103,
+      "book": "C43",
+      "objective": "Tree",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_D_D43_s103",
+      "group": "D",
+      "seed": 103,
+      "book": "D43",
+      "objective": "Tree",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_SC_C43_s103",
+      "group": "SC",
+      "seed": 103,
+      "book": "C43",
+      "objective": "SFT",
+      "folder": "runs"
+    },
+    {
+      "run": "1.7B_SR_R17_s101",
+      "group": "SR",
+      "seed": 101,
+      "book": "R17",
+      "objective": "SFT",
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_SD_D17_s101",
+      "group": "SD",
+      "seed": 101,
+      "book": "D17",
+      "objective": "SFT",
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_SR_R29_s102",
+      "group": "SR",
+      "seed": 102,
+      "book": "R29",
+      "objective": "SFT",
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_SD_D29_s102",
+      "group": "SD",
+      "seed": 102,
+      "book": "D29",
+      "objective": "SFT",
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_SR_R43_s103",
+      "group": "SR",
+      "seed": 103,
+      "book": "R43",
+      "objective": "SFT",
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_SD_D43_s103",
+      "group": "SD",
+      "seed": 103,
+      "book": "D43",
+      "objective": "SFT",
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HL50_L_s101",
+      "group": "HL50",
+      "book": "L",
+      "seed": 101,
+      "objective": "Hybrid",
+      "tree_weight": 0.5,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HC50_C17_s101",
+      "group": "HC50",
+      "book": "C17",
+      "seed": 101,
+      "objective": "Hybrid",
+      "tree_weight": 0.5,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HL50_L_s102",
+      "group": "HL50",
+      "book": "L",
+      "seed": 102,
+      "objective": "Hybrid",
+      "tree_weight": 0.5,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HC50_C29_s102",
+      "group": "HC50",
+      "book": "C29",
+      "seed": 102,
+      "objective": "Hybrid",
+      "tree_weight": 0.5,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HL50_L_s103",
+      "group": "HL50",
+      "book": "L",
+      "seed": 103,
+      "objective": "Hybrid",
+      "tree_weight": 0.5,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HC50_C43_s103",
+      "group": "HC50",
+      "book": "C43",
+      "seed": 103,
+      "objective": "Hybrid",
+      "tree_weight": 0.5,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HL25_L_s101",
+      "group": "HL25",
+      "book": "L",
+      "seed": 101,
+      "objective": "Hybrid",
+      "tree_weight": 0.25,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HC25_C17_s101",
+      "group": "HC25",
+      "book": "C17",
+      "seed": 101,
+      "objective": "Hybrid",
+      "tree_weight": 0.25,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HL25_L_s102",
+      "group": "HL25",
+      "book": "L",
+      "seed": 102,
+      "objective": "Hybrid",
+      "tree_weight": 0.25,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HC25_C29_s102",
+      "group": "HC25",
+      "book": "C29",
+      "seed": 102,
+      "objective": "Hybrid",
+      "tree_weight": 0.25,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HL25_L_s103",
+      "group": "HL25",
+      "book": "L",
+      "seed": 103,
+      "objective": "Hybrid",
+      "tree_weight": 0.25,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HC25_C43_s103",
+      "group": "HC25",
+      "book": "C43",
+      "seed": 103,
+      "objective": "Hybrid",
+      "tree_weight": 0.25,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HL75_L_s101",
+      "group": "HL75",
+      "book": "L",
+      "seed": 101,
+      "objective": "Hybrid",
+      "tree_weight": 0.75,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HC75_C17_s101",
+      "group": "HC75",
+      "book": "C17",
+      "seed": 101,
+      "objective": "Hybrid",
+      "tree_weight": 0.75,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HL75_L_s102",
+      "group": "HL75",
+      "book": "L",
+      "seed": 102,
+      "objective": "Hybrid",
+      "tree_weight": 0.75,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HC75_C29_s102",
+      "group": "HC75",
+      "book": "C29",
+      "seed": 102,
+      "objective": "Hybrid",
+      "tree_weight": 0.75,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HL75_L_s103",
+      "group": "HL75",
+      "book": "L",
+      "seed": 103,
+      "objective": "Hybrid",
+      "tree_weight": 0.75,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_HC75_C43_s103",
+      "group": "HC75",
+      "book": "C43",
+      "seed": 103,
+      "objective": "Hybrid",
+      "tree_weight": 0.75,
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_S2_L_s101",
+      "group": "S2",
+      "book": "L",
+      "seed": 101,
+      "objective": "SFT2",
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_S2_L_s102",
+      "group": "S2",
+      "book": "L",
+      "seed": 102,
+      "objective": "SFT2",
+      "folder": "next_stage/runs"
+    },
+    {
+      "run": "1.7B_S2_L_s103",
+      "group": "S2",
+      "book": "L",
+      "seed": 103,
+      "objective": "SFT2",
+      "folder": "next_stage/runs"
+    }
+  ],
+  "boolq": [
+    {
+      "run": "Qwen3-1.7B",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_S_L_s101",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_L_L_s101",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_R_R17_s101",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_C_C17_s101",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_D_D17_s101",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_SC_C17_s101",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_S_L_s102",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_L_L_s102",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_R_R29_s102",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_C_C29_s102",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_D_D29_s102",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_SC_C29_s102",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_S_L_s103",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_L_L_s103",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_R_R43_s103",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_C_C43_s103",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_D_D43_s103",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_SC_C43_s103",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_SR_R17_s101",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_SD_D17_s101",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_SR_R29_s102",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_SD_D29_s102",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_SR_R43_s103",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_SD_D43_s103",
+      "variants": [
+        "original",
+        "reverse",
+        "wording",
+        "a_yes",
+        "a_no"
+      ]
+    },
+    {
+      "run": "1.7B_HL50_L_s101",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HC50_C17_s101",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HL50_L_s102",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HC50_C29_s102",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HL50_L_s103",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HC50_C43_s103",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HL25_L_s101",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HC25_C17_s101",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HL25_L_s102",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HC25_C29_s102",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HL25_L_s103",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HC25_C43_s103",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HL75_L_s101",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HC75_C17_s101",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HL75_L_s102",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HC75_C29_s102",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HL75_L_s103",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_HC75_C43_s103",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_S2_L_s101",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_S2_L_s102",
+      "variants": [
+        "original"
+      ]
+    },
+    {
+      "run": "1.7B_S2_L_s103",
+      "variants": [
+        "original"
+      ]
+    }
+  ],
+  "boot": "8127ba3ae9d016856de597f028c16a59f0f5b413d282e0564ef16a5f7fbdf074",
+  "source_hashes": {
+    "next_stage/checks.py": "c267160cf7099a2a5c2879504b462cea1c290090223df7fe9db9cd0b3d6e7090",
+    "next_stage/core.py": "574e2dd00b3375dfbbb376b49e0fd00635c314ffa72f4bccda0793b3749c68b1",
+    "next_stage/probe.py": "c9676e9dbec1d53a3f33dcdf1392394103530c550ba5c654de91d7771d6c072b",
+    "next_stage/readout.py": "a5231aa3de22f2e321aa9c5ef1a5c644c874a0819e45a69a81934280d187af01",
+    "next_stage/report.py": "59ea2815f2f09933ceb078b8e39b4904f3a0a8f678f4d9d39011f72b516b3612",
+    "next_stage/robust.py": "cd3d3f1f41cd3f0ce0748bbd7b674418b0adb95ea093975c92ae99209688dc05",
+    "next_stage/study.py": "22b922ee75e38a1481cdd66971c14aac529c302a90f925e7b03e5ddca830ecde",
+    "next_stage/supervise.py": "df28eb01c128fd9ba90f330cb96b5173ab6c2ce3a243507ff1f6d027cd16021a"
+  },
+  "prior_hashes": {
+    "results18/members.json": "9d1f70547ef0ccd58e8fd349808652ad71c60c1f6de14843761562d20f8a2b9f",
+    "boolq/BoolQ-Qwen3-1.7B-19.zip": "abf55a1da4a33fd1405be04b5726fdf8920af6c4e0d4f3c6a227e68b48674510"
+  },
+  "poweroff_after_verified_archive": true
+}

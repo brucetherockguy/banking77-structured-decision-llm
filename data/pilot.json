@@ -1,0 +1,278 @@
+{
+  "train_text": {
+    "n": 10003,
+    "mean": 13.7425,
+    "min": 2,
+    "p50": 11,
+    "p95": 34,
+    "p99": 49,
+    "max": 97,
+    "sum": 137466
+  },
+  "label_counts": {
+    "n": 77,
+    "mean": 129.9091,
+    "min": 35,
+    "p50": 127,
+    "p95": 180,
+    "p99": 187,
+    "max": 187,
+    "sum": 10003
+  },
+  "codes": {
+    "0-76": {
+      "1": 10,
+      "2": 67
+    },
+    "01-77": {
+      "2": 77
+    },
+    "00-76": {
+      "2": 77
+    },
+    "A0-H6": {
+      "2": 77
+    },
+    "A-Z,a-z,AA-AY": {
+      "1": 77
+    },
+    "single": {
+      "1": 77
+    },
+    "77labels": {
+      "2": 11,
+      "3": 25,
+      "4": 14,
+      "5": 16,
+      "6": 6,
+      "7": 1,
+      "8": 3,
+      "9": 1
+    },
+    "77names": {
+      "2": 16,
+      "3": 27,
+      "4": 20,
+      "5": 9,
+      "6": 4,
+      "8": 1
+    }
+  },
+  "total_safe_uppercase": 443,
+  "selected": [
+    "AA",
+    "AB",
+    "AC",
+    "AD",
+    "AE",
+    "AF",
+    "AG",
+    "AI",
+    "AK",
+    "AL",
+    "AM",
+    "AN",
+    "AO",
+    "AP",
+    "AR",
+    "AS",
+    "AT",
+    "AV",
+    "AW",
+    "AX",
+    "AY",
+    "BA",
+    "BB",
+    "BC",
+    "BD",
+    "BE",
+    "BF",
+    "BI",
+    "BJ",
+    "BL",
+    "BM",
+    "BN",
+    "BO",
+    "BP",
+    "BR",
+    "BS",
+    "BT",
+    "BU",
+    "BY",
+    "CA",
+    "CB",
+    "CC",
+    "CD",
+    "CE",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CK",
+    "CL",
+    "CM",
+    "CN",
+    "CO",
+    "CP",
+    "CR",
+    "CS",
+    "CT",
+    "CU",
+    "CV",
+    "CY",
+    "DA",
+    "DB",
+    "DC",
+    "DD",
+    "DE",
+    "DF",
+    "DG",
+    "DH",
+    "DI",
+    "DJ",
+    "DK",
+    "DL",
+    "DM",
+    "DN",
+    "DO",
+    "DP",
+    "DR"
+  ],
+  "templates": {
+    "00-76": {
+      "template": "<|im_start|>user\nClassify the banking query. Reply with the intent code only.\n00 activate my card\n01 age limit\n02 apple pay or google pay\n03 atm support\n04 automatic top up\n05 balance not updated after bank transfer\n06 balance not updated after cheque or cash deposit\n07 beneficiary not allowed\n08 cancel transfer\n09 card about to expire\n10 card acceptance\n11 card arrival\n12 card delivery estimate\n13 card linking\n14 card not working\n15 card payment fee charged\n16 card payment not recognised\n17 card payment wrong exchange rate\n18 card swallowed\n19 cash withdrawal charge\n20 cash withdrawal not recognised\n21 change pin\n22 compromised card\n23 contactless not working\n24 country support\n25 declined card payment\n26 declined cash withdrawal\n27 declined transfer\n28 direct debit payment not recognised\n29 disposable card limits\n30 edit personal details\n31 exchange charge\n32 exchange rate\n33 exchange via app\n34 extra charge on statement\n35 failed transfer\n36 fiat currency support\n37 get disposable virtual card\n38 get physical card\n39 getting spare card\n40 getting virtual card\n41 lost or stolen card\n42 lost or stolen phone\n43 order physical card\n44 passcode forgotten\n45 pending card payment\n46 pending cash withdrawal\n47 pending top up\n48 pending transfer\n49 pin blocked\n50 receiving money\n51 Refund not showing up\n52 request refund\n53 reverted card payment?\n54 supported cards and currencies\n55 terminate account\n56 top up by bank transfer charge\n57 top up by card charge\n58 top up by cash or cheque\n59 top up failed\n60 top up limits\n61 top up reverted\n62 topping up by card\n63 transaction charged twice\n64 transfer fee charged\n65 transfer into account\n66 transfer not received by recipient\n67 transfer timing\n68 unable to verify identity\n69 verify my identity\n70 verify source of funds\n71 verify top up\n72 virtual card not working\n73 visa or mastercard\n74 why verify identity\n75 wrong amount of cash received\n76 wrong exchange rate for cash withdrawal\nQuery: {text}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "code_lengths": {
+        "2": 77
+      },
+      "options": 487,
+      "prompt": {
+        "n": 10003,
+        "mean": 528.7368,
+        "min": 517,
+        "p50": 526,
+        "p95": 549,
+        "p99": 564,
+        "max": 611,
+        "sum": 5288954
+      },
+      "sft_with_end": {
+        "n": 10003,
+        "mean": 531.7368,
+        "min": 520,
+        "p50": 529,
+        "p95": 552,
+        "p99": 567,
+        "max": 614,
+        "sum": 5318963
+      }
+    },
+    "[00-76]": {
+      "template": "<|im_start|>user\nClassify the banking query. Reply with the bracketed intent code only.\n[00] activate my card\n[01] age limit\n[02] apple pay or google pay\n[03] atm support\n[04] automatic top up\n[05] balance not updated after bank transfer\n[06] balance not updated after cheque or cash deposit\n[07] beneficiary not allowed\n[08] cancel transfer\n[09] card about to expire\n[10] card acceptance\n[11] card arrival\n[12] card delivery estimate\n[13] card linking\n[14] card not working\n[15] card payment fee charged\n[16] card payment not recognised\n[17] card payment wrong exchange rate\n[18] card swallowed\n[19] cash withdrawal charge\n[20] cash withdrawal not recognised\n[21] change pin\n[22] compromised card\n[23] contactless not working\n[24] country support\n[25] declined card payment\n[26] declined cash withdrawal\n[27] declined transfer\n[28] direct debit payment not recognised\n[29] disposable card limits\n[30] edit personal details\n[31] exchange charge\n[32] exchange rate\n[33] exchange via app\n[34] extra charge on statement\n[35] failed transfer\n[36] fiat currency support\n[37] get disposable virtual card\n[38] get physical card\n[39] getting spare card\n[40] getting virtual card\n[41] lost or stolen card\n[42] lost or stolen phone\n[43] order physical card\n[44] passcode forgotten\n[45] pending card payment\n[46] pending cash withdrawal\n[47] pending top up\n[48] pending transfer\n[49] pin blocked\n[50] receiving money\n[51] Refund not showing up\n[52] request refund\n[53] reverted card payment?\n[54] supported cards and currencies\n[55] terminate account\n[56] top up by bank transfer charge\n[57] top up by card charge\n[58] top up by cash or cheque\n[59] top up failed\n[60] top up limits\n[61] top up reverted\n[62] topping up by card\n[63] transaction charged twice\n[64] transfer fee charged\n[65] transfer into account\n[66] transfer not received by recipient\n[67] transfer timing\n[68] unable to verify identity\n[69] verify my identity\n[70] verify source of funds\n[71] verify top up\n[72] virtual card not working\n[73] visa or mastercard\n[74] why verify identity\n[75] wrong amount of cash received\n[76] wrong exchange rate for cash withdrawal\nQuery: {text}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n[",
+      "code_lengths": {
+        "2": 77
+      },
+      "options": 641,
+      "prompt": {
+        "n": 10003,
+        "mean": 685.7368,
+        "min": 674,
+        "p50": 683,
+        "p95": 706,
+        "p99": 721,
+        "max": 768,
+        "sum": 6859425
+      },
+      "sft_with_end": {
+        "n": 10003,
+        "mean": 689.7368,
+        "min": 678,
+        "p50": 687,
+        "p95": 710,
+        "p99": 725,
+        "max": 772,
+        "sum": 6899437
+      }
+    },
+    "[single]": {
+      "template": "<|im_start|>user\nClassify the banking query. Reply with the bracketed intent code only.\n[AA] activate my card\n[AB] age limit\n[AC] apple pay or google pay\n[AD] atm support\n[AE] automatic top up\n[AF] balance not updated after bank transfer\n[AG] balance not updated after cheque or cash deposit\n[AI] beneficiary not allowed\n[AK] cancel transfer\n[AL] card about to expire\n[AM] card acceptance\n[AN] card arrival\n[AO] card delivery estimate\n[AP] card linking\n[AR] card not working\n[AS] card payment fee charged\n[AT] card payment not recognised\n[AV] card payment wrong exchange rate\n[AW] card swallowed\n[AX] cash withdrawal charge\n[AY] cash withdrawal not recognised\n[BA] change pin\n[BB] compromised card\n[BC] contactless not working\n[BD] country support\n[BE] declined card payment\n[BF] declined cash withdrawal\n[BI] declined transfer\n[BJ] direct debit payment not recognised\n[BL] disposable card limits\n[BM] edit personal details\n[BN] exchange charge\n[BO] exchange rate\n[BP] exchange via app\n[BR] extra charge on statement\n[BS] failed transfer\n[BT] fiat currency support\n[BU] get disposable virtual card\n[BY] get physical card\n[CA] getting spare card\n[CB] getting virtual card\n[CC] lost or stolen card\n[CD] lost or stolen phone\n[CE] order physical card\n[CF] passcode forgotten\n[CG] pending card payment\n[CH] pending cash withdrawal\n[CI] pending top up\n[CK] pending transfer\n[CL] pin blocked\n[CM] receiving money\n[CN] Refund not showing up\n[CO] request refund\n[CP] reverted card payment?\n[CR] supported cards and currencies\n[CS] terminate account\n[CT] top up by bank transfer charge\n[CU] top up by card charge\n[CV] top up by cash or cheque\n[CY] top up failed\n[DA] top up limits\n[DB] top up reverted\n[DC] topping up by card\n[DD] transaction charged twice\n[DE] transfer fee charged\n[DF] transfer into account\n[DG] transfer not received by recipient\n[DH] transfer timing\n[DI] unable to verify identity\n[DJ] verify my identity\n[DK] verify source of funds\n[DL] verify top up\n[DM] virtual card not working\n[DN] visa or mastercard\n[DO] why verify identity\n[DP] wrong amount of cash received\n[DR] wrong exchange rate for cash withdrawal\nQuery: {text}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n[",
+      "code_lengths": {
+        "1": 77
+      },
+      "options": 564,
+      "prompt": {
+        "n": 10003,
+        "mean": 608.7368,
+        "min": 597,
+        "p50": 606,
+        "p95": 629,
+        "p99": 644,
+        "max": 691,
+        "sum": 6089194
+      },
+      "sft_with_end": {
+        "n": 10003,
+        "mean": 611.7368,
+        "min": 600,
+        "p50": 609,
+        "p95": 632,
+        "p99": 647,
+        "max": 694,
+        "sum": 6119203
+      }
+    },
+    "single": {
+      "template": "<|im_start|>user\nClassify the banking query. Reply with the intent code only.\nAA activate my card\nAB age limit\nAC apple pay or google pay\nAD atm support\nAE automatic top up\nAF balance not updated after bank transfer\nAG balance not updated after cheque or cash deposit\nAI beneficiary not allowed\nAK cancel transfer\nAL card about to expire\nAM card acceptance\nAN card arrival\nAO card delivery estimate\nAP card linking\nAR card not working\nAS card payment fee charged\nAT card payment not recognised\nAV card payment wrong exchange rate\nAW card swallowed\nAX cash withdrawal charge\nAY cash withdrawal not recognised\nBA change pin\nBB compromised card\nBC contactless not working\nBD country support\nBE declined card payment\nBF declined cash withdrawal\nBI declined transfer\nBJ direct debit payment not recognised\nBL disposable card limits\nBM edit personal details\nBN exchange charge\nBO exchange rate\nBP exchange via app\nBR extra charge on statement\nBS failed transfer\nBT fiat currency support\nBU get disposable virtual card\nBY get physical card\nCA getting spare card\nCB getting virtual card\nCC lost or stolen card\nCD lost or stolen phone\nCE order physical card\nCF passcode forgotten\nCG pending card payment\nCH pending cash withdrawal\nCI pending top up\nCK pending transfer\nCL pin blocked\nCM receiving money\nCN Refund not showing up\nCO request refund\nCP reverted card payment?\nCR supported cards and currencies\nCS terminate account\nCT top up by bank transfer charge\nCU top up by card charge\nCV top up by cash or cheque\nCY top up failed\nDA top up limits\nDB top up reverted\nDC topping up by card\nDD transaction charged twice\nDE transfer fee charged\nDF transfer into account\nDG transfer not received by recipient\nDH transfer timing\nDI unable to verify identity\nDJ verify my identity\nDK verify source of funds\nDL verify top up\nDM virtual card not working\nDN visa or mastercard\nDO why verify identity\nDP wrong amount of cash received\nDR wrong exchange rate for cash withdrawal\nQuery: {text}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "code_lengths": {
+        "1": 77
+      },
+      "options": 410,
+      "prompt": {
+        "n": 10003,
+        "mean": 451.7368,
+        "min": 440,
+        "p50": 449,
+        "p95": 472,
+        "p99": 487,
+        "max": 534,
+        "sum": 4518723
+      },
+      "sft_with_end": {
+        "n": 10003,
+        "mean": 453.7368,
+        "min": 442,
+        "p50": 451,
+        "p95": 474,
+        "p99": 489,
+        "max": 536,
+        "sum": 4538729
+      }
+    },
+    "A-Z,a-z,AA-AY": {
+      "template": "<|im_start|>user\nClassify the banking query. Reply with the intent code only.\nA activate my card\nB age limit\nC apple pay or google pay\nD atm support\nE automatic top up\nF balance not updated after bank transfer\nG balance not updated after cheque or cash deposit\nH beneficiary not allowed\nI cancel transfer\nJ card about to expire\nK card acceptance\nL card arrival\nM card delivery estimate\nN card linking\nO card not working\nP card payment fee charged\nQ card payment not recognised\nR card payment wrong exchange rate\nS card swallowed\nT cash withdrawal charge\nU cash withdrawal not recognised\nV change pin\nW compromised card\nX contactless not working\nY country support\nZ declined card payment\na declined cash withdrawal\nb declined transfer\nc direct debit payment not recognised\nd disposable card limits\ne edit personal details\nf exchange charge\ng exchange rate\nh exchange via app\ni extra charge on statement\nj failed transfer\nk fiat currency support\nl get disposable virtual card\nm get physical card\nn getting spare card\no getting virtual card\np lost or stolen card\nq lost or stolen phone\nr order physical card\ns passcode forgotten\nt pending card payment\nu pending cash withdrawal\nv pending top up\nw pending transfer\nx pin blocked\ny receiving money\nz Refund not showing up\nAA request refund\nAB reverted card payment?\nAC supported cards and currencies\nAD terminate account\nAE top up by bank transfer charge\nAF top up by card charge\nAG top up by cash or cheque\nAH top up failed\nAI top up limits\nAJ top up reverted\nAK topping up by card\nAL transaction charged twice\nAM transfer fee charged\nAN transfer into account\nAO transfer not received by recipient\nAP transfer timing\nAQ unable to verify identity\nAR verify my identity\nAS verify source of funds\nAT verify top up\nAU virtual card not working\nAV visa or mastercard\nAW why verify identity\nAX wrong amount of cash received\nAY wrong exchange rate for cash withdrawal\nQuery: {text}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "code_lengths": {
+        "1": 77
+      },
+      "options": 410,
+      "prompt": {
+        "n": 10003,
+        "mean": 451.7368,
+        "min": 440,
+        "p50": 449,
+        "p95": 472,
+        "p99": 487,
+        "max": 534,
+        "sum": 4518723
+      },
+      "sft_with_end": {
+        "n": 10003,
+        "mean": 453.7368,
+        "min": 442,
+        "p50": 451,
+        "p95": 474,
+        "p99": 489,
+        "max": 536,
+        "sum": 4538729
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{"time": "2026-12-23T19:27:31+08:00", "stage": "waiting_for_inference", "pid": 3035}
+{"time": "2026-12-23T19:32:13+08:00", "stage": "stopped", "reason": "evaluation failed"}
+Traceback (most recent call last):
+  File "/root/autodl-tmp/banking77/boolq/finalize.py", line 94, in <module>
+    try:finalize()
+        ^^^^^^^^^^
+  File "/root/autodl-tmp/banking77/boolq/finalize.py", line 57, in finalize
+    v.req(st['phase']!='failed','evaluation failed')
+  File "/root/autodl-tmp/banking77/boolq/verify.py", line 16, in req
+    if not condition:raise ValueError(why)
+                     ^^^^^^^^^^^^^^^^^^^^^
+ValueError: evaluation failed
+Traceback (most recent call last):
+  File "/root/autodl-tmp/banking77/boolq/finalize.py", line 94, in <module>
+    try:finalize()
+        ^^^^^^^^^^
+  File "/root/autodl-tmp/banking77/boolq/finalize.py", line 57, in finalize
+    v.req(st['phase']!='failed','evaluation failed')
+  File "/root/autodl-tmp/banking77/boolq/verify.py", line 16, in req
+    if not condition:raise ValueError(why)
+                     ^^^^^^^^^^^^^^^^^^^^^
+ValueError: evaluation failed

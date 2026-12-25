@@ -1,0 +1,770 @@
+{"row_id": 2, "gold": 28, "tree": 28, "tree_confidence": 0.7683694958686829, "generation": -1, "generated_text": "28 card arrival\n\nQuery", "generation_confidence": 0.12768058448387531}
+{"row_id": 18, "gold": 28, "tree": 28, "tree_confidence": 0.9741919636726379, "generation": -1, "generated_text": "28 card arrival", "generation_confidence": 0.5747326771678677}
+{"row_id": 22, "gold": 28, "tree": 28, "tree_confidence": 0.8791746497154236, "generation": -1, "generated_text": "28 card arrival", "generation_confidence": 0.6160306763877623}
+{"row_id": 32, "gold": 28, "tree": 28, "tree_confidence": 0.9750918745994568, "generation": -1, "generated_text": "28 card arrival\n\nQuery", "generation_confidence": 0.4353399850898881}
+{"row_id": 51, "gold": 28, "tree": 49, "tree_confidence": 0.7385502457618713, "generation": -1, "generated_text": "49 card delivery estimate", "generation_confidence": 0.5325783783995091}
+{"row_id": 56, "gold": 28, "tree": 28, "tree_confidence": 0.549096405506134, "generation": -1, "generated_text": "28 card arrival", "generation_confidence": 0.35393410535979314}
+{"row_id": 63, "gold": 28, "tree": 28, "tree_confidence": 0.9866142272949219, "generation": -1, "generated_text": "28 card arrival\n\nQuery", "generation_confidence": 0.4391015138287223}
+{"row_id": 90, "gold": 28, "tree": 28, "tree_confidence": 0.9706928730010986, "generation": -1, "generated_text": "28 card arrival", "generation_confidence": 0.5117277815857388}
+{"row_id": 107, "gold": 28, "tree": 28, "tree_confidence": 0.9405096769332886, "generation": -1, "generated_text": "28 card arrival", "generation_confidence": 0.4871300666991244}
+{"row_id": 114, "gold": 28, "tree": 28, "tree_confidence": 0.9007480144500732, "generation": -1, "generated_text": "28 card arrival\n\nQuery", "generation_confidence": 0.33203161030864187}
+{"row_id": 153, "gold": 43, "tree": 43, "tree_confidence": 0.9620986580848694, "generation": -1, "generated_text": "43 card linking\n\nQuery", "generation_confidence": 0.328686766143327}
+{"row_id": 154, "gold": 43, "tree": 43, "tree_confidence": 0.9914993047714233, "generation": -1, "generated_text": "43 card linking", "generation_confidence": 0.8080600165965974}
+{"row_id": 158, "gold": 43, "tree": 43, "tree_confidence": 0.9953480958938599, "generation": -1, "generated_text": "43 card linking\n\nQuery", "generation_confidence": 0.4108990012700157}
+{"row_id": 166, "gold": 43, "tree": 43, "tree_confidence": 0.9968164563179016, "generation": -1, "generated_text": "43 card linking", "generation_confidence": 0.7277925618324754}
+{"row_id": 175, "gold": 43, "tree": 43, "tree_confidence": 0.6417344212532043, "generation": -1, "generated_text": "43 card linking\n\nQuery", "generation_confidence": 0.0728417716052431}
+{"row_id": 183, "gold": 43, "tree": 43, "tree_confidence": 0.9652488827705383, "generation": -1, "generated_text": "43 card linking", "generation_confidence": 0.626841957488061}
+{"row_id": 211, "gold": 43, "tree": 43, "tree_confidence": 0.9976811408996582, "generation": -1, "generated_text": "43 card linking", "generation_confidence": 0.7521031312971908}
+{"row_id": 217, "gold": 43, "tree": 43, "tree_confidence": 0.9969967007637024, "generation": -1, "generated_text": "43 card linking", "generation_confidence": 0.8774672012116044}
+{"row_id": 228, "gold": 43, "tree": 43, "tree_confidence": 0.9572679400444031, "generation": -1, "generated_text": "43 card linking\n\nQuery", "generation_confidence": 0.4182697007202778}
+{"row_id": 272, "gold": 43, "tree": 43, "tree_confidence": 0.9902355074882507, "generation": -1, "generated_text": "43 card linking", "generation_confidence": 0.6973338945525104}
+{"row_id": 313, "gold": 36, "tree": 36, "tree_confidence": 0.9884420037269592, "generation": -1, "generated_text": "36 exchange rate", "generation_confidence": 0.91294505982008}
+{"row_id": 332, "gold": 36, "tree": 36, "tree_confidence": 0.9892097115516663, "generation": -1, "generated_text": "36 exchange rate", "generation_confidence": 0.9323643591950255}
+{"row_id": 347, "gold": 36, "tree": 36, "tree_confidence": 0.9915847182273865, "generation": -1, "generated_text": "36 exchange rate", "generation_confidence": 0.7010004448393423}
+{"row_id": 355, "gold": 36, "tree": 36, "tree_confidence": 0.9889609813690186, "generation": -1, "generated_text": "36 exchange rate", "generation_confidence": 0.8176255860667375}
+{"row_id": 358, "gold": 36, "tree": 36, "tree_confidence": 0.9922813773155212, "generation": -1, "generated_text": "36 exchange rate", "generation_confidence": 0.7826840729809192}
+{"row_id": 376, "gold": 36, "tree": 36, "tree_confidence": 0.9900953769683838, "generation": -1, "generated_text": "36 exchange rate", "generation_confidence": 0.7623681932196159}
+{"row_id": 383, "gold": 36, "tree": 36, "tree_confidence": 0.9677733778953552, "generation": -1, "generated_text": "36 exchange rate", "generation_confidence": 0.6265293573248836}
+{"row_id": 393, "gold": 36, "tree": 36, "tree_confidence": 0.9695246815681458, "generation": -1, "generated_text": "36 exchange rate", "generation_confidence": 0.9168413904110194}
+{"row_id": 397, "gold": 36, "tree": 36, "tree_confidence": 0.9948813319206238, "generation": -1, "generated_text": "36 exchange rate", "generation_confidence": 0.8830404101814877}
+{"row_id": 399, "gold": 36, "tree": 36, "tree_confidence": 0.9855970144271851, "generation": -1, "generated_text": "36 exchange rate", "generation_confidence": 0.9173820565351062}
+{"row_id": 415, "gold": 2, "tree": 2, "tree_confidence": 0.8844583630561829, "generation": -1, "generated_text": "02 card payment wrong exchange", "generation_confidence": 0.8782491483850138}
+{"row_id": 427, "gold": 2, "tree": 2, "tree_confidence": 0.9890358448028564, "generation": -1, "generated_text": "02 card payment wrong exchange", "generation_confidence": 0.9863019857338693}
+{"row_id": 450, "gold": 2, "tree": 2, "tree_confidence": 0.7578833699226379, "generation": -1, "generated_text": "02 card payment wrong exchange", "generation_confidence": 0.7528276359216758}
+{"row_id": 458, "gold": 2, "tree": 2, "tree_confidence": 0.9903163313865662, "generation": -1, "generated_text": "02 card payment wrong exchange", "generation_confidence": 0.988342363793192}
+{"row_id": 469, "gold": 2, "tree": 2, "tree_confidence": 0.9884626269340515, "generation": -1, "generated_text": "02 card payment wrong exchange", "generation_confidence": 0.9840015341666537}
+{"row_id": 483, "gold": 2, "tree": 2, "tree_confidence": 0.5267326235771179, "generation": -1, "generated_text": "02 card payment wrong exchange", "generation_confidence": 0.5252216921016031}
+{"row_id": 509, "gold": 2, "tree": 2, "tree_confidence": 0.92603999376297, "generation": -1, "generated_text": "02 card payment wrong exchange", "generation_confidence": 0.9207866098868682}
+{"row_id": 516, "gold": 2, "tree": 2, "tree_confidence": 0.7496126294136047, "generation": -1, "generated_text": "02 card payment wrong exchange", "generation_confidence": 0.7472875237038473}
+{"row_id": 521, "gold": 2, "tree": 2, "tree_confidence": 0.9851645827293396, "generation": -1, "generated_text": "02 card payment wrong exchange", "generation_confidence": 0.9833617353052615}
+{"row_id": 523, "gold": 2, "tree": 2, "tree_confidence": 0.9810646772384644, "generation": -1, "generated_text": "02 card payment wrong exchange", "generation_confidence": 0.9791367489824541}
+{"row_id": 583, "gold": 13, "tree": 13, "tree_confidence": 0.9629154205322266, "generation": -1, "generated_text": "13 extra charge on statement", "generation_confidence": 0.95726310466786}
+{"row_id": 586, "gold": 13, "tree": 13, "tree_confidence": 0.9952664375305176, "generation": -1, "generated_text": "13 extra charge on statement", "generation_confidence": 0.9938357363805019}
+{"row_id": 590, "gold": 13, "tree": 13, "tree_confidence": 0.9627476930618286, "generation": -1, "generated_text": "13 extra charge on statement", "generation_confidence": 0.9564013941590799}
+{"row_id": 604, "gold": 13, "tree": 13, "tree_confidence": 0.9649471640586853, "generation": -1, "generated_text": "13 extra charge on statement", "generation_confidence": 0.9567812382233236}
+{"row_id": 623, "gold": 13, "tree": 21, "tree_confidence": 0.5484190583229065, "generation": -1, "generated_text": "21 card payment fee charged", "generation_confidence": 0.5452857129188081}
+{"row_id": 666, "gold": 13, "tree": 13, "tree_confidence": 0.9949567317962646, "generation": -1, "generated_text": "13 extra charge on statement", "generation_confidence": 0.9932485287564337}
+{"row_id": 692, "gold": 13, "tree": 13, "tree_confidence": 0.9566969275474548, "generation": -1, "generated_text": "13 extra charge on statement", "generation_confidence": 0.9515547826343602}
+{"row_id": 697, "gold": 13, "tree": 13, "tree_confidence": 0.9916900396347046, "generation": -1, "generated_text": "13 extra charge on statement", "generation_confidence": 0.9892078838092716}
+{"row_id": 703, "gold": 13, "tree": 13, "tree_confidence": 0.996761679649353, "generation": -1, "generated_text": "13 extra charge on statement", "generation_confidence": 0.995706181624581}
+{"row_id": 716, "gold": 13, "tree": 32, "tree_confidence": 0.6914238333702087, "generation": -1, "generated_text": "32 transfer fee charged\n", "generation_confidence": 0.33869582278999516}
+{"row_id": 741, "gold": 73, "tree": 73, "tree_confidence": 0.9993941783905029, "generation": -1, "generated_text": "73 pending cash withdrawal", "generation_confidence": 0.9313362466687312}
+{"row_id": 753, "gold": 73, "tree": 37, "tree_confidence": 0.9393592476844788, "generation": -1, "generated_text": "37 declined cash withdrawal\n\n", "generation_confidence": 0.4749010024644476}
+{"row_id": 776, "gold": 73, "tree": 73, "tree_confidence": 0.9994366765022278, "generation": -1, "generated_text": "73 pending cash withdrawal", "generation_confidence": 0.8914953355341033}
+{"row_id": 778, "gold": 73, "tree": 73, "tree_confidence": 0.9994051456451416, "generation": -1, "generated_text": "73 pending cash withdrawal", "generation_confidence": 0.7964994172148813}
+{"row_id": 812, "gold": 73, "tree": 73, "tree_confidence": 0.9981317520141602, "generation": -1, "generated_text": "73 pending cash withdrawal", "generation_confidence": 0.7751236418651339}
+{"row_id": 818, "gold": 73, "tree": 73, "tree_confidence": 0.9991540908813477, "generation": -1, "generated_text": "73 pending cash withdrawal", "generation_confidence": 0.7968324634253622}
+{"row_id": 820, "gold": 73, "tree": 73, "tree_confidence": 0.9993264079093933, "generation": -1, "generated_text": "73 pending cash withdrawal", "generation_confidence": 0.903100450170989}
+{"row_id": 821, "gold": 73, "tree": 73, "tree_confidence": 0.9900069236755371, "generation": -1, "generated_text": "73 pending cash withdrawal\n\n", "generation_confidence": 0.49272734634508175}
+{"row_id": 837, "gold": 73, "tree": 73, "tree_confidence": 0.9992802739143372, "generation": -1, "generated_text": "73 pending cash withdrawal", "generation_confidence": 0.834082217249557}
+{"row_id": 867, "gold": 73, "tree": 37, "tree_confidence": 0.9504717588424683, "generation": -1, "generated_text": "37 declined cash withdrawal\n\n", "generation_confidence": 0.5237691616541529}
+{"row_id": 881, "gold": 10, "tree": 24, "tree_confidence": 0.8462307453155518, "generation": -1, "generated_text": "24 exchange via app", "generation_confidence": 0.38307556307232743}
+{"row_id": 903, "gold": 10, "tree": 10, "tree_confidence": 0.949744701385498, "generation": -1, "generated_text": "10 fiat currency support\n\n", "generation_confidence": 0.49939361104119057}
+{"row_id": 913, "gold": 10, "tree": 10, "tree_confidence": 0.9662119150161743, "generation": -1, "generated_text": "10 fiat currency support", "generation_confidence": 0.5397128287082257}
+{"row_id": 915, "gold": 10, "tree": 10, "tree_confidence": 0.9408811926841736, "generation": -1, "generated_text": "10 fiat currency support", "generation_confidence": 0.5237589746322193}
+{"row_id": 935, "gold": 10, "tree": 10, "tree_confidence": 0.9976590275764465, "generation": -1, "generated_text": "10 fiat currency support", "generation_confidence": 0.556710564722207}
+{"row_id": 952, "gold": 10, "tree": 10, "tree_confidence": 0.9989158511161804, "generation": -1, "generated_text": "10 fiat currency support", "generation_confidence": 0.9495293487526039}
+{"row_id": 960, "gold": 10, "tree": 10, "tree_confidence": 0.9757262468338013, "generation": -1, "generated_text": "10 fiat currency support", "generation_confidence": 0.5750786390172566}
+{"row_id": 971, "gold": 10, "tree": 10, "tree_confidence": 0.9715153574943542, "generation": -1, "generated_text": "10 fiat currency support", "generation_confidence": 0.7682902564408917}
+{"row_id": 976, "gold": 10, "tree": 10, "tree_confidence": 0.9971330165863037, "generation": -1, "generated_text": "10 fiat currency support", "generation_confidence": 0.5839220050163823}
+{"row_id": 1003, "gold": 10, "tree": 10, "tree_confidence": 0.9986737370491028, "generation": -1, "generated_text": "10 fiat currency support", "generation_confidence": 0.9287120191405428}
+{"row_id": 1009, "gold": 49, "tree": 49, "tree_confidence": 0.5888887047767639, "generation": -1, "generated_text": "49 card delivery estimate", "generation_confidence": 0.34820299332441595}
+{"row_id": 1023, "gold": 49, "tree": 49, "tree_confidence": 0.7843695878982544, "generation": -1, "generated_text": "49 card delivery estimate", "generation_confidence": 0.5312019504956913}
+{"row_id": 1029, "gold": 49, "tree": 49, "tree_confidence": 0.5207234621047974, "generation": -1, "generated_text": "49 card delivery estimate", "generation_confidence": 0.4330293024839843}
+{"row_id": 1031, "gold": 49, "tree": 49, "tree_confidence": 0.8031437397003174, "generation": -1, "generated_text": "49 card delivery estimate", "generation_confidence": 0.5647862997765901}
+{"row_id": 1050, "gold": 49, "tree": 49, "tree_confidence": 0.8891234397888184, "generation": -1, "generated_text": "49 card delivery estimate", "generation_confidence": 0.670330286118667}
+{"row_id": 1053, "gold": 49, "tree": 49, "tree_confidence": 0.8230825662612915, "generation": -1, "generated_text": "49 card delivery estimate", "generation_confidence": 0.6194780157270796}
+{"row_id": 1065, "gold": 49, "tree": 49, "tree_confidence": 0.9933987259864807, "generation": -1, "generated_text": "49 card delivery estimate\n\n", "generation_confidence": 0.5870963233721401}
+{"row_id": 1075, "gold": 49, "tree": 49, "tree_confidence": 0.967465877532959, "generation": -1, "generated_text": "49 card delivery estimate", "generation_confidence": 0.5700942401165092}
+{"row_id": 1104, "gold": 49, "tree": 28, "tree_confidence": 0.4951701760292053, "generation": -1, "generated_text": "28 card arrival", "generation_confidence": 0.29032671611220895}
+{"row_id": 1108, "gold": 49, "tree": 49, "tree_confidence": 0.9952728748321533, "generation": -1, "generated_text": "49 card delivery estimate\n\n", "generation_confidence": 0.557893412235014}
+{"row_id": 1124, "gold": 19, "tree": 19, "tree_confidence": 0.8786106705665588, "generation": -1, "generated_text": "19 automatic top up", "generation_confidence": 0.558284493585891}
+{"row_id": 1129, "gold": 19, "tree": 76, "tree_confidence": 0.9317068457603455, "generation": -1, "generated_text": "76 topping up by card", "generation_confidence": 0.9225098124686745}
+{"row_id": 1135, "gold": 19, "tree": 19, "tree_confidence": 0.9885817766189575, "generation": -1, "generated_text": "19 automatic top up", "generation_confidence": 0.7494698433925268}
+{"row_id": 1145, "gold": 19, "tree": 19, "tree_confidence": 0.9984388947486877, "generation": -1, "generated_text": "19 automatic top up", "generation_confidence": 0.9286907198288408}
+{"row_id": 1172, "gold": 19, "tree": 19, "tree_confidence": 0.9978572726249695, "generation": -1, "generated_text": "19 automatic top up", "generation_confidence": 0.6997676356668394}
+{"row_id": 1181, "gold": 19, "tree": 19, "tree_confidence": 0.996570885181427, "generation": -1, "generated_text": "19 automatic top up", "generation_confidence": 0.6723933266919863}
+{"row_id": 1196, "gold": 19, "tree": 19, "tree_confidence": 0.9984204769134521, "generation": -1, "generated_text": "19 automatic top up", "generation_confidence": 0.9482709065029591}
+{"row_id": 1199, "gold": 19, "tree": 19, "tree_confidence": 0.9972606897354126, "generation": -1, "generated_text": "19 automatic top up", "generation_confidence": 0.9646653607697903}
+{"row_id": 1224, "gold": 19, "tree": 19, "tree_confidence": 0.9880903959274292, "generation": -1, "generated_text": "19 automatic top up", "generation_confidence": 0.6885387188741973}
+{"row_id": 1232, "gold": 19, "tree": 35, "tree_confidence": 0.5271665453910828, "generation": -1, "generated_text": "35 pending top up", "generation_confidence": 0.3740159593108525}
+{"row_id": 1259, "gold": 68, "tree": 68, "tree_confidence": 0.9921385645866394, "generation": -1, "generated_text": "68 card not working\n\n", "generation_confidence": 0.566961792458122}
+{"row_id": 1269, "gold": 68, "tree": 68, "tree_confidence": 0.9933019280433655, "generation": -1, "generated_text": "68 card not working\n\n", "generation_confidence": 0.6381332256862596}
+{"row_id": 1270, "gold": 68, "tree": 54, "tree_confidence": 0.7333925366401672, "generation": -1, "generated_text": "54 declined card payment", "generation_confidence": 0.4812758814385202}
+{"row_id": 1295, "gold": 68, "tree": 74, "tree_confidence": 0.8224970102310181, "generation": -1, "generated_text": "74 pin blocked\n\nQuery", "generation_confidence": 0.11822820853229656}
+{"row_id": 1298, "gold": 68, "tree": 68, "tree_confidence": 0.988529622554779, "generation": -1, "generated_text": "68 card not working", "generation_confidence": 0.5454609719164123}
+{"row_id": 1308, "gold": 68, "tree": 68, "tree_confidence": 0.799061119556427, "generation": -1, "generated_text": "68 card not working\n\n", "generation_confidence": 0.4849250993449476}
+{"row_id": 1315, "gold": 68, "tree": 68, "tree_confidence": 0.6577302813529968, "generation": -1, "generated_text": "68 card not working\n\n", "generation_confidence": 0.4698095106485661}
+{"row_id": 1329, "gold": 68, "tree": 68, "tree_confidence": 0.9637578725814819, "generation": -1, "generated_text": "68 card not working\n\n", "generation_confidence": 0.4726126998889188}
+{"row_id": 1337, "gold": 68, "tree": 68, "tree_confidence": 0.9765956997871399, "generation": -1, "generated_text": "68 card not working", "generation_confidence": 0.5110505528905422}
+{"row_id": 1349, "gold": 68, "tree": 68, "tree_confidence": 0.9908533096313477, "generation": -1, "generated_text": "68 card not working", "generation_confidence": 0.5469118439350574}
+{"row_id": 1364, "gold": 24, "tree": 24, "tree_confidence": 0.8592045903205872, "generation": -1, "generated_text": "24 exchange via app\n\n", "generation_confidence": 0.35809957293470795}
+{"row_id": 1367, "gold": 24, "tree": 24, "tree_confidence": 0.4302305281162262, "generation": -1, "generated_text": "24 exchange via app", "generation_confidence": 0.30732789099052027}
+{"row_id": 1408, "gold": 24, "tree": 24, "tree_confidence": 0.9715369939804077, "generation": -1, "generated_text": "24 exchange via app", "generation_confidence": 0.8607832047834524}
+{"row_id": 1424, "gold": 24, "tree": 24, "tree_confidence": 0.8138576149940491, "generation": -1, "generated_text": "24 exchange via app", "generation_confidence": 0.4279527025092638}
+{"row_id": 1429, "gold": 24, "tree": 24, "tree_confidence": 0.9959077835083008, "generation": -1, "generated_text": "24 exchange via app", "generation_confidence": 0.8098690399434921}
+{"row_id": 1441, "gold": 24, "tree": 24, "tree_confidence": 0.9910870790481567, "generation": -1, "generated_text": "24 exchange via app", "generation_confidence": 0.76808083459517}
+{"row_id": 1447, "gold": 24, "tree": 24, "tree_confidence": 0.9972255229949951, "generation": -1, "generated_text": "24 exchange via app", "generation_confidence": 0.8440558910642779}
+{"row_id": 1453, "gold": 24, "tree": 24, "tree_confidence": 0.640803337097168, "generation": -1, "generated_text": "24 exchange via app\n\n", "generation_confidence": 0.3140604878980591}
+{"row_id": 1457, "gold": 24, "tree": 24, "tree_confidence": 0.962096631526947, "generation": -1, "generated_text": "24 exchange via app", "generation_confidence": 0.7405465280561009}
+{"row_id": 1474, "gold": 24, "tree": 24, "tree_confidence": 0.871986448764801, "generation": -1, "generated_text": "24 exchange via app", "generation_confidence": 0.7004915905218317}
+{"row_id": 1477, "gold": 18, "tree": 18, "tree_confidence": 0.9911501407623291, "generation": -1, "generated_text": "18 lost or stolen card", "generation_confidence": 0.9882165812323864}
+{"row_id": 1478, "gold": 18, "tree": 18, "tree_confidence": 0.9657567143440247, "generation": -1, "generated_text": "18 lost or stolen card", "generation_confidence": 0.9638844192687286}
+{"row_id": 1490, "gold": 18, "tree": 28, "tree_confidence": 0.9241217970848083, "generation": -1, "generated_text": "28 card arrival\n\nWhat", "generation_confidence": 0.22846419295614184}
+{"row_id": 1494, "gold": 18, "tree": 18, "tree_confidence": 0.983901858329773, "generation": -1, "generated_text": "18 lost or stolen card", "generation_confidence": 0.9821563093585827}
+{"row_id": 1509, "gold": 18, "tree": 18, "tree_confidence": 0.9656758904457092, "generation": -1, "generated_text": "18 lost or stolen card", "generation_confidence": 0.962360111428321}
+{"row_id": 1510, "gold": 18, "tree": 18, "tree_confidence": 0.9725256562232971, "generation": -1, "generated_text": "18 lost or stolen card", "generation_confidence": 0.9705565173527798}
+{"row_id": 1522, "gold": 18, "tree": 18, "tree_confidence": 0.9808696508407593, "generation": -1, "generated_text": "18 lost or stolen card", "generation_confidence": 0.9764304598260753}
+{"row_id": 1535, "gold": 18, "tree": 18, "tree_confidence": 0.9891689419746399, "generation": -1, "generated_text": "18 lost or stolen card", "generation_confidence": 0.9869332244949056}
+{"row_id": 1542, "gold": 18, "tree": 71, "tree_confidence": 0.5381700396537781, "generation": -1, "generated_text": "71 compromised card\n\nQuery", "generation_confidence": 0.19508160834946853}
+{"row_id": 1543, "gold": 18, "tree": 18, "tree_confidence": 0.9732882976531982, "generation": -1, "generated_text": "18 lost or stolen card", "generation_confidence": 0.9712419351612337}
+{"row_id": 1566, "gold": 26, "tree": 26, "tree_confidence": 0.9969232082366943, "generation": -1, "generated_text": "26 age limit", "generation_confidence": 0.8760140043699811}
+{"row_id": 1569, "gold": 26, "tree": 26, "tree_confidence": 0.9945718050003052, "generation": -1, "generated_text": "26 age limit\n\nQuery", "generation_confidence": 0.3604575865695401}
+{"row_id": 1575, "gold": 26, "tree": 26, "tree_confidence": 0.9968411326408386, "generation": -1, "generated_text": "26 age limit", "generation_confidence": 0.8477912229337297}
+{"row_id": 1605, "gold": 26, "tree": 26, "tree_confidence": 0.9943792819976807, "generation": -1, "generated_text": "26 age limit", "generation_confidence": 0.645000549670744}
+{"row_id": 1616, "gold": 26, "tree": 26, "tree_confidence": 0.9981272220611572, "generation": -1, "generated_text": "26 age limit", "generation_confidence": 0.8436648922667732}
+{"row_id": 1618, "gold": 26, "tree": 26, "tree_confidence": 0.9985650777816772, "generation": -1, "generated_text": "26 age limit", "generation_confidence": 0.7033023214012482}
+{"row_id": 1623, "gold": 26, "tree": 26, "tree_confidence": 0.9958175420761108, "generation": -1, "generated_text": "26 age limit", "generation_confidence": 0.5576104740695633}
+{"row_id": 1648, "gold": 26, "tree": 26, "tree_confidence": 0.9878190159797668, "generation": -1, "generated_text": "26 age limit\n\nQuery", "generation_confidence": 0.6984123959653062}
+{"row_id": 1655, "gold": 26, "tree": 26, "tree_confidence": 0.996864914894104, "generation": -1, "generated_text": "26 age limit", "generation_confidence": 0.8133603750987582}
+{"row_id": 1661, "gold": 26, "tree": 26, "tree_confidence": 0.9961287379264832, "generation": -1, "generated_text": "26 age limit", "generation_confidence": 0.7929570326431242}
+{"row_id": 1716, "gold": 74, "tree": 74, "tree_confidence": 0.9994755387306213, "generation": -1, "generated_text": "74 pin blocked\n\nQuery", "generation_confidence": 0.52030731617297}
+{"row_id": 1720, "gold": 74, "tree": 74, "tree_confidence": 0.9265181422233582, "generation": -1, "generated_text": "74 pin blocked\n\nQuery", "generation_confidence": 0.1682420881718428}
+{"row_id": 1721, "gold": 74, "tree": 74, "tree_confidence": 0.9975908398628235, "generation": -1, "generated_text": "74 pin blocked\n\nQuery", "generation_confidence": 0.3370759819931919}
+{"row_id": 1735, "gold": 74, "tree": 74, "tree_confidence": 0.9959754943847656, "generation": -1, "generated_text": "74 pin blocked\n\nQuery", "generation_confidence": 0.3570848711713797}
+{"row_id": 1737, "gold": 74, "tree": 74, "tree_confidence": 0.9975990056991577, "generation": -1, "generated_text": "74 pin blocked", "generation_confidence": 0.5260082756227558}
+{"row_id": 1743, "gold": 74, "tree": 74, "tree_confidence": 0.9969501495361328, "generation": -1, "generated_text": "74 pin blocked\n\nQuery", "generation_confidence": 0.6686721250602926}
+{"row_id": 1757, "gold": 74, "tree": 74, "tree_confidence": 0.9945598244667053, "generation": -1, "generated_text": "74 pin blocked\n\nQuery", "generation_confidence": 0.45016102633871313}
+{"row_id": 1764, "gold": 74, "tree": 74, "tree_confidence": 0.9750664234161377, "generation": -1, "generated_text": "74 pin blocked\n\nQuery", "generation_confidence": 0.41671138531719126}
+{"row_id": 1767, "gold": 74, "tree": 74, "tree_confidence": 0.9983853697776794, "generation": -1, "generated_text": "74 pin blocked\n\nQuery", "generation_confidence": 0.700661459756106}
+{"row_id": 1775, "gold": 74, "tree": 74, "tree_confidence": 0.9987737536430359, "generation": -1, "generated_text": "74 pin blocked\n\nQuery", "generation_confidence": 0.31429647421997375}
+{"row_id": 1782, "gold": 58, "tree": 7, "tree_confidence": 0.8811666369438171, "generation": -1, "generated_text": "07 terminate account", "generation_confidence": 0.8151701861705714}
+{"row_id": 1783, "gold": 58, "tree": 58, "tree_confidence": 0.9971632361412048, "generation": -1, "generated_text": "58 contactless not working", "generation_confidence": 0.9959115484423665}
+{"row_id": 1784, "gold": 58, "tree": 58, "tree_confidence": 0.9975565671920776, "generation": -1, "generated_text": "58 contactless not working", "generation_confidence": 0.9964558234442127}
+{"row_id": 1786, "gold": 58, "tree": 49, "tree_confidence": 0.9100430607795715, "generation": -1, "generated_text": "49 card delivery estimate", "generation_confidence": 0.5368335199590468}
+{"row_id": 1787, "gold": 58, "tree": 58, "tree_confidence": 0.9976757168769836, "generation": -1, "generated_text": "58 contactless not working", "generation_confidence": 0.9965856726824074}
+{"row_id": 1788, "gold": 58, "tree": 71, "tree_confidence": 0.2116645723581314, "generation": -1, "generated_text": "71 compromised card", "generation_confidence": 0.11480866563423399}
+{"row_id": 1798, "gold": 58, "tree": 58, "tree_confidence": 0.9969078898429871, "generation": -1, "generated_text": "58 contactless not working", "generation_confidence": 0.995705154810404}
+{"row_id": 1799, "gold": 58, "tree": 58, "tree_confidence": 0.9972252249717712, "generation": -1, "generated_text": "58 contactless not working", "generation_confidence": 0.9959137705100962}
+{"row_id": 1803, "gold": 58, "tree": 58, "tree_confidence": 0.9964505434036255, "generation": -1, "generated_text": "58 contactless not working", "generation_confidence": 0.9947956433544285}
+{"row_id": 1806, "gold": 58, "tree": 58, "tree_confidence": 0.9973909854888916, "generation": -1, "generated_text": "58 contactless not working", "generation_confidence": 0.9962590540583709}
+{"row_id": 1819, "gold": 44, "tree": 44, "tree_confidence": 0.991881251335144, "generation": -1, "generated_text": "44 top up by bank", "generation_confidence": 0.9899737291303196}
+{"row_id": 1828, "gold": 44, "tree": 44, "tree_confidence": 0.9936670064926147, "generation": -1, "generated_text": "44 top up by bank", "generation_confidence": 0.9928030805641896}
+{"row_id": 1834, "gold": 44, "tree": 44, "tree_confidence": 0.923393726348877, "generation": -1, "generated_text": "44 top up by bank", "generation_confidence": 0.8950645831622782}
+{"row_id": 1844, "gold": 44, "tree": 39, "tree_confidence": 0.546783447265625, "generation": -1, "generated_text": "39 top up by card", "generation_confidence": 0.5439041365767048}
+{"row_id": 1851, "gold": 44, "tree": 44, "tree_confidence": 0.5478002429008484, "generation": -1, "generated_text": "44 top up by bank", "generation_confidence": 0.5451970816805435}
+{"row_id": 1862, "gold": 44, "tree": 44, "tree_confidence": 0.8744908571243286, "generation": -1, "generated_text": "44 top up by bank", "generation_confidence": 0.8546838940115582}
+{"row_id": 1873, "gold": 44, "tree": 44, "tree_confidence": 0.9940178394317627, "generation": -1, "generated_text": "44 top up by bank", "generation_confidence": 0.9921943758058449}
+{"row_id": 1884, "gold": 44, "tree": 44, "tree_confidence": 0.9892306327819824, "generation": -1, "generated_text": "44 top up by bank", "generation_confidence": 0.9874957863178131}
+{"row_id": 1887, "gold": 44, "tree": 44, "tree_confidence": 0.9051746129989624, "generation": -1, "generated_text": "44 top up by bank", "generation_confidence": 0.8866938492113547}
+{"row_id": 1911, "gold": 44, "tree": 44, "tree_confidence": 0.987896740436554, "generation": -1, "generated_text": "44 top up by bank", "generation_confidence": 0.9869158792192593}
+{"row_id": 1942, "gold": 35, "tree": 35, "tree_confidence": 0.9976233243942261, "generation": -1, "generated_text": "35 pending top up", "generation_confidence": 0.7503647753098662}
+{"row_id": 1964, "gold": 35, "tree": 35, "tree_confidence": 0.9912213087081909, "generation": -1, "generated_text": "35 pending top up", "generation_confidence": 0.5831640606595438}
+{"row_id": 1994, "gold": 35, "tree": 35, "tree_confidence": 0.9982811808586121, "generation": -1, "generated_text": "35 pending top up", "generation_confidence": 0.7511995380176919}
+{"row_id": 2001, "gold": 35, "tree": 35, "tree_confidence": 0.9927672743797302, "generation": -1, "generated_text": "35 pending top up", "generation_confidence": 0.5194673745622462}
+{"row_id": 2009, "gold": 35, "tree": 35, "tree_confidence": 0.9988092184066772, "generation": -1, "generated_text": "35 pending top up", "generation_confidence": 0.833123619120218}
+{"row_id": 2014, "gold": 35, "tree": 35, "tree_confidence": 0.3745390474796295, "generation": -1, "generated_text": "35 pending top up\n\n", "generation_confidence": 0.27550331491328006}
+{"row_id": 2022, "gold": 35, "tree": 35, "tree_confidence": 0.901637852191925, "generation": -1, "generated_text": "35 pending top up\n\n", "generation_confidence": 0.4436964548055098}
+{"row_id": 2055, "gold": 35, "tree": 35, "tree_confidence": 0.7928031086921692, "generation": -1, "generated_text": "35 pending top up\n\n", "generation_confidence": 0.4979528461346337}
+{"row_id": 2059, "gold": 35, "tree": 47, "tree_confidence": 0.46567729115486145, "generation": -1, "generated_text": "47 pending card payment\n\n", "generation_confidence": 0.34626982804949363}
+{"row_id": 2066, "gold": 35, "tree": 35, "tree_confidence": 0.8330672383308411, "generation": -1, "generated_text": "35 pending top up", "generation_confidence": 0.4303856970927861}
+{"row_id": 2079, "gold": 53, "tree": 23, "tree_confidence": 0.6563835740089417, "generation": -1, "generated_text": "23 direct debit payment not", "generation_confidence": 0.6509514215147162}
+{"row_id": 2090, "gold": 53, "tree": 53, "tree_confidence": 0.9287222027778625, "generation": -1, "generated_text": "53 cancel transfer", "generation_confidence": 0.5922715867150623}
+{"row_id": 2091, "gold": 53, "tree": 53, "tree_confidence": 0.9980984926223755, "generation": -1, "generated_text": "53 cancel transfer", "generation_confidence": 0.8753387496534212}
+{"row_id": 2097, "gold": 53, "tree": 53, "tree_confidence": 0.9910588264465332, "generation": -1, "generated_text": "53 cancel transfer", "generation_confidence": 0.815589480030932}
+{"row_id": 2121, "gold": 53, "tree": 53, "tree_confidence": 0.9914482831954956, "generation": -1, "generated_text": "53 cancel transfer", "generation_confidence": 0.8019984854808889}
+{"row_id": 2130, "gold": 53, "tree": 53, "tree_confidence": 0.9988110065460205, "generation": -1, "generated_text": "53 cancel transfer", "generation_confidence": 0.8295099345002337}
+{"row_id": 2151, "gold": 53, "tree": 53, "tree_confidence": 0.9981321096420288, "generation": -1, "generated_text": "53 cancel transfer\n\nQuery", "generation_confidence": 0.5305193871843183}
+{"row_id": 2162, "gold": 53, "tree": 53, "tree_confidence": 0.9914903044700623, "generation": -1, "generated_text": "53 cancel transfer", "generation_confidence": 0.6043787716881724}
+{"row_id": 2190, "gold": 53, "tree": 53, "tree_confidence": 0.8104059100151062, "generation": -1, "generated_text": "53 cancel transfer\n\nQuery", "generation_confidence": 0.2485849437823176}
+{"row_id": 2212, "gold": 53, "tree": 53, "tree_confidence": 0.9975832104682922, "generation": -1, "generated_text": "53 cancel transfer", "generation_confidence": 0.8834018279164498}
+{"row_id": 2235, "gold": 1, "tree": 1, "tree_confidence": 0.9906390905380249, "generation": -1, "generated_text": "01 top up limits", "generation_confidence": 0.6151169053318899}
+{"row_id": 2237, "gold": 1, "tree": 1, "tree_confidence": 0.971981406211853, "generation": -1, "generated_text": "01 top up limits", "generation_confidence": 0.630021236824828}
+{"row_id": 2239, "gold": 1, "tree": 1, "tree_confidence": 0.9922439455986023, "generation": -1, "generated_text": "01 top up limits", "generation_confidence": 0.6439540050005462}
+{"row_id": 2242, "gold": 1, "tree": 1, "tree_confidence": 0.9973124861717224, "generation": -1, "generated_text": "01 top up limits", "generation_confidence": 0.7746051365897826}
+{"row_id": 2246, "gold": 1, "tree": 1, "tree_confidence": 0.9954622387886047, "generation": -1, "generated_text": "01 top up limits", "generation_confidence": 0.9193919078381235}
+{"row_id": 2253, "gold": 1, "tree": 1, "tree_confidence": 0.9966086149215698, "generation": -1, "generated_text": "01 top up limits", "generation_confidence": 0.88978880909794}
+{"row_id": 2282, "gold": 1, "tree": 1, "tree_confidence": 0.9907057881355286, "generation": -1, "generated_text": "01 top up limits", "generation_confidence": 0.8427592892907373}
+{"row_id": 2288, "gold": 1, "tree": 1, "tree_confidence": 0.9985215663909912, "generation": -1, "generated_text": "01 top up limits", "generation_confidence": 0.8160134325609812}
+{"row_id": 2313, "gold": 1, "tree": 1, "tree_confidence": 0.996474027633667, "generation": -1, "generated_text": "01 top up limits", "generation_confidence": 0.9701353615486613}
+{"row_id": 2317, "gold": 1, "tree": 1, "tree_confidence": 0.9968902468681335, "generation": -1, "generated_text": "01 top up limits", "generation_confidence": 0.901350203190113}
+{"row_id": 2353, "gold": 64, "tree": 64, "tree_confidence": 0.9960038661956787, "generation": -1, "generated_text": "64 wrong amount of cash", "generation_confidence": 0.9957335396235472}
+{"row_id": 2354, "gold": 64, "tree": 64, "tree_confidence": 0.9967362284660339, "generation": -1, "generated_text": "64 wrong amount of cash", "generation_confidence": 0.996538433240166}
+{"row_id": 2413, "gold": 64, "tree": 64, "tree_confidence": 0.9924923181533813, "generation": -1, "generated_text": "64 wrong amount of cash", "generation_confidence": 0.9917045226810426}
+{"row_id": 2418, "gold": 64, "tree": 64, "tree_confidence": 0.9971221089363098, "generation": -1, "generated_text": "64 wrong amount of cash", "generation_confidence": 0.9967946655825387}
+{"row_id": 2427, "gold": 64, "tree": 64, "tree_confidence": 0.9922183752059937, "generation": -1, "generated_text": "64 wrong amount of cash", "generation_confidence": 0.9915850659312397}
+{"row_id": 2465, "gold": 64, "tree": 64, "tree_confidence": 0.9978775978088379, "generation": -1, "generated_text": "64 wrong amount of cash", "generation_confidence": 0.9974995741809924}
+{"row_id": 2469, "gold": 64, "tree": 64, "tree_confidence": 0.9968691468238831, "generation": -1, "generated_text": "64 wrong amount of cash", "generation_confidence": 0.9965919594994824}
+{"row_id": 2494, "gold": 64, "tree": 64, "tree_confidence": 0.9932014346122742, "generation": -1, "generated_text": "64 wrong amount of cash", "generation_confidence": 0.992695093419693}
+{"row_id": 2501, "gold": 64, "tree": 64, "tree_confidence": 0.9936196804046631, "generation": -1, "generated_text": "64 wrong amount of cash", "generation_confidence": 0.9932198862248495}
+{"row_id": 2508, "gold": 64, "tree": 64, "tree_confidence": 0.9949445724487305, "generation": -1, "generated_text": "64 wrong amount of cash", "generation_confidence": 0.9946606053735325}
+{"row_id": 2512, "gold": 21, "tree": 21, "tree_confidence": 0.794306755065918, "generation": -1, "generated_text": "21 card payment fee charged", "generation_confidence": 0.790812404090888}
+{"row_id": 2538, "gold": 21, "tree": 21, "tree_confidence": 0.9500173926353455, "generation": -1, "generated_text": "21 card payment fee charged", "generation_confidence": 0.9470295544494106}
+{"row_id": 2549, "gold": 21, "tree": 21, "tree_confidence": 0.9847953915596008, "generation": -1, "generated_text": "21 card payment fee charged", "generation_confidence": 0.9832839595058781}
+{"row_id": 2573, "gold": 21, "tree": 32, "tree_confidence": 0.347366064786911, "generation": -1, "generated_text": "32 transfer fee charged\n", "generation_confidence": 0.17447417005387447}
+{"row_id": 2582, "gold": 21, "tree": 21, "tree_confidence": 0.9960112571716309, "generation": -1, "generated_text": "21 card payment fee charged", "generation_confidence": 0.9941212372970005}
+{"row_id": 2599, "gold": 21, "tree": 21, "tree_confidence": 0.9912995100021362, "generation": -1, "generated_text": "21 card payment fee charged", "generation_confidence": 0.990593063153284}
+{"row_id": 2608, "gold": 21, "tree": 21, "tree_confidence": 0.9746339321136475, "generation": -1, "generated_text": "21 card payment fee charged", "generation_confidence": 0.971939033961866}
+{"row_id": 2631, "gold": 21, "tree": 21, "tree_confidence": 0.943112313747406, "generation": -1, "generated_text": "21 card payment fee charged", "generation_confidence": 0.9377728332385789}
+{"row_id": 2655, "gold": 21, "tree": 19, "tree_confidence": 0.31550413370132446, "generation": -1, "generated_text": "19 automatic top up\n\n", "generation_confidence": 0.16681835642085666}
+{"row_id": 2674, "gold": 21, "tree": 21, "tree_confidence": 0.3557373583316803, "generation": -1, "generated_text": "21 card payment fee charged", "generation_confidence": 0.346866642381396}
+{"row_id": 2704, "gold": 17, "tree": 17, "tree_confidence": 0.5981947183609009, "generation": -1, "generated_text": "17 transfer not received by", "generation_confidence": 0.5718102919985573}
+{"row_id": 2712, "gold": 17, "tree": 17, "tree_confidence": 0.9593837857246399, "generation": -1, "generated_text": "17 transfer not received by", "generation_confidence": 0.8697422852684074}
+{"row_id": 2720, "gold": 17, "tree": 17, "tree_confidence": 0.9792916178703308, "generation": -1, "generated_text": "17 transfer not received by", "generation_confidence": 0.6532899472048739}
+{"row_id": 2726, "gold": 17, "tree": 17, "tree_confidence": 0.958012044429779, "generation": -1, "generated_text": "17 transfer not received by", "generation_confidence": 0.9454363249738685}
+{"row_id": 2731, "gold": 17, "tree": 17, "tree_confidence": 0.946631669998169, "generation": -1, "generated_text": "17 transfer not received by", "generation_confidence": 0.8295993376523381}
+{"row_id": 2743, "gold": 17, "tree": 17, "tree_confidence": 0.9510101079940796, "generation": -1, "generated_text": "17 transfer not received by", "generation_confidence": 0.9435492363519812}
+{"row_id": 2808, "gold": 17, "tree": 17, "tree_confidence": 0.9182612299919128, "generation": -1, "generated_text": "17 transfer not received by", "generation_confidence": 0.9053441993319251}
+{"row_id": 2811, "gold": 17, "tree": 17, "tree_confidence": 0.7143034934997559, "generation": -1, "generated_text": "17 transfer not received by", "generation_confidence": 0.6938553974804331}
+{"row_id": 2813, "gold": 17, "tree": 59, "tree_confidence": 0.5516664385795593, "generation": -1, "generated_text": "59 cash withdrawal not recognised", "generation_confidence": 0.5322770602017644}
+{"row_id": 2855, "gold": 17, "tree": 17, "tree_confidence": 0.9809576869010925, "generation": -1, "generated_text": "17 transfer not received by", "generation_confidence": 0.8495716185920521}
+{"row_id": 2870, "gold": 57, "tree": 57, "tree_confidence": 0.9635326266288757, "generation": -1, "generated_text": "57 supported cards and currencies", "generation_confidence": 0.934562520828902}
+{"row_id": 2876, "gold": 57, "tree": 57, "tree_confidence": 0.9253032803535461, "generation": -1, "generated_text": "57 supported cards and currencies", "generation_confidence": 0.9049939221835298}
+{"row_id": 2884, "gold": 57, "tree": 76, "tree_confidence": 0.9203129410743713, "generation": -1, "generated_text": "76 topping up by card", "generation_confidence": 0.9170749954466193}
+{"row_id": 2914, "gold": 57, "tree": 10, "tree_confidence": 0.895370602607727, "generation": -1, "generated_text": "10 fiat currency support\n\n", "generation_confidence": 0.6358799940283499}
+{"row_id": 2916, "gold": 57, "tree": 57, "tree_confidence": 0.9855449795722961, "generation": -1, "generated_text": "57 supported cards and currencies", "generation_confidence": 0.9765329954883009}
+{"row_id": 2917, "gold": 57, "tree": 57, "tree_confidence": 0.671924352645874, "generation": -1, "generated_text": "57 supported cards and currencies", "generation_confidence": 0.6529161258682226}
+{"row_id": 2935, "gold": 57, "tree": 57, "tree_confidence": 0.8908422589302063, "generation": -1, "generated_text": "57 supported cards and currencies", "generation_confidence": 0.8768024023485083}
+{"row_id": 2957, "gold": 57, "tree": 57, "tree_confidence": 0.5872072577476501, "generation": -1, "generated_text": "57 supported cards and currencies", "generation_confidence": 0.5696775358853481}
+{"row_id": 2966, "gold": 57, "tree": 57, "tree_confidence": 0.7407780289649963, "generation": -1, "generated_text": "57 supported cards and currencies", "generation_confidence": 0.7322425714391364}
+{"row_id": 2997, "gold": 57, "tree": 57, "tree_confidence": 0.7021223902702332, "generation": -1, "generated_text": "57 supported cards and currencies", "generation_confidence": 0.692196936816905}
+{"row_id": 3004, "gold": 0, "tree": 0, "tree_confidence": 0.9960865378379822, "generation": -1, "generated_text": "00 getting virtual card", "generation_confidence": 0.8642464774233757}
+{"row_id": 3010, "gold": 0, "tree": 0, "tree_confidence": 0.9952517151832581, "generation": -1, "generated_text": "00 getting virtual card", "generation_confidence": 0.7168455879086554}
+{"row_id": 3017, "gold": 0, "tree": 0, "tree_confidence": 0.9930190443992615, "generation": -1, "generated_text": "00 getting virtual card", "generation_confidence": 0.5778927961924564}
+{"row_id": 3024, "gold": 0, "tree": 0, "tree_confidence": 0.9964947700500488, "generation": -1, "generated_text": "00 getting virtual card", "generation_confidence": 0.7633646434265334}
+{"row_id": 3052, "gold": 0, "tree": 0, "tree_confidence": 0.9926643967628479, "generation": -1, "generated_text": "00 getting virtual card\n\n", "generation_confidence": 0.6278522464494858}
+{"row_id": 3069, "gold": 0, "tree": 0, "tree_confidence": 0.9775631427764893, "generation": -1, "generated_text": "00 getting virtual card\n\n", "generation_confidence": 0.5936043645503815}
+{"row_id": 3072, "gold": 0, "tree": 0, "tree_confidence": 0.9952884912490845, "generation": -1, "generated_text": "00 getting virtual card", "generation_confidence": 0.7855486832679076}
+{"row_id": 3077, "gold": 0, "tree": 0, "tree_confidence": 0.9867735505104065, "generation": -1, "generated_text": "00 getting virtual card", "generation_confidence": 0.7939192567010103}
+{"row_id": 3081, "gold": 0, "tree": 0, "tree_confidence": 0.7210889458656311, "generation": -1, "generated_text": "00 getting virtual card", "generation_confidence": 0.5588508569270302}
+{"row_id": 3085, "gold": 0, "tree": 0, "tree_confidence": 0.9952415227890015, "generation": -1, "generated_text": "00 getting virtual card", "generation_confidence": 0.5984630327713986}
+{"row_id": 3098, "gold": 15, "tree": 15, "tree_confidence": 0.9883366823196411, "generation": -1, "generated_text": "15 card acceptance", "generation_confidence": 0.8243919118099868}
+{"row_id": 3101, "gold": 15, "tree": 15, "tree_confidence": 0.7547207474708557, "generation": -1, "generated_text": "15 card acceptance", "generation_confidence": 0.44207521253656934}
+{"row_id": 3108, "gold": 15, "tree": 15, "tree_confidence": 0.5392823815345764, "generation": -1, "generated_text": "15 card acceptance", "generation_confidence": 0.3330067908370656}
+{"row_id": 3119, "gold": 15, "tree": 15, "tree_confidence": 0.9622832536697388, "generation": -1, "generated_text": "15 card acceptance", "generation_confidence": 0.5349737057512579}
+{"row_id": 3125, "gold": 15, "tree": 15, "tree_confidence": 0.9851049780845642, "generation": -1, "generated_text": "15 card acceptance", "generation_confidence": 0.8895431621024618}
+{"row_id": 3131, "gold": 15, "tree": 54, "tree_confidence": 0.2794598639011383, "generation": -1, "generated_text": "54 declined card payment", "generation_confidence": 0.16474563023870625}
+{"row_id": 3132, "gold": 15, "tree": 15, "tree_confidence": 0.9946284890174866, "generation": -1, "generated_text": "15 card acceptance", "generation_confidence": 0.9174532363601312}
+{"row_id": 3139, "gold": 15, "tree": 15, "tree_confidence": 0.9232674241065979, "generation": -1, "generated_text": "15 card acceptance", "generation_confidence": 0.5696419102870502}
+{"row_id": 3141, "gold": 15, "tree": 15, "tree_confidence": 0.9812130331993103, "generation": -1, "generated_text": "15 card acceptance", "generation_confidence": 0.8341369765554878}
+{"row_id": 3154, "gold": 15, "tree": 15, "tree_confidence": 0.9113389849662781, "generation": -1, "generated_text": "15 card acceptance", "generation_confidence": 0.65963694914086}
+{"row_id": 3158, "gold": 22, "tree": 22, "tree_confidence": 0.9894604682922363, "generation": -1, "generated_text": "22 top up reverted", "generation_confidence": 0.6424340012344113}
+{"row_id": 3174, "gold": 22, "tree": 22, "tree_confidence": 0.9096336364746094, "generation": -1, "generated_text": "22 top up reverted\n\n", "generation_confidence": 0.5582066209248936}
+{"row_id": 3178, "gold": 22, "tree": 22, "tree_confidence": 0.9888574481010437, "generation": -1, "generated_text": "22 top up reverted", "generation_confidence": 0.6955605522634416}
+{"row_id": 3180, "gold": 22, "tree": 22, "tree_confidence": 0.6503995656967163, "generation": -1, "generated_text": "22 top up reverted\n\n", "generation_confidence": 0.3345739912665486}
+{"row_id": 3182, "gold": 22, "tree": 22, "tree_confidence": 0.9935277104377747, "generation": -1, "generated_text": "22 top up reverted", "generation_confidence": 0.6722457486830146}
+{"row_id": 3193, "gold": 22, "tree": 22, "tree_confidence": 0.970350444316864, "generation": -1, "generated_text": "22 top up reverted", "generation_confidence": 0.5126205475779724}
+{"row_id": 3211, "gold": 22, "tree": 22, "tree_confidence": 0.9884939193725586, "generation": -1, "generated_text": "22 top up reverted", "generation_confidence": 0.6950363086682623}
+{"row_id": 3225, "gold": 22, "tree": 22, "tree_confidence": 0.9901837110519409, "generation": -1, "generated_text": "22 top up reverted", "generation_confidence": 0.8082491232557315}
+{"row_id": 3257, "gold": 22, "tree": 22, "tree_confidence": 0.5181339383125305, "generation": -1, "generated_text": "22 top up reverted\n\n", "generation_confidence": 0.3464890319562638}
+{"row_id": 3271, "gold": 22, "tree": 22, "tree_confidence": 0.98134446144104, "generation": -1, "generated_text": "22 top up reverted", "generation_confidence": 0.7134844159441427}
+{"row_id": 3311, "gold": 6, "tree": 6, "tree_confidence": 0.9916589856147766, "generation": -1, "generated_text": "06 balance not updated after", "generation_confidence": 0.9849744629895567}
+{"row_id": 3312, "gold": 6, "tree": 6, "tree_confidence": 0.995124876499176, "generation": -1, "generated_text": "06 balance not updated after", "generation_confidence": 0.9926743281608451}
+{"row_id": 3342, "gold": 6, "tree": 6, "tree_confidence": 0.9940707087516785, "generation": -1, "generated_text": "06 balance not updated after", "generation_confidence": 0.9926077249960474}
+{"row_id": 3354, "gold": 6, "tree": 6, "tree_confidence": 0.915962815284729, "generation": -1, "generated_text": "06 balance not updated after", "generation_confidence": 0.8994014305548562}
+{"row_id": 3373, "gold": 6, "tree": 6, "tree_confidence": 0.9875184893608093, "generation": -1, "generated_text": "06 balance not updated after", "generation_confidence": 0.979304650801906}
+{"row_id": 3401, "gold": 6, "tree": 6, "tree_confidence": 0.9948917031288147, "generation": -1, "generated_text": "06 balance not updated after", "generation_confidence": 0.9937874122751146}
+{"row_id": 3436, "gold": 6, "tree": 6, "tree_confidence": 0.9918647408485413, "generation": -1, "generated_text": "06 balance not updated after", "generation_confidence": 0.9870082061700755}
+{"row_id": 3448, "gold": 6, "tree": 6, "tree_confidence": 0.9954997897148132, "generation": -1, "generated_text": "06 balance not updated after", "generation_confidence": 0.9936694908730067}
+{"row_id": 3455, "gold": 6, "tree": 6, "tree_confidence": 0.9904533624649048, "generation": -1, "generated_text": "06 balance not updated after", "generation_confidence": 0.9888237519208157}
+{"row_id": 3472, "gold": 6, "tree": 6, "tree_confidence": 0.9930548667907715, "generation": -1, "generated_text": "06 balance not updated after", "generation_confidence": 0.9915438797183008}
+{"row_id": 3503, "gold": 4, "tree": 4, "tree_confidence": 0.9963109493255615, "generation": -1, "generated_text": "04 card payment not recognised", "generation_confidence": 0.9915092822181839}
+{"row_id": 3536, "gold": 4, "tree": 71, "tree_confidence": 0.8667082190513611, "generation": -1, "generated_text": "71 compromised card", "generation_confidence": 0.47624988312787503}
+{"row_id": 3550, "gold": 4, "tree": 4, "tree_confidence": 0.9507650136947632, "generation": -1, "generated_text": "04 card payment not recognised", "generation_confidence": 0.9453895407784363}
+{"row_id": 3574, "gold": 4, "tree": 4, "tree_confidence": 0.9870700240135193, "generation": -1, "generated_text": "04 card payment not recognised", "generation_confidence": 0.9819867986506036}
+{"row_id": 3582, "gold": 4, "tree": 21, "tree_confidence": 0.496268093585968, "generation": -1, "generated_text": "21 card payment fee charged", "generation_confidence": 0.48669590260256995}
+{"row_id": 3602, "gold": 4, "tree": 4, "tree_confidence": 0.47266659140586853, "generation": -1, "generated_text": "04 card payment not recognised", "generation_confidence": 0.4507961936386084}
+{"row_id": 3609, "gold": 4, "tree": 4, "tree_confidence": 0.9606836438179016, "generation": -1, "generated_text": "04 card payment not recognised", "generation_confidence": 0.9539818400001967}
+{"row_id": 3611, "gold": 4, "tree": 4, "tree_confidence": 0.9839856624603271, "generation": -1, "generated_text": "04 card payment not recognised", "generation_confidence": 0.978288010473733}
+{"row_id": 3615, "gold": 4, "tree": 4, "tree_confidence": 0.6598522663116455, "generation": -1, "generated_text": "04 card payment not recognised", "generation_confidence": 0.6485153166737603}
+{"row_id": 3644, "gold": 4, "tree": 53, "tree_confidence": 0.3692707121372223, "generation": -1, "generated_text": "53 cancel transfer\n\nQuery", "generation_confidence": 0.0739131063487629}
+{"row_id": 3657, "gold": 34, "tree": 34, "tree_confidence": 0.9997735619544983, "generation": -1, "generated_text": "34 edit personal details\n\n", "generation_confidence": 0.7045339472859641}
+{"row_id": 3677, "gold": 34, "tree": 34, "tree_confidence": 0.9981259703636169, "generation": -1, "generated_text": "34 edit personal details\n\n", "generation_confidence": 0.7021827812427546}
+{"row_id": 3679, "gold": 34, "tree": 34, "tree_confidence": 0.9979842305183411, "generation": -1, "generated_text": "34 edit personal details\n\n", "generation_confidence": 0.7935732699961858}
+{"row_id": 3685, "gold": 34, "tree": 34, "tree_confidence": 0.999165415763855, "generation": -1, "generated_text": "34 edit personal details\n\n", "generation_confidence": 0.7928876717069666}
+{"row_id": 3699, "gold": 34, "tree": 34, "tree_confidence": 0.9997333884239197, "generation": -1, "generated_text": "34 edit personal details\n\n", "generation_confidence": 0.8161701793352075}
+{"row_id": 3715, "gold": 34, "tree": 34, "tree_confidence": 0.9993489384651184, "generation": -1, "generated_text": "34 edit personal details\n\n", "generation_confidence": 0.6720813744360526}
+{"row_id": 3716, "gold": 34, "tree": 34, "tree_confidence": 0.9993225336074829, "generation": -1, "generated_text": "34 edit personal details\n\n", "generation_confidence": 0.7025474044445238}
+{"row_id": 3719, "gold": 34, "tree": 34, "tree_confidence": 0.9987149834632874, "generation": -1, "generated_text": "34 edit personal details\n\n", "generation_confidence": 0.7749125566936544}
+{"row_id": 3736, "gold": 34, "tree": 34, "tree_confidence": 0.999193012714386, "generation": -1, "generated_text": "34 edit personal details\n\n", "generation_confidence": 0.5559174631537801}
+{"row_id": 3742, "gold": 34, "tree": 34, "tree_confidence": 0.9997373223304749, "generation": -1, "generated_text": "34 edit personal details\n\n", "generation_confidence": 0.8794976372921676}
+{"row_id": 3776, "gold": 60, "tree": 60, "tree_confidence": 0.9973012804985046, "generation": -1, "generated_text": "60 why verify identity\n\n", "generation_confidence": 0.5481133396646294}
+{"row_id": 3780, "gold": 60, "tree": 60, "tree_confidence": 0.9973880648612976, "generation": -1, "generated_text": "60 why verify identity", "generation_confidence": 0.7264914313060139}
+{"row_id": 3802, "gold": 60, "tree": 60, "tree_confidence": 0.9834377765655518, "generation": -1, "generated_text": "60 why verify identity\n\n", "generation_confidence": 0.5122108158305271}
+{"row_id": 3816, "gold": 60, "tree": 60, "tree_confidence": 0.9621826410293579, "generation": -1, "generated_text": "60 why verify identity", "generation_confidence": 0.828029680333443}
+{"row_id": 3833, "gold": 60, "tree": 60, "tree_confidence": 0.99628746509552, "generation": -1, "generated_text": "60 why verify identity", "generation_confidence": 0.696939303073287}
+{"row_id": 3855, "gold": 60, "tree": 60, "tree_confidence": 0.9972002506256104, "generation": -1, "generated_text": "60 why verify identity\n\n", "generation_confidence": 0.5576314443073958}
+{"row_id": 3857, "gold": 60, "tree": 70, "tree_confidence": 0.9006279706954956, "generation": -1, "generated_text": "70 verify my identity", "generation_confidence": 0.876081427213267}
+{"row_id": 3861, "gold": 60, "tree": 60, "tree_confidence": 0.9947618246078491, "generation": -1, "generated_text": "60 why verify identity", "generation_confidence": 0.6700824618243918}
+{"row_id": 3864, "gold": 60, "tree": 70, "tree_confidence": 0.9624918699264526, "generation": -1, "generated_text": "70 verify my identity", "generation_confidence": 0.7396998406183471}
+{"row_id": 3871, "gold": 60, "tree": 11, "tree_confidence": 0.9460889101028442, "generation": -1, "generated_text": "11 unable to verify identity", "generation_confidence": 0.9349450650315878}
+{"row_id": 3906, "gold": 11, "tree": 11, "tree_confidence": 0.9865660071372986, "generation": -1, "generated_text": "11 unable to verify identity", "generation_confidence": 0.9761157985197869}
+{"row_id": 3924, "gold": 11, "tree": 11, "tree_confidence": 0.9938870072364807, "generation": -1, "generated_text": "11 unable to verify identity", "generation_confidence": 0.9824335405306448}
+{"row_id": 3927, "gold": 11, "tree": 11, "tree_confidence": 0.9929156303405762, "generation": -1, "generated_text": "11 unable to verify identity", "generation_confidence": 0.9825597929452409}
+{"row_id": 3932, "gold": 11, "tree": 26, "tree_confidence": 0.4969148635864258, "generation": -1, "generated_text": "26 age limit\n2", "generation_confidence": 0.18093170262171568}
+{"row_id": 3933, "gold": 11, "tree": 11, "tree_confidence": 0.9950534105300903, "generation": -1, "generated_text": "11 unable to verify identity", "generation_confidence": 0.9853668040694897}
+{"row_id": 3934, "gold": 11, "tree": 11, "tree_confidence": 0.7688233852386475, "generation": -1, "generated_text": "11 unable to verify identity", "generation_confidence": 0.7239452928214141}
+{"row_id": 3941, "gold": 11, "tree": 70, "tree_confidence": 0.9628026485443115, "generation": -1, "generated_text": "70 verify my identity", "generation_confidence": 0.8099322361839527}
+{"row_id": 3949, "gold": 11, "tree": 11, "tree_confidence": 0.9961166977882385, "generation": -1, "generated_text": "11 unable to verify identity", "generation_confidence": 0.9857455676932252}
+{"row_id": 3969, "gold": 11, "tree": 11, "tree_confidence": 0.9918906092643738, "generation": -1, "generated_text": "11 unable to verify identity", "generation_confidence": 0.9806684403141841}
+{"row_id": 3976, "gold": 11, "tree": 11, "tree_confidence": 0.9961678981781006, "generation": -1, "generated_text": "11 unable to verify identity", "generation_confidence": 0.9870796071828727}
+{"row_id": 3998, "gold": 14, "tree": 14, "tree_confidence": 0.9989867210388184, "generation": -1, "generated_text": "14 get physical card\n\n", "generation_confidence": 0.470119199366117}
+{"row_id": 4006, "gold": 14, "tree": 14, "tree_confidence": 0.9883967041969299, "generation": -1, "generated_text": "14 get physical card\n\n", "generation_confidence": 0.8468738238981194}
+{"row_id": 4008, "gold": 14, "tree": 14, "tree_confidence": 0.9983863830566406, "generation": -1, "generated_text": "14 get physical card\n\n", "generation_confidence": 0.8171578271040024}
+{"row_id": 4015, "gold": 14, "tree": 14, "tree_confidence": 0.9913906455039978, "generation": -1, "generated_text": "14 get physical card\n\n", "generation_confidence": 0.8207602236486004}
+{"row_id": 4025, "gold": 14, "tree": 14, "tree_confidence": 0.9971956610679626, "generation": -1, "generated_text": "14 get physical card\n\n", "generation_confidence": 0.6802923517201648}
+{"row_id": 4050, "gold": 14, "tree": 14, "tree_confidence": 0.9962863326072693, "generation": -1, "generated_text": "14 get physical card\n\n", "generation_confidence": 0.7435101677145456}
+{"row_id": 4071, "gold": 14, "tree": 14, "tree_confidence": 0.9241518974304199, "generation": -1, "generated_text": "14 get physical card\n\n", "generation_confidence": 0.8017372333744225}
+{"row_id": 4079, "gold": 14, "tree": 14, "tree_confidence": 0.9929466843605042, "generation": -1, "generated_text": "14 get physical card\n\n", "generation_confidence": 0.7336528404156314}
+{"row_id": 4080, "gold": 14, "tree": 14, "tree_confidence": 0.946643590927124, "generation": -1, "generated_text": "14 get physical card\n\n", "generation_confidence": 0.7925933780261336}
+{"row_id": 4089, "gold": 14, "tree": 14, "tree_confidence": 0.9920613765716553, "generation": -1, "generated_text": "14 get physical card\n\n", "generation_confidence": 0.825239533630636}
+{"row_id": 4101, "gold": 31, "tree": 31, "tree_confidence": 0.9993377327919006, "generation": -1, "generated_text": "31 visa or mastercard", "generation_confidence": 0.9987763776270571}
+{"row_id": 4103, "gold": 31, "tree": 31, "tree_confidence": 0.9959515333175659, "generation": -1, "generated_text": "31 visa or mastercard", "generation_confidence": 0.99257762712702}
+{"row_id": 4131, "gold": 31, "tree": 31, "tree_confidence": 0.9996019601821899, "generation": -1, "generated_text": "31 visa or mastercard", "generation_confidence": 0.9993030990654483}
+{"row_id": 4135, "gold": 31, "tree": 31, "tree_confidence": 0.9994242787361145, "generation": -1, "generated_text": "31 visa or mastercard", "generation_confidence": 0.9983582261380409}
+{"row_id": 4139, "gold": 31, "tree": 31, "tree_confidence": 0.8913966417312622, "generation": -1, "generated_text": "31 visa or mastercard", "generation_confidence": 0.8864845773086145}
+{"row_id": 4172, "gold": 31, "tree": 31, "tree_confidence": 0.6984795331954956, "generation": -1, "generated_text": "31 visa or mastercard", "generation_confidence": 0.6766062756432181}
+{"row_id": 4191, "gold": 31, "tree": 31, "tree_confidence": 0.9994558691978455, "generation": -1, "generated_text": "31 visa or mastercard", "generation_confidence": 0.9977297846515627}
+{"row_id": 4192, "gold": 31, "tree": 31, "tree_confidence": 0.994763195514679, "generation": -1, "generated_text": "31 visa or mastercard", "generation_confidence": 0.9893505445557136}
+{"row_id": 4201, "gold": 31, "tree": 31, "tree_confidence": 0.9863224029541016, "generation": -1, "generated_text": "31 visa or mastercard", "generation_confidence": 0.9817667575756193}
+{"row_id": 4216, "gold": 31, "tree": 31, "tree_confidence": 0.9969580173492432, "generation": -1, "generated_text": "31 visa or mastercard", "generation_confidence": 0.9938354102804667}
+{"row_id": 4246, "gold": 76, "tree": 76, "tree_confidence": 0.5083963871002197, "generation": -1, "generated_text": "76 topping up by card", "generation_confidence": 0.48673294044737897}
+{"row_id": 4248, "gold": 76, "tree": 35, "tree_confidence": 0.8166314363479614, "generation": -1, "generated_text": "35 pending top up\n\n", "generation_confidence": 0.5472251828305063}
+{"row_id": 4269, "gold": 76, "tree": 35, "tree_confidence": 0.7200995087623596, "generation": -1, "generated_text": "35 pending top up\n\n", "generation_confidence": 0.5141854428797928}
+{"row_id": 4285, "gold": 76, "tree": 76, "tree_confidence": 0.9746636748313904, "generation": -1, "generated_text": "76 topping up by card", "generation_confidence": 0.9719809831155038}
+{"row_id": 4296, "gold": 76, "tree": 76, "tree_confidence": 0.8657843470573425, "generation": -1, "generated_text": "76 topping up by card", "generation_confidence": 0.8568240437600684}
+{"row_id": 4297, "gold": 76, "tree": 76, "tree_confidence": 0.9713372588157654, "generation": -1, "generated_text": "76 topping up by card", "generation_confidence": 0.967541525180192}
+{"row_id": 4314, "gold": 76, "tree": 35, "tree_confidence": 0.4213491678237915, "generation": -1, "generated_text": "35 pending top up\n\n", "generation_confidence": 0.2858715564902862}
+{"row_id": 4335, "gold": 76, "tree": 76, "tree_confidence": 0.8973122239112854, "generation": -1, "generated_text": "76 topping up by card", "generation_confidence": 0.8885617382296188}
+{"row_id": 4336, "gold": 76, "tree": 35, "tree_confidence": 0.3796299695968628, "generation": -1, "generated_text": "35 pending top up\n\n", "generation_confidence": 0.21750708440553704}
+{"row_id": 4337, "gold": 76, "tree": 76, "tree_confidence": 0.6637834906578064, "generation": -1, "generated_text": "76 topping up by card", "generation_confidence": 0.645825587949564}
+{"row_id": 4346, "gold": 12, "tree": 12, "tree_confidence": 0.9996699094772339, "generation": -1, "generated_text": "12 disposable card limits", "generation_confidence": 0.89869222434933}
+{"row_id": 4351, "gold": 12, "tree": 12, "tree_confidence": 0.9994375109672546, "generation": 12, "generated_text": "12", "generation_confidence": 0.9949234473543977}
+{"row_id": 4354, "gold": 12, "tree": 12, "tree_confidence": 0.9986787438392639, "generation": -1, "generated_text": "12 disposable card limits", "generation_confidence": 0.9408045278791326}
+{"row_id": 4384, "gold": 12, "tree": 12, "tree_confidence": 0.9994827508926392, "generation": 12, "generated_text": "12", "generation_confidence": 0.9976076089892911}
+{"row_id": 4396, "gold": 12, "tree": 12, "tree_confidence": 0.9831568002700806, "generation": -1, "generated_text": "12 disposable card limits", "generation_confidence": 0.9045678467651334}
+{"row_id": 4417, "gold": 12, "tree": 12, "tree_confidence": 0.9780213832855225, "generation": -1, "generated_text": "12 disposable card limits", "generation_confidence": 0.9011890825476707}
+{"row_id": 4423, "gold": 12, "tree": 12, "tree_confidence": 0.9994144439697266, "generation": -1, "generated_text": "12 disposable card limits", "generation_confidence": 0.8852779953311354}
+{"row_id": 4433, "gold": 12, "tree": 12, "tree_confidence": 0.9994745850563049, "generation": -1, "generated_text": "12 disposable card limits", "generation_confidence": 0.9705448423736119}
+{"row_id": 4437, "gold": 12, "tree": 12, "tree_confidence": 0.9996001124382019, "generation": -1, "generated_text": "12 disposable card limits", "generation_confidence": 0.8428765078259071}
+{"row_id": 4447, "gold": 12, "tree": 12, "tree_confidence": 0.9986531734466553, "generation": -1, "generated_text": "12 disposable card limits", "generation_confidence": 0.9690325687648419}
+{"row_id": 4471, "gold": 71, "tree": 21, "tree_confidence": 0.957892894744873, "generation": -1, "generated_text": "21 card payment fee charged", "generation_confidence": 0.9550121696427359}
+{"row_id": 4480, "gold": 71, "tree": 71, "tree_confidence": 0.979733407497406, "generation": -1, "generated_text": "71 compromised card", "generation_confidence": 0.6893429844215869}
+{"row_id": 4487, "gold": 71, "tree": 71, "tree_confidence": 0.9806612730026245, "generation": -1, "generated_text": "71 compromised card", "generation_confidence": 0.71477398056568}
+{"row_id": 4504, "gold": 71, "tree": 71, "tree_confidence": 0.980929434299469, "generation": -1, "generated_text": "71 compromised card\n\nQuery", "generation_confidence": 0.4198021417900055}
+{"row_id": 4518, "gold": 71, "tree": 71, "tree_confidence": 0.9779219627380371, "generation": -1, "generated_text": "71 compromised card", "generation_confidence": 0.687434532478932}
+{"row_id": 4520, "gold": 71, "tree": 71, "tree_confidence": 0.9396326541900635, "generation": -1, "generated_text": "71 compromised card\n\nQuery", "generation_confidence": 0.46616644699425047}
+{"row_id": 4525, "gold": 71, "tree": 53, "tree_confidence": 0.5631207227706909, "generation": -1, "generated_text": "53 cancel transfer\n\nQuery", "generation_confidence": 0.13486356390339094}
+{"row_id": 4527, "gold": 71, "tree": 71, "tree_confidence": 0.977577805519104, "generation": -1, "generated_text": "71 compromised card", "generation_confidence": 0.5168747937955441}
+{"row_id": 4529, "gold": 71, "tree": 71, "tree_confidence": 0.9722421765327454, "generation": -1, "generated_text": "71 compromised card", "generation_confidence": 0.8071002656470071}
+{"row_id": 4537, "gold": 71, "tree": 71, "tree_confidence": 0.9656587839126587, "generation": -1, "generated_text": "71 compromised card", "generation_confidence": 0.7862921615932862}
+{"row_id": 4563, "gold": 67, "tree": 67, "tree_confidence": 0.9992517828941345, "generation": -1, "generated_text": "67 atm support", "generation_confidence": 0.7271696175295402}
+{"row_id": 4573, "gold": 67, "tree": 37, "tree_confidence": 0.9752030968666077, "generation": -1, "generated_text": "37 declined cash withdrawal\n\n", "generation_confidence": 0.5348921077102463}
+{"row_id": 4575, "gold": 67, "tree": 67, "tree_confidence": 0.9982005953788757, "generation": -1, "generated_text": "67 atm support", "generation_confidence": 0.5575144239267322}
+{"row_id": 4576, "gold": 67, "tree": 67, "tree_confidence": 0.9997422099113464, "generation": -1, "generated_text": "67 atm support", "generation_confidence": 0.5893096664403329}
+{"row_id": 4590, "gold": 67, "tree": 67, "tree_confidence": 0.8457604646682739, "generation": -1, "generated_text": "67 atm support\n\nQuery", "generation_confidence": 0.25153072125680426}
+{"row_id": 4600, "gold": 67, "tree": 67, "tree_confidence": 0.9997163414955139, "generation": -1, "generated_text": "67 atm support", "generation_confidence": 0.7279333886462979}
+{"row_id": 4605, "gold": 67, "tree": 67, "tree_confidence": 0.9996514320373535, "generation": -1, "generated_text": "67 atm support\n\nQuery", "generation_confidence": 0.5062246775887556}
+{"row_id": 4619, "gold": 67, "tree": 67, "tree_confidence": 0.9996614456176758, "generation": -1, "generated_text": "67 atm support", "generation_confidence": 0.619313628990882}
+{"row_id": 4621, "gold": 67, "tree": 67, "tree_confidence": 0.9997808337211609, "generation": -1, "generated_text": "67 atm support", "generation_confidence": 0.7029886033179171}
+{"row_id": 4629, "gold": 67, "tree": 67, "tree_confidence": 0.9997289776802063, "generation": -1, "generated_text": "67 atm support", "generation_confidence": 0.7761387728595017}
+{"row_id": 4676, "gold": 23, "tree": 23, "tree_confidence": 0.9988309741020203, "generation": -1, "generated_text": "23 direct debit payment not", "generation_confidence": 0.9968544012293962}
+{"row_id": 4680, "gold": 23, "tree": 4, "tree_confidence": 0.5490705966949463, "generation": -1, "generated_text": "04 card payment not recognised", "generation_confidence": 0.5459282175425814}
+{"row_id": 4685, "gold": 23, "tree": 23, "tree_confidence": 0.998335599899292, "generation": -1, "generated_text": "23 direct debit payment not", "generation_confidence": 0.9942303762593412}
+{"row_id": 4725, "gold": 23, "tree": 23, "tree_confidence": 0.999221920967102, "generation": -1, "generated_text": "23 direct debit payment not", "generation_confidence": 0.997438342344918}
+{"row_id": 4729, "gold": 23, "tree": 4, "tree_confidence": 0.49485352635383606, "generation": -1, "generated_text": "04 card payment not recognised", "generation_confidence": 0.4861049873584436}
+{"row_id": 4733, "gold": 23, "tree": 23, "tree_confidence": 0.9829010367393494, "generation": -1, "generated_text": "23 direct debit payment not", "generation_confidence": 0.9808001884578804}
+{"row_id": 4753, "gold": 23, "tree": 23, "tree_confidence": 0.745501697063446, "generation": -1, "generated_text": "23 direct debit payment not", "generation_confidence": 0.7420523942587457}
+{"row_id": 4763, "gold": 23, "tree": 23, "tree_confidence": 0.9926254153251648, "generation": -1, "generated_text": "23 direct debit payment not", "generation_confidence": 0.9909177304195389}
+{"row_id": 4778, "gold": 23, "tree": 23, "tree_confidence": 0.995191752910614, "generation": -1, "generated_text": "23 direct debit payment not", "generation_confidence": 0.9670468809749363}
+{"row_id": 4784, "gold": 23, "tree": 23, "tree_confidence": 0.9959094524383545, "generation": -1, "generated_text": "23 direct debit payment not", "generation_confidence": 0.9909332234714224}
+{"row_id": 4818, "gold": 29, "tree": 29, "tree_confidence": 0.9992163181304932, "generation": -1, "generated_text": "29 passcode forgotten\n\n", "generation_confidence": 0.4965689359879559}
+{"row_id": 4827, "gold": 29, "tree": 29, "tree_confidence": 0.9988986253738403, "generation": -1, "generated_text": "29 passcode forgotten\n\n", "generation_confidence": 0.7149555738896529}
+{"row_id": 4832, "gold": 29, "tree": 29, "tree_confidence": 0.999745786190033, "generation": -1, "generated_text": "29 passcode forgotten\n\n", "generation_confidence": 0.4978433694821757}
+{"row_id": 4833, "gold": 29, "tree": 29, "tree_confidence": 0.9994335770606995, "generation": -1, "generated_text": "29 passcode forgotten\n\n", "generation_confidence": 0.8415889187065929}
+{"row_id": 4849, "gold": 29, "tree": 29, "tree_confidence": 0.998286783695221, "generation": -1, "generated_text": "29 passcode forgotten\n\n", "generation_confidence": 0.7227943956387752}
+{"row_id": 4861, "gold": 29, "tree": 29, "tree_confidence": 0.982934832572937, "generation": -1, "generated_text": "29 passcode forgotten\n\n", "generation_confidence": 0.9087975132393652}
+{"row_id": 4868, "gold": 29, "tree": 29, "tree_confidence": 0.9997873902320862, "generation": -1, "generated_text": "29 passcode forgotten\n\n", "generation_confidence": 0.8863559000966119}
+{"row_id": 4870, "gold": 29, "tree": 29, "tree_confidence": 0.9998754262924194, "generation": -1, "generated_text": "29 passcode forgotten", "generation_confidence": 0.5908631846090965}
+{"row_id": 4881, "gold": 29, "tree": 29, "tree_confidence": 0.9998376369476318, "generation": -1, "generated_text": "29 passcode forgotten", "generation_confidence": 0.5906648818771094}
+{"row_id": 4886, "gold": 29, "tree": 29, "tree_confidence": 0.9997732043266296, "generation": -1, "generated_text": "29 passcode forgotten", "generation_confidence": 0.5905539007153572}
+{"row_id": 4961, "gold": 37, "tree": 37, "tree_confidence": 0.9995668530464172, "generation": -1, "generated_text": "37 declined cash withdrawal", "generation_confidence": 0.7000504754296921}
+{"row_id": 4972, "gold": 37, "tree": 37, "tree_confidence": 0.9909809231758118, "generation": -1, "generated_text": "37 declined cash withdrawal", "generation_confidence": 0.7573336037862386}
+{"row_id": 4982, "gold": 37, "tree": 37, "tree_confidence": 0.9989081621170044, "generation": -1, "generated_text": "37 declined cash withdrawal", "generation_confidence": 0.8703761963657011}
+{"row_id": 4988, "gold": 37, "tree": 72, "tree_confidence": 0.579910159111023, "generation": -1, "generated_text": "72 beneficiary not allowed", "generation_confidence": 0.33593913642735646}
+{"row_id": 5003, "gold": 37, "tree": 37, "tree_confidence": 0.9847307205200195, "generation": -1, "generated_text": "37 declined cash withdrawal\n\n", "generation_confidence": 0.47897873589683077}
+{"row_id": 5017, "gold": 37, "tree": 37, "tree_confidence": 0.8627813458442688, "generation": -1, "generated_text": "37 declined cash withdrawal\n\n", "generation_confidence": 0.42435596975644185}
+{"row_id": 5042, "gold": 37, "tree": 37, "tree_confidence": 0.998254656791687, "generation": -1, "generated_text": "37 declined cash withdrawal", "generation_confidence": 0.7230992665840372}
+{"row_id": 5046, "gold": 37, "tree": 37, "tree_confidence": 0.9990585446357727, "generation": -1, "generated_text": "37 declined cash withdrawal", "generation_confidence": 0.7246729533453845}
+{"row_id": 5051, "gold": 37, "tree": 37, "tree_confidence": 0.998179018497467, "generation": -1, "generated_text": "37 declined cash withdrawal", "generation_confidence": 0.7683088090757703}
+{"row_id": 5058, "gold": 37, "tree": 37, "tree_confidence": 0.9987930059432983, "generation": -1, "generated_text": "37 declined cash withdrawal", "generation_confidence": 0.7452471273080395}
+{"row_id": 5092, "gold": 47, "tree": 47, "tree_confidence": 0.9945874214172363, "generation": -1, "generated_text": "47 pending card payment\n\n", "generation_confidence": 0.7081963029925841}
+{"row_id": 5106, "gold": 47, "tree": 47, "tree_confidence": 0.9962390661239624, "generation": -1, "generated_text": "47 pending card payment\n\n", "generation_confidence": 0.5832743804013911}
+{"row_id": 5123, "gold": 47, "tree": 47, "tree_confidence": 0.9934707283973694, "generation": -1, "generated_text": "47 pending card payment", "generation_confidence": 0.583960154393824}
+{"row_id": 5127, "gold": 47, "tree": 47, "tree_confidence": 0.9924538135528564, "generation": -1, "generated_text": "47 pending card payment", "generation_confidence": 0.5235961148396526}
+{"row_id": 5131, "gold": 47, "tree": 47, "tree_confidence": 0.9978258013725281, "generation": -1, "generated_text": "47 pending card payment", "generation_confidence": 0.6999581716465003}
+{"row_id": 5156, "gold": 47, "tree": 47, "tree_confidence": 0.9745574593544006, "generation": -1, "generated_text": "47 pending card payment\n\n", "generation_confidence": 0.5812476260533731}
+{"row_id": 5159, "gold": 47, "tree": 47, "tree_confidence": 0.9952014684677124, "generation": -1, "generated_text": "47 pending card payment", "generation_confidence": 0.5239446595312359}
+{"row_id": 5179, "gold": 47, "tree": 47, "tree_confidence": 0.9863871932029724, "generation": -1, "generated_text": "47 pending card payment\n\n", "generation_confidence": 0.4898632855109178}
+{"row_id": 5240, "gold": 47, "tree": 47, "tree_confidence": 0.992163896560669, "generation": -1, "generated_text": "47 pending card payment", "generation_confidence": 0.7200500811816892}
+{"row_id": 5242, "gold": 47, "tree": 47, "tree_confidence": 0.9877028465270996, "generation": -1, "generated_text": "47 pending card payment", "generation_confidence": 0.6081375955558512}
+{"row_id": 5252, "gold": 55, "tree": 55, "tree_confidence": 0.9994292855262756, "generation": -1, "generated_text": "55 lost or stolen phone", "generation_confidence": 0.9987308829609187}
+{"row_id": 5260, "gold": 55, "tree": 55, "tree_confidence": 0.9995574355125427, "generation": -1, "generated_text": "55 lost or stolen phone", "generation_confidence": 0.9989279507432063}
+{"row_id": 5261, "gold": 55, "tree": 55, "tree_confidence": 0.9995056390762329, "generation": -1, "generated_text": "55 lost or stolen phone", "generation_confidence": 0.9988059565486928}
+{"row_id": 5308, "gold": 55, "tree": 55, "tree_confidence": 0.9991971254348755, "generation": -1, "generated_text": "55 lost or stolen phone", "generation_confidence": 0.9982410721191901}
+{"row_id": 5310, "gold": 55, "tree": 55, "tree_confidence": 0.9892538785934448, "generation": -1, "generated_text": "55 lost or stolen phone", "generation_confidence": 0.9854318970688337}
+{"row_id": 5322, "gold": 55, "tree": 55, "tree_confidence": 0.9995366930961609, "generation": -1, "generated_text": "55 lost or stolen phone", "generation_confidence": 0.9990844878576671}
+{"row_id": 5340, "gold": 55, "tree": 55, "tree_confidence": 0.9994015693664551, "generation": -1, "generated_text": "55 lost or stolen phone", "generation_confidence": 0.9988873191689583}
+{"row_id": 5344, "gold": 55, "tree": 55, "tree_confidence": 0.9994474053382874, "generation": -1, "generated_text": "55 lost or stolen phone", "generation_confidence": 0.998310495842891}
+{"row_id": 5369, "gold": 55, "tree": 55, "tree_confidence": 0.997707724571228, "generation": -1, "generated_text": "55 lost or stolen phone", "generation_confidence": 0.99666966580885}
+{"row_id": 5371, "gold": 55, "tree": 55, "tree_confidence": 0.9868078827857971, "generation": -1, "generated_text": "55 lost or stolen phone", "generation_confidence": 0.9825580766322706}
+{"row_id": 5399, "gold": 45, "tree": 45, "tree_confidence": 0.9992722868919373, "generation": -1, "generated_text": "45 request refund", "generation_confidence": 0.9399385240686666}
+{"row_id": 5400, "gold": 45, "tree": 45, "tree_confidence": 0.9988858699798584, "generation": -1, "generated_text": "45 request refund", "generation_confidence": 0.9565276226143522}
+{"row_id": 5406, "gold": 45, "tree": 45, "tree_confidence": 0.9995359778404236, "generation": -1, "generated_text": "45 request refund", "generation_confidence": 0.9527502730222693}
+{"row_id": 5416, "gold": 45, "tree": 45, "tree_confidence": 0.9994366765022278, "generation": -1, "generated_text": "45 request refund", "generation_confidence": 0.95320392671877}
+{"row_id": 5421, "gold": 45, "tree": 45, "tree_confidence": 0.9994352459907532, "generation": -1, "generated_text": "45 request refund", "generation_confidence": 0.9156407232017063}
+{"row_id": 5453, "gold": 45, "tree": 45, "tree_confidence": 0.9992699027061462, "generation": -1, "generated_text": "45 request refund", "generation_confidence": 0.8931752682027093}
+{"row_id": 5459, "gold": 45, "tree": 45, "tree_confidence": 0.9993002414703369, "generation": -1, "generated_text": "45 request refund", "generation_confidence": 0.7239839096991834}
+{"row_id": 5466, "gold": 45, "tree": 45, "tree_confidence": 0.989417314529419, "generation": -1, "generated_text": "45 request refund", "generation_confidence": 0.6555118864516027}
+{"row_id": 5503, "gold": 45, "tree": 45, "tree_confidence": 0.9983832240104675, "generation": -1, "generated_text": "45 request refund", "generation_confidence": 0.9335084063459803}
+{"row_id": 5514, "gold": 45, "tree": 45, "tree_confidence": 0.9667064547538757, "generation": -1, "generated_text": "45 request refund", "generation_confidence": 0.6833543645384379}
+{"row_id": 5550, "gold": 69, "tree": 69, "tree_confidence": 0.9598789215087891, "generation": -1, "generated_text": "69 declined transfer", "generation_confidence": 0.6378514541064144}
+{"row_id": 5559, "gold": 69, "tree": 69, "tree_confidence": 0.8923036456108093, "generation": -1, "generated_text": "69 declined transfer", "generation_confidence": 0.4701152102630752}
+{"row_id": 5566, "gold": 69, "tree": 69, "tree_confidence": 0.9819238185882568, "generation": -1, "generated_text": "69 declined transfer", "generation_confidence": 0.5261970656809445}
+{"row_id": 5569, "gold": 69, "tree": 69, "tree_confidence": 0.9963922500610352, "generation": -1, "generated_text": "69 declined transfer", "generation_confidence": 0.6347984825876378}
+{"row_id": 5579, "gold": 69, "tree": 69, "tree_confidence": 0.9965932369232178, "generation": -1, "generated_text": "69 declined transfer", "generation_confidence": 0.572108619802125}
+{"row_id": 5584, "gold": 69, "tree": 20, "tree_confidence": 0.7935905456542969, "generation": -1, "generated_text": "20 failed transfer", "generation_confidence": 0.5080904405666568}
+{"row_id": 5612, "gold": 69, "tree": 69, "tree_confidence": 0.9926961064338684, "generation": -1, "generated_text": "69 declined transfer\n\nQuery", "generation_confidence": 0.48572593014231286}
+{"row_id": 5634, "gold": 69, "tree": 69, "tree_confidence": 0.9926927089691162, "generation": -1, "generated_text": "69 declined transfer", "generation_confidence": 0.8626188144097153}
+{"row_id": 5641, "gold": 69, "tree": 69, "tree_confidence": 0.9967162013053894, "generation": -1, "generated_text": "69 declined transfer", "generation_confidence": 0.7392825071317052}
+{"row_id": 5663, "gold": 69, "tree": 69, "tree_confidence": 0.9258213043212891, "generation": -1, "generated_text": "69 declined transfer", "generation_confidence": 0.6300003390970818}
+{"row_id": 5674, "gold": 38, "tree": 38, "tree_confidence": 0.9989182949066162, "generation": -1, "generated_text": "38 Refund not showing", "generation_confidence": 0.9986107937749736}
+{"row_id": 5693, "gold": 38, "tree": 38, "tree_confidence": 0.9990449547767639, "generation": -1, "generated_text": "38 Refund not showing", "generation_confidence": 0.9988045238264129}
+{"row_id": 5709, "gold": 38, "tree": 38, "tree_confidence": 0.9986407160758972, "generation": -1, "generated_text": "38 Refund not showing", "generation_confidence": 0.9982668054847006}
+{"row_id": 5710, "gold": 38, "tree": 38, "tree_confidence": 0.9934874773025513, "generation": -1, "generated_text": "38 Refund not showing", "generation_confidence": 0.9925787286317687}
+{"row_id": 5727, "gold": 38, "tree": 38, "tree_confidence": 0.9994232654571533, "generation": -1, "generated_text": "38 Refund not showing", "generation_confidence": 0.999262573371478}
+{"row_id": 5737, "gold": 38, "tree": 38, "tree_confidence": 0.9868332743644714, "generation": -1, "generated_text": "38 Refund not showing", "generation_confidence": 0.986051464414738}
+{"row_id": 5753, "gold": 38, "tree": 38, "tree_confidence": 0.9969761371612549, "generation": -1, "generated_text": "38 Refund not showing", "generation_confidence": 0.9966153857140703}
+{"row_id": 5756, "gold": 38, "tree": 38, "tree_confidence": 0.9961987137794495, "generation": -1, "generated_text": "38 Refund not showing", "generation_confidence": 0.9957586731266095}
+{"row_id": 5780, "gold": 38, "tree": 38, "tree_confidence": 0.9933274984359741, "generation": -1, "generated_text": "38 Refund not showing", "generation_confidence": 0.992522079426308}
+{"row_id": 5822, "gold": 38, "tree": 38, "tree_confidence": 0.9968500733375549, "generation": -1, "generated_text": "38 Refund not showing", "generation_confidence": 0.9963524022755429}
+{"row_id": 5836, "gold": 54, "tree": 68, "tree_confidence": 0.5439086556434631, "generation": -1, "generated_text": "68 card not working\n\n", "generation_confidence": 0.28986549644904464}
+{"row_id": 5848, "gold": 54, "tree": 54, "tree_confidence": 0.8740137219429016, "generation": -1, "generated_text": "54 declined card payment", "generation_confidence": 0.6039670877747815}
+{"row_id": 5861, "gold": 54, "tree": 54, "tree_confidence": 0.7132551670074463, "generation": -1, "generated_text": "54 declined card payment", "generation_confidence": 0.4527644465604254}
+{"row_id": 5867, "gold": 54, "tree": 54, "tree_confidence": 0.9202635884284973, "generation": -1, "generated_text": "54 declined card payment", "generation_confidence": 0.6768633763364091}
+{"row_id": 5905, "gold": 54, "tree": 54, "tree_confidence": 0.9334816932678223, "generation": -1, "generated_text": "54 declined card payment", "generation_confidence": 0.5336920919954952}
+{"row_id": 5933, "gold": 54, "tree": 54, "tree_confidence": 0.8384788632392883, "generation": -1, "generated_text": "54 declined card payment", "generation_confidence": 0.48791887339564866}
+{"row_id": 5934, "gold": 54, "tree": 54, "tree_confidence": 0.9055185914039612, "generation": -1, "generated_text": "54 declined card payment\n\n", "generation_confidence": 0.42777815577125733}
+{"row_id": 5959, "gold": 54, "tree": 54, "tree_confidence": 0.8700248003005981, "generation": -1, "generated_text": "54 declined card payment\n\n", "generation_confidence": 0.4238805006281729}
+{"row_id": 5963, "gold": 54, "tree": 54, "tree_confidence": 0.9351630806922913, "generation": -1, "generated_text": "54 declined card payment", "generation_confidence": 0.6661601445381976}
+{"row_id": 5969, "gold": 54, "tree": 69, "tree_confidence": 0.4279853403568268, "generation": -1, "generated_text": "69 declined transfer\n\nQuery", "generation_confidence": 0.08150259164681498}
+{"row_id": 5996, "gold": 33, "tree": 33, "tree_confidence": 0.9888238906860352, "generation": -1, "generated_text": "33 pending transfer", "generation_confidence": 0.578718855436152}
+{"row_id": 6017, "gold": 33, "tree": 17, "tree_confidence": 0.7734844088554382, "generation": -1, "generated_text": "17 transfer not received by", "generation_confidence": 0.7553102683006068}
+{"row_id": 6022, "gold": 33, "tree": 33, "tree_confidence": 0.6908971667289734, "generation": -1, "generated_text": "33 pending transfer\n\nQuery", "generation_confidence": 0.2303822947253648}
+{"row_id": 6049, "gold": 33, "tree": 33, "tree_confidence": 0.6278785467147827, "generation": -1, "generated_text": "33 pending transfer", "generation_confidence": 0.3712073603641619}
+{"row_id": 6068, "gold": 33, "tree": 33, "tree_confidence": 0.9867499470710754, "generation": -1, "generated_text": "33 pending transfer", "generation_confidence": 0.5121997105261756}
+{"row_id": 6079, "gold": 33, "tree": 33, "tree_confidence": 0.9387727975845337, "generation": -1, "generated_text": "33 pending transfer\n\nQuery", "generation_confidence": 0.29955626894983406}
+{"row_id": 6092, "gold": 33, "tree": 33, "tree_confidence": 0.4349272549152374, "generation": -1, "generated_text": "33 pending transfer\n\nQuery", "generation_confidence": 0.23164978721090715}
+{"row_id": 6097, "gold": 33, "tree": 17, "tree_confidence": 0.38333871960639954, "generation": -1, "generated_text": "17 transfer not received by", "generation_confidence": 0.368420747384814}
+{"row_id": 6105, "gold": 33, "tree": 17, "tree_confidence": 0.3028716444969177, "generation": -1, "generated_text": "17 transfer not received by", "generation_confidence": 0.29316999612833516}
+{"row_id": 6115, "gold": 33, "tree": 33, "tree_confidence": 0.5747475028038025, "generation": -1, "generated_text": "33 pending transfer\n\nQuery", "generation_confidence": 0.12698561929187105}
+{"row_id": 6140, "gold": 7, "tree": 7, "tree_confidence": 0.9971189498901367, "generation": -1, "generated_text": "07 terminate account", "generation_confidence": 0.9540910340365778}
+{"row_id": 6141, "gold": 7, "tree": 7, "tree_confidence": 0.995854914188385, "generation": -1, "generated_text": "07 terminate account", "generation_confidence": 0.9790357696097287}
+{"row_id": 6143, "gold": 7, "tree": 7, "tree_confidence": 0.9977797269821167, "generation": -1, "generated_text": "07 terminate account", "generation_confidence": 0.9874883846940966}
+{"row_id": 6150, "gold": 7, "tree": 7, "tree_confidence": 0.9918343424797058, "generation": -1, "generated_text": "07 terminate account", "generation_confidence": 0.988602125479113}
+{"row_id": 6162, "gold": 7, "tree": 7, "tree_confidence": 0.9961404800415039, "generation": -1, "generated_text": "07 terminate account", "generation_confidence": 0.79340774688304}
+{"row_id": 6198, "gold": 7, "tree": 7, "tree_confidence": 0.9815027713775635, "generation": -1, "generated_text": "07 terminate account", "generation_confidence": 0.9452252005737946}
+{"row_id": 6204, "gold": 7, "tree": 7, "tree_confidence": 0.9974179863929749, "generation": -1, "generated_text": "07 terminate account", "generation_confidence": 0.985874659650482}
+{"row_id": 6240, "gold": 7, "tree": 7, "tree_confidence": 0.9951245188713074, "generation": -1, "generated_text": "07 terminate account", "generation_confidence": 0.9813579136624159}
+{"row_id": 6241, "gold": 7, "tree": 7, "tree_confidence": 0.9949626922607422, "generation": -1, "generated_text": "07 terminate account", "generation_confidence": 0.9907088471847824}
+{"row_id": 6242, "gold": 7, "tree": 7, "tree_confidence": 0.9967527985572815, "generation": -1, "generated_text": "07 terminate account", "generation_confidence": 0.9882884488381353}
+{"row_id": 6248, "gold": 27, "tree": 27, "tree_confidence": 0.9978445768356323, "generation": -1, "generated_text": "27 card swallowed\n\nQuery", "generation_confidence": 0.21104271953999573}
+{"row_id": 6249, "gold": 27, "tree": 27, "tree_confidence": 0.9917116761207581, "generation": -1, "generated_text": "27 card swallowed\n\nQuery", "generation_confidence": 0.31315009729199866}
+{"row_id": 6259, "gold": 27, "tree": 27, "tree_confidence": 0.9971292018890381, "generation": -1, "generated_text": "27 card swallowed", "generation_confidence": 0.6184589875909172}
+{"row_id": 6267, "gold": 27, "tree": 27, "tree_confidence": 0.9939143657684326, "generation": -1, "generated_text": "27 card swallowed\n\nQuery", "generation_confidence": 0.4501310242430811}
+{"row_id": 6271, "gold": 27, "tree": 27, "tree_confidence": 0.9930270910263062, "generation": -1, "generated_text": "27 card swallowed\n\nQuery", "generation_confidence": 0.26193558778112713}
+{"row_id": 6272, "gold": 27, "tree": 27, "tree_confidence": 0.9985302686691284, "generation": -1, "generated_text": "27 card swallowed", "generation_confidence": 0.5903030819089804}
+{"row_id": 6273, "gold": 27, "tree": 27, "tree_confidence": 0.9946380853652954, "generation": -1, "generated_text": "27 card swallowed", "generation_confidence": 0.6459291987468456}
+{"row_id": 6282, "gold": 27, "tree": 27, "tree_confidence": 0.9732593297958374, "generation": -1, "generated_text": "27 card swallowed\n\nQuery", "generation_confidence": 0.25210016571470023}
+{"row_id": 6287, "gold": 27, "tree": 27, "tree_confidence": 0.9987448453903198, "generation": -1, "generated_text": "27 card swallowed", "generation_confidence": 0.5596647670887372}
+{"row_id": 6288, "gold": 27, "tree": 27, "tree_confidence": 0.998908519744873, "generation": -1, "generated_text": "27 card swallowed\n\nQuery", "generation_confidence": 0.21354186490659086}
+{"row_id": 6311, "gold": 61, "tree": 61, "tree_confidence": 0.9947122931480408, "generation": -1, "generated_text": "61 transaction charged twice", "generation_confidence": 0.6709892421025037}
+{"row_id": 6317, "gold": 61, "tree": 61, "tree_confidence": 0.9997170567512512, "generation": -1, "generated_text": "61 transaction charged twice", "generation_confidence": 0.9609227591871196}
+{"row_id": 6318, "gold": 61, "tree": 61, "tree_confidence": 0.9995335936546326, "generation": -1, "generated_text": "61 transaction charged twice", "generation_confidence": 0.7259908396214283}
+{"row_id": 6331, "gold": 61, "tree": 61, "tree_confidence": 0.9957208633422852, "generation": -1, "generated_text": "61 transaction charged twice", "generation_confidence": 0.7213249892998309}
+{"row_id": 6334, "gold": 61, "tree": 61, "tree_confidence": 0.9990620613098145, "generation": -1, "generated_text": "61 transaction charged twice", "generation_confidence": 0.9103622621906506}
+{"row_id": 6338, "gold": 61, "tree": 61, "tree_confidence": 0.9993860721588135, "generation": -1, "generated_text": "61 transaction charged twice", "generation_confidence": 0.8775221027899333}
+{"row_id": 6385, "gold": 61, "tree": 61, "tree_confidence": 0.999304473400116, "generation": -1, "generated_text": "61 transaction charged twice", "generation_confidence": 0.9300576535535094}
+{"row_id": 6397, "gold": 61, "tree": 61, "tree_confidence": 0.9996439218521118, "generation": -1, "generated_text": "61 transaction charged twice", "generation_confidence": 0.9031146695049441}
+{"row_id": 6421, "gold": 61, "tree": 61, "tree_confidence": 0.9997337460517883, "generation": -1, "generated_text": "61 transaction charged twice", "generation_confidence": 0.9509724316361597}
+{"row_id": 6477, "gold": 61, "tree": 61, "tree_confidence": 0.9996781349182129, "generation": -1, "generated_text": "61 transaction charged twice", "generation_confidence": 0.97728039501344}
+{"row_id": 6484, "gold": 52, "tree": 52, "tree_confidence": 0.9944568872451782, "generation": -1, "generated_text": "52 verify source of funds", "generation_confidence": 0.9891823009777759}
+{"row_id": 6491, "gold": 52, "tree": 52, "tree_confidence": 0.9960652589797974, "generation": -1, "generated_text": "52 verify source of funds", "generation_confidence": 0.9947007481833751}
+{"row_id": 6499, "gold": 52, "tree": 52, "tree_confidence": 0.9937406182289124, "generation": -1, "generated_text": "52 verify source of funds", "generation_confidence": 0.990955330669299}
+{"row_id": 6518, "gold": 52, "tree": 52, "tree_confidence": 0.9951726794242859, "generation": -1, "generated_text": "52 verify source of funds", "generation_confidence": 0.9938486848843557}
+{"row_id": 6524, "gold": 52, "tree": 52, "tree_confidence": 0.9961418509483337, "generation": -1, "generated_text": "52 verify source of funds", "generation_confidence": 0.9937630709083359}
+{"row_id": 6537, "gold": 52, "tree": 52, "tree_confidence": 0.9951037764549255, "generation": -1, "generated_text": "52 verify source of funds", "generation_confidence": 0.9921374367120953}
+{"row_id": 6541, "gold": 52, "tree": 52, "tree_confidence": 0.9879381656646729, "generation": -1, "generated_text": "52 verify source of funds", "generation_confidence": 0.9836615709367256}
+{"row_id": 6547, "gold": 52, "tree": 52, "tree_confidence": 0.9935557246208191, "generation": -1, "generated_text": "52 verify source of funds", "generation_confidence": 0.9896848581605029}
+{"row_id": 6550, "gold": 52, "tree": 52, "tree_confidence": 0.9949225783348083, "generation": -1, "generated_text": "52 verify source of funds", "generation_confidence": 0.9921367484154121}
+{"row_id": 6569, "gold": 52, "tree": 6, "tree_confidence": 0.9679034352302551, "generation": -1, "generated_text": "06 balance not updated after", "generation_confidence": 0.958425294301636}
+{"row_id": 6602, "gold": 51, "tree": 51, "tree_confidence": 0.8116095662117004, "generation": -1, "generated_text": "51 transfer timing", "generation_confidence": 0.640811479252216}
+{"row_id": 6613, "gold": 51, "tree": 51, "tree_confidence": 0.7721458077430725, "generation": -1, "generated_text": "51 transfer timing", "generation_confidence": 0.5176140126188254}
+{"row_id": 6618, "gold": 51, "tree": 51, "tree_confidence": 0.9164028167724609, "generation": -1, "generated_text": "51 transfer timing", "generation_confidence": 0.7752653714817869}
+{"row_id": 6628, "gold": 51, "tree": 51, "tree_confidence": 0.8945676684379578, "generation": -1, "generated_text": "51 transfer timing", "generation_confidence": 0.6865864964301928}
+{"row_id": 6649, "gold": 51, "tree": 51, "tree_confidence": 0.8380577564239502, "generation": -1, "generated_text": "51 transfer timing", "generation_confidence": 0.5796575864917852}
+{"row_id": 6653, "gold": 51, "tree": 51, "tree_confidence": 0.9295365214347839, "generation": -1, "generated_text": "51 transfer timing", "generation_confidence": 0.8261658122973753}
+{"row_id": 6661, "gold": 51, "tree": 51, "tree_confidence": 0.7931047081947327, "generation": -1, "generated_text": "51 transfer timing", "generation_confidence": 0.5732162651809646}
+{"row_id": 6672, "gold": 51, "tree": 51, "tree_confidence": 0.8697112202644348, "generation": -1, "generated_text": "51 transfer timing", "generation_confidence": 0.5843819152629375}
+{"row_id": 6673, "gold": 51, "tree": 51, "tree_confidence": 0.9540866017341614, "generation": -1, "generated_text": "51 transfer timing", "generation_confidence": 0.8093517267328815}
+{"row_id": 6698, "gold": 51, "tree": 51, "tree_confidence": 0.9249897003173828, "generation": -1, "generated_text": "51 transfer timing", "generation_confidence": 0.8683426613054696}
+{"row_id": 6745, "gold": 75, "tree": 47, "tree_confidence": 0.4957815110683441, "generation": -1, "generated_text": "47 pending card payment\n\n", "generation_confidence": 0.28922366655798487}
+{"row_id": 6770, "gold": 75, "tree": 75, "tree_confidence": 0.9529508948326111, "generation": -1, "generated_text": "75 reverted card payment?", "generation_confidence": 0.8020427663639663}
+{"row_id": 6777, "gold": 75, "tree": 75, "tree_confidence": 0.3833448886871338, "generation": -1, "generated_text": "75 reverted card payment?", "generation_confidence": 0.3202915604133629}
+{"row_id": 6794, "gold": 75, "tree": 75, "tree_confidence": 0.9827899932861328, "generation": -1, "generated_text": "75 reverted card payment?", "generation_confidence": 0.8587449897611985}
+{"row_id": 6828, "gold": 75, "tree": 75, "tree_confidence": 0.979253888130188, "generation": -1, "generated_text": "75 reverted card payment?", "generation_confidence": 0.8915620810626333}
+{"row_id": 6848, "gold": 75, "tree": 75, "tree_confidence": 0.9781208634376526, "generation": -1, "generated_text": "75 reverted card payment?", "generation_confidence": 0.7730648961726201}
+{"row_id": 6856, "gold": 75, "tree": 54, "tree_confidence": 0.8958180546760559, "generation": -1, "generated_text": "54 declined card payment", "generation_confidence": 0.5880136567170237}
+{"row_id": 6868, "gold": 75, "tree": 75, "tree_confidence": 0.9876255393028259, "generation": -1, "generated_text": "75 reverted card payment?", "generation_confidence": 0.8745741372914179}
+{"row_id": 6871, "gold": 75, "tree": 75, "tree_confidence": 0.9831560254096985, "generation": -1, "generated_text": "75 reverted card payment?", "generation_confidence": 0.8587006411618998}
+{"row_id": 6877, "gold": 75, "tree": 75, "tree_confidence": 0.9979056119918823, "generation": -1, "generated_text": "75 reverted card payment?", "generation_confidence": 0.9296522977583442}
+{"row_id": 6899, "gold": 42, "tree": 42, "tree_confidence": 0.9999322891235352, "generation": -1, "generated_text": "42 change pin", "generation_confidence": 0.5302088770718714}
+{"row_id": 6901, "gold": 42, "tree": 42, "tree_confidence": 0.9995335936546326, "generation": -1, "generated_text": "42 change pin\n\nQuery", "generation_confidence": 0.54640755242928}
+{"row_id": 6923, "gold": 42, "tree": 42, "tree_confidence": 0.9998611211776733, "generation": -1, "generated_text": "42 change pin\n\nQuery", "generation_confidence": 0.599826249840402}
+{"row_id": 6928, "gold": 42, "tree": 42, "tree_confidence": 0.9997783303260803, "generation": -1, "generated_text": "42 change pin", "generation_confidence": 0.5601532949985426}
+{"row_id": 6930, "gold": 42, "tree": 42, "tree_confidence": 0.9999470710754395, "generation": -1, "generated_text": "42 change pin\n\nQuery", "generation_confidence": 0.1980492551735474}
+{"row_id": 6949, "gold": 42, "tree": 42, "tree_confidence": 0.9998184442520142, "generation": -1, "generated_text": "42 change pin\n\nQuery", "generation_confidence": 0.41020619618082543}
+{"row_id": 6966, "gold": 42, "tree": 42, "tree_confidence": 0.9999127388000488, "generation": -1, "generated_text": "42 change pin\n\nQuery", "generation_confidence": 0.2344766017759064}
+{"row_id": 6973, "gold": 42, "tree": 42, "tree_confidence": 0.9998948574066162, "generation": -1, "generated_text": "42 change pin\n\nQuery", "generation_confidence": 0.4910000922862748}
+{"row_id": 6978, "gold": 42, "tree": 42, "tree_confidence": 0.9989312887191772, "generation": -1, "generated_text": "42 change pin\n\nQuery", "generation_confidence": 0.47054848400853194}
+{"row_id": 6987, "gold": 42, "tree": 42, "tree_confidence": 0.9999401569366455, "generation": -1, "generated_text": "42 change pin\n\nQuery", "generation_confidence": 0.3412161382266764}
+{"row_id": 7026, "gold": 72, "tree": 72, "tree_confidence": 0.5279070138931274, "generation": -1, "generated_text": "72 beneficiary not allowed", "generation_confidence": 0.3239580855450604}
+{"row_id": 7030, "gold": 72, "tree": 72, "tree_confidence": 0.9995344281196594, "generation": -1, "generated_text": "72 beneficiary not allowed", "generation_confidence": 0.9506514407187351}
+{"row_id": 7032, "gold": 72, "tree": 72, "tree_confidence": 0.9995498061180115, "generation": -1, "generated_text": "72 beneficiary not allowed", "generation_confidence": 0.8910590680365766}
+{"row_id": 7042, "gold": 72, "tree": 20, "tree_confidence": 0.6901187300682068, "generation": -1, "generated_text": "20 failed transfer\n\nQuery", "generation_confidence": 0.42757099840979784}
+{"row_id": 7066, "gold": 72, "tree": 72, "tree_confidence": 0.9991677403450012, "generation": -1, "generated_text": "72 beneficiary not allowed", "generation_confidence": 0.8645397339044822}
+{"row_id": 7084, "gold": 72, "tree": 72, "tree_confidence": 0.5372856855392456, "generation": -1, "generated_text": "72 beneficiary not allowed", "generation_confidence": 0.4370741145212099}
+{"row_id": 7093, "gold": 72, "tree": 69, "tree_confidence": 0.446540504693985, "generation": -1, "generated_text": "69 declined transfer", "generation_confidence": 0.30944902773669963}
+{"row_id": 7106, "gold": 72, "tree": 63, "tree_confidence": 0.7595206499099731, "generation": -1, "generated_text": "63 balance not updated after", "generation_confidence": 0.7440045705707639}
+{"row_id": 7137, "gold": 72, "tree": 72, "tree_confidence": 0.9993496537208557, "generation": -1, "generated_text": "72 beneficiary not allowed", "generation_confidence": 0.8328798367255417}
+{"row_id": 7160, "gold": 72, "tree": 72, "tree_confidence": 0.9996885061264038, "generation": -1, "generated_text": "72 beneficiary not allowed", "generation_confidence": 0.9830913200876739}
+{"row_id": 7199, "gold": 32, "tree": 32, "tree_confidence": 0.9844887852668762, "generation": -1, "generated_text": "32 transfer fee charged\n\n", "generation_confidence": 0.6148167061024455}
+{"row_id": 7205, "gold": 32, "tree": 32, "tree_confidence": 0.9880950450897217, "generation": -1, "generated_text": "32 transfer fee charged\n\n", "generation_confidence": 0.608253241222114}
+{"row_id": 7230, "gold": 32, "tree": 32, "tree_confidence": 0.9475056529045105, "generation": -1, "generated_text": "32 transfer fee charged\n\n", "generation_confidence": 0.5480947572378512}
+{"row_id": 7243, "gold": 32, "tree": 16, "tree_confidence": 0.5318604707717896, "generation": -1, "generated_text": "16 top up failed\n\n", "generation_confidence": 0.24212185701552622}
+{"row_id": 7246, "gold": 32, "tree": 32, "tree_confidence": 0.9936122894287109, "generation": -1, "generated_text": "32 transfer fee charged\n\n", "generation_confidence": 0.5445316262867258}
+{"row_id": 7262, "gold": 32, "tree": 32, "tree_confidence": 0.9612577557563782, "generation": -1, "generated_text": "32 transfer fee charged\n\n", "generation_confidence": 0.7224561975574242}
+{"row_id": 7266, "gold": 32, "tree": 32, "tree_confidence": 0.8969194293022156, "generation": -1, "generated_text": "32 transfer fee charged\n\n", "generation_confidence": 0.5859416752141728}
+{"row_id": 7280, "gold": 32, "tree": 32, "tree_confidence": 0.6464331150054932, "generation": -1, "generated_text": "32 transfer fee charged\n\n", "generation_confidence": 0.33981059458772034}
+{"row_id": 7305, "gold": 32, "tree": 32, "tree_confidence": 0.9639747738838196, "generation": -1, "generated_text": "32 transfer fee charged\n\n", "generation_confidence": 0.5879436331318516}
+{"row_id": 7326, "gold": 32, "tree": 32, "tree_confidence": 0.9885489344596863, "generation": -1, "generated_text": "32 transfer fee charged\n\n", "generation_confidence": 0.5067705894887574}
+{"row_id": 7333, "gold": 65, "tree": 65, "tree_confidence": 0.9966749548912048, "generation": -1, "generated_text": "65 receiving money\n\nQuery", "generation_confidence": 0.437110148111874}
+{"row_id": 7359, "gold": 65, "tree": 65, "tree_confidence": 0.9396016001701355, "generation": -1, "generated_text": "65 receiving money\n\nQuery", "generation_confidence": 0.18052163488623862}
+{"row_id": 7372, "gold": 65, "tree": 65, "tree_confidence": 0.9940788745880127, "generation": -1, "generated_text": "65 receiving money\n\n6", "generation_confidence": 0.13447291303955253}
+{"row_id": 7375, "gold": 65, "tree": 24, "tree_confidence": 0.8915526270866394, "generation": -1, "generated_text": "24 exchange via app", "generation_confidence": 0.6903213989667156}
+{"row_id": 7383, "gold": 65, "tree": 65, "tree_confidence": 0.9817567467689514, "generation": -1, "generated_text": "65 receiving money", "generation_confidence": 0.5294133057071823}
+{"row_id": 7389, "gold": 65, "tree": 65, "tree_confidence": 0.9927576184272766, "generation": -1, "generated_text": "65 receiving money", "generation_confidence": 0.6238357394014231}
+{"row_id": 7400, "gold": 65, "tree": 65, "tree_confidence": 0.9934824109077454, "generation": -1, "generated_text": "65 receiving money", "generation_confidence": 0.6363361272118532}
+{"row_id": 7409, "gold": 65, "tree": 65, "tree_confidence": 0.9917324781417847, "generation": -1, "generated_text": "65 receiving money", "generation_confidence": 0.5957507226336408}
+{"row_id": 7419, "gold": 65, "tree": 65, "tree_confidence": 0.6926465034484863, "generation": -1, "generated_text": "65 receiving money", "generation_confidence": 0.5345792139378118}
+{"row_id": 7424, "gold": 65, "tree": 65, "tree_confidence": 0.9899259209632874, "generation": -1, "generated_text": "65 receiving money\n\n6", "generation_confidence": 0.19051787438618403}
+{"row_id": 7431, "gold": 20, "tree": 20, "tree_confidence": 0.8020220398902893, "generation": -1, "generated_text": "20 failed transfer", "generation_confidence": 0.5947270227666127}
+{"row_id": 7453, "gold": 20, "tree": 20, "tree_confidence": 0.8732584118843079, "generation": -1, "generated_text": "20 failed transfer", "generation_confidence": 0.5587477872668547}
+{"row_id": 7478, "gold": 20, "tree": 20, "tree_confidence": 0.7986751794815063, "generation": -1, "generated_text": "20 failed transfer", "generation_confidence": 0.48694323842221077}
+{"row_id": 7511, "gold": 20, "tree": 20, "tree_confidence": 0.9060786366462708, "generation": -1, "generated_text": "20 failed transfer", "generation_confidence": 0.5983939656858548}
+{"row_id": 7522, "gold": 20, "tree": 72, "tree_confidence": 0.6779290437698364, "generation": -1, "generated_text": "72 beneficiary not allowed", "generation_confidence": 0.36497446804205524}
+{"row_id": 7524, "gold": 20, "tree": 20, "tree_confidence": 0.9329462647438049, "generation": -1, "generated_text": "20 failed transfer", "generation_confidence": 0.7195063947579948}
+{"row_id": 7530, "gold": 20, "tree": 20, "tree_confidence": 0.8030944466590881, "generation": -1, "generated_text": "20 failed transfer", "generation_confidence": 0.5538066926561637}
+{"row_id": 7540, "gold": 20, "tree": 20, "tree_confidence": 0.9359840154647827, "generation": -1, "generated_text": "20 failed transfer", "generation_confidence": 0.7398151472972742}
+{"row_id": 7550, "gold": 20, "tree": 20, "tree_confidence": 0.9204002618789673, "generation": -1, "generated_text": "20 failed transfer", "generation_confidence": 0.5627346938931798}
+{"row_id": 7560, "gold": 20, "tree": 20, "tree_confidence": 0.9383426308631897, "generation": -1, "generated_text": "20 failed transfer", "generation_confidence": 0.7613494979645515}
+{"row_id": 7579, "gold": 3, "tree": 3, "tree_confidence": 0.9961111545562744, "generation": -1, "generated_text": "03 transfer into account", "generation_confidence": 0.9033597192849797}
+{"row_id": 7604, "gold": 3, "tree": 3, "tree_confidence": 0.9797292947769165, "generation": -1, "generated_text": "03 transfer into account", "generation_confidence": 0.7853312046694527}
+{"row_id": 7611, "gold": 3, "tree": 3, "tree_confidence": 0.9859438538551331, "generation": -1, "generated_text": "03 transfer into account", "generation_confidence": 0.7910642126923881}
+{"row_id": 7615, "gold": 3, "tree": 3, "tree_confidence": 0.9986308813095093, "generation": -1, "generated_text": "03 transfer into account", "generation_confidence": 0.93011628708871}
+{"row_id": 7636, "gold": 3, "tree": 76, "tree_confidence": 0.6317582130432129, "generation": -1, "generated_text": "76 topping up by card", "generation_confidence": 0.6145796590940598}
+{"row_id": 7639, "gold": 3, "tree": 3, "tree_confidence": 0.996806800365448, "generation": -1, "generated_text": "03 transfer into account", "generation_confidence": 0.8947438716697881}
+{"row_id": 7641, "gold": 3, "tree": 3, "tree_confidence": 0.9664814472198486, "generation": -1, "generated_text": "03 transfer into account", "generation_confidence": 0.9536870628478287}
+{"row_id": 7650, "gold": 3, "tree": 1, "tree_confidence": 0.2581702768802643, "generation": -1, "generated_text": "01 top up limits\n", "generation_confidence": 0.1486227723754925}
+{"row_id": 7660, "gold": 3, "tree": 3, "tree_confidence": 0.8396159410476685, "generation": -1, "generated_text": "03 transfer into account", "generation_confidence": 0.7237124853016201}
+{"row_id": 7676, "gold": 3, "tree": 3, "tree_confidence": 0.9940834641456604, "generation": -1, "generated_text": "03 transfer into account", "generation_confidence": 0.836211881743154}
+{"row_id": 7682, "gold": 48, "tree": 48, "tree_confidence": 0.9956664443016052, "generation": -1, "generated_text": "48 verify top up", "generation_confidence": 0.8737520533606808}
+{"row_id": 7684, "gold": 48, "tree": 48, "tree_confidence": 0.9993615746498108, "generation": -1, "generated_text": "48 verify top up", "generation_confidence": 0.9824970816979821}
+{"row_id": 7704, "gold": 48, "tree": 48, "tree_confidence": 0.9977729916572571, "generation": -1, "generated_text": "48 verify top up", "generation_confidence": 0.8888903063419168}
+{"row_id": 7714, "gold": 48, "tree": 48, "tree_confidence": 0.9993464350700378, "generation": -1, "generated_text": "48 verify top up", "generation_confidence": 0.9736294580789213}
+{"row_id": 7726, "gold": 48, "tree": 48, "tree_confidence": 0.999548614025116, "generation": -1, "generated_text": "48 verify top up", "generation_confidence": 0.9747088498677021}
+{"row_id": 7743, "gold": 48, "tree": 48, "tree_confidence": 0.9953241348266602, "generation": -1, "generated_text": "48 verify top up", "generation_confidence": 0.832681126947408}
+{"row_id": 7744, "gold": 48, "tree": 48, "tree_confidence": 0.7820332050323486, "generation": -1, "generated_text": "48 verify top up", "generation_confidence": 0.5155967775004625}
+{"row_id": 7748, "gold": 48, "tree": 48, "tree_confidence": 0.9960589408874512, "generation": -1, "generated_text": "48 verify top up", "generation_confidence": 0.97031157464379}
+{"row_id": 7766, "gold": 48, "tree": 48, "tree_confidence": 0.9977554082870483, "generation": -1, "generated_text": "48 verify top up", "generation_confidence": 0.9005654310453313}
+{"row_id": 7775, "gold": 48, "tree": 48, "tree_confidence": 0.9996362924575806, "generation": -1, "generated_text": "48 verify top up", "generation_confidence": 0.9563427687866872}
+{"row_id": 7828, "gold": 8, "tree": 8, "tree_confidence": 0.9994367957115173, "generation": -1, "generated_text": "08 getting spare card", "generation_confidence": 0.5596291099460546}
+{"row_id": 7831, "gold": 8, "tree": 8, "tree_confidence": 0.993952214717865, "generation": -1, "generated_text": "08 getting spare card\n\n", "generation_confidence": 0.7243058688139311}
+{"row_id": 7834, "gold": 8, "tree": 8, "tree_confidence": 0.9822109937667847, "generation": -1, "generated_text": "08 getting spare card\n\n", "generation_confidence": 0.749015125977038}
+{"row_id": 7867, "gold": 8, "tree": 8, "tree_confidence": 0.9992225170135498, "generation": -1, "generated_text": "08 getting spare card", "generation_confidence": 0.77473541456553}
+{"row_id": 7871, "gold": 8, "tree": 8, "tree_confidence": 0.9429643154144287, "generation": -1, "generated_text": "08 getting spare card\n\n", "generation_confidence": 0.7392148616307433}
+{"row_id": 7882, "gold": 8, "tree": 8, "tree_confidence": 0.9934617280960083, "generation": -1, "generated_text": "08 getting spare card\n\n", "generation_confidence": 0.638385215123572}
+{"row_id": 7885, "gold": 8, "tree": 26, "tree_confidence": 0.9713883996009827, "generation": -1, "generated_text": "26 age limit", "generation_confidence": 0.6813383070087384}
+{"row_id": 7910, "gold": 8, "tree": 8, "tree_confidence": 0.987120509147644, "generation": -1, "generated_text": "08 getting spare card\n\n", "generation_confidence": 0.6834961136402611}
+{"row_id": 7912, "gold": 8, "tree": 8, "tree_confidence": 0.999552309513092, "generation": -1, "generated_text": "08 getting spare card", "generation_confidence": 0.5294698396771655}
+{"row_id": 7914, "gold": 8, "tree": 8, "tree_confidence": 0.9953933358192444, "generation": -1, "generated_text": "08 getting spare card\n\n", "generation_confidence": 0.5870084274336735}
+{"row_id": 7939, "gold": 41, "tree": 41, "tree_confidence": 0.997392475605011, "generation": -1, "generated_text": "41 top up by cash", "generation_confidence": 0.9559365074995888}
+{"row_id": 7951, "gold": 41, "tree": 41, "tree_confidence": 0.9988965392112732, "generation": -1, "generated_text": "41 top up by cash", "generation_confidence": 0.9982657432467046}
+{"row_id": 7973, "gold": 41, "tree": 41, "tree_confidence": 0.9993711709976196, "generation": -1, "generated_text": "41 top up by cash", "generation_confidence": 0.9944062158513052}
+{"row_id": 7999, "gold": 41, "tree": 41, "tree_confidence": 0.9994807243347168, "generation": -1, "generated_text": "41 top up by cash", "generation_confidence": 0.9971056007948699}
+{"row_id": 8012, "gold": 41, "tree": 41, "tree_confidence": 0.9968389272689819, "generation": -1, "generated_text": "41 top up by cash", "generation_confidence": 0.9952197949449229}
+{"row_id": 8017, "gold": 41, "tree": 41, "tree_confidence": 0.9982643127441406, "generation": -1, "generated_text": "41 top up by cash", "generation_confidence": 0.9972780820084137}
+{"row_id": 8024, "gold": 41, "tree": 41, "tree_confidence": 0.9994885921478271, "generation": -1, "generated_text": "41 top up by cash", "generation_confidence": 0.9965923797598594}
+{"row_id": 8029, "gold": 41, "tree": 57, "tree_confidence": 0.5611646175384521, "generation": -1, "generated_text": "57 supported cards and currencies", "generation_confidence": 0.5488072005589482}
+{"row_id": 8035, "gold": 41, "tree": 41, "tree_confidence": 0.9993891716003418, "generation": -1, "generated_text": "41 top up by cash", "generation_confidence": 0.9987614967899037}
+{"row_id": 8041, "gold": 41, "tree": 41, "tree_confidence": 0.9992120265960693, "generation": -1, "generated_text": "41 top up by cash", "generation_confidence": 0.9890785110133158}
+{"row_id": 8066, "gold": 56, "tree": 56, "tree_confidence": 0.9600877165794373, "generation": -1, "generated_text": "56 order physical card", "generation_confidence": 0.9328348717480913}
+{"row_id": 8077, "gold": 56, "tree": 56, "tree_confidence": 0.8301693201065063, "generation": -1, "generated_text": "56 order physical card", "generation_confidence": 0.5585130430548056}
+{"row_id": 8079, "gold": 56, "tree": 56, "tree_confidence": 0.8621658682823181, "generation": -1, "generated_text": "56 order physical card", "generation_confidence": 0.6999968972953324}
+{"row_id": 8081, "gold": 56, "tree": 62, "tree_confidence": 0.486118346452713, "generation": -1, "generated_text": "62 card about to expire", "generation_confidence": 0.48008524340005987}
+{"row_id": 8092, "gold": 56, "tree": 56, "tree_confidence": 0.7943632006645203, "generation": -1, "generated_text": "56 order physical card", "generation_confidence": 0.7189622675296982}
+{"row_id": 8106, "gold": 56, "tree": 56, "tree_confidence": 0.8994534611701965, "generation": -1, "generated_text": "56 order physical card", "generation_confidence": 0.7746709639875903}
+{"row_id": 8109, "gold": 56, "tree": 56, "tree_confidence": 0.5348848104476929, "generation": -1, "generated_text": "56 order physical card", "generation_confidence": 0.42675794673121664}
+{"row_id": 8114, "gold": 56, "tree": 56, "tree_confidence": 0.8217304944992065, "generation": -1, "generated_text": "56 order physical card", "generation_confidence": 0.643941852389102}
+{"row_id": 8148, "gold": 56, "tree": 56, "tree_confidence": 0.6467711925506592, "generation": -1, "generated_text": "56 order physical card", "generation_confidence": 0.5192630905678924}
+{"row_id": 8153, "gold": 56, "tree": 56, "tree_confidence": 0.9512625336647034, "generation": -1, "generated_text": "56 order physical card", "generation_confidence": 0.7994062570721538}
+{"row_id": 8167, "gold": 50, "tree": 50, "tree_confidence": 0.9909713268280029, "generation": -1, "generated_text": "50 virtual card not working", "generation_confidence": 0.9891294742629583}
+{"row_id": 8169, "gold": 50, "tree": 50, "tree_confidence": 0.993661105632782, "generation": -1, "generated_text": "50 virtual card not working", "generation_confidence": 0.9925298158446975}
+{"row_id": 8170, "gold": 50, "tree": 50, "tree_confidence": 0.9891301393508911, "generation": -1, "generated_text": "50 virtual card not working", "generation_confidence": 0.9872506940711057}
+{"row_id": 8175, "gold": 50, "tree": 50, "tree_confidence": 0.985755443572998, "generation": -1, "generated_text": "50 virtual card not working", "generation_confidence": 0.9835314163323458}
+{"row_id": 8188, "gold": 50, "tree": 50, "tree_confidence": 0.9892269372940063, "generation": -1, "generated_text": "50 virtual card not working", "generation_confidence": 0.9871218551060433}
+{"row_id": 8196, "gold": 50, "tree": 12, "tree_confidence": 0.3837011754512787, "generation": -1, "generated_text": "12 disposable card limits", "generation_confidence": 0.30962069539878495}
+{"row_id": 8199, "gold": 50, "tree": 50, "tree_confidence": 0.985300600528717, "generation": -1, "generated_text": "50 virtual card not working", "generation_confidence": 0.9827211173696687}
+{"row_id": 8202, "gold": 50, "tree": 50, "tree_confidence": 0.7310807108879089, "generation": -1, "generated_text": "50 virtual card not working", "generation_confidence": 0.7081387971324055}
+{"row_id": 8206, "gold": 50, "tree": 50, "tree_confidence": 0.6497973799705505, "generation": -1, "generated_text": "50 virtual card not working", "generation_confidence": 0.6284749857881614}
+{"row_id": 8207, "gold": 50, "tree": 50, "tree_confidence": 0.7655978798866272, "generation": -1, "generated_text": "50 virtual card not working", "generation_confidence": 0.7369193788989732}
+{"row_id": 8211, "gold": 46, "tree": 46, "tree_confidence": 0.9968405365943909, "generation": -1, "generated_text": "46 wrong exchange rate for", "generation_confidence": 0.9965749158862078}
+{"row_id": 8218, "gold": 46, "tree": 46, "tree_confidence": 0.9648926854133606, "generation": -1, "generated_text": "46 wrong exchange rate for", "generation_confidence": 0.9610292154489803}
+{"row_id": 8221, "gold": 46, "tree": 46, "tree_confidence": 0.9976252913475037, "generation": -1, "generated_text": "46 wrong exchange rate for", "generation_confidence": 0.997296211924048}
+{"row_id": 8227, "gold": 46, "tree": 46, "tree_confidence": 0.997528076171875, "generation": -1, "generated_text": "46 wrong exchange rate for", "generation_confidence": 0.9972144443873368}
+{"row_id": 8238, "gold": 46, "tree": 46, "tree_confidence": 0.9949194192886353, "generation": -1, "generated_text": "46 wrong exchange rate for", "generation_confidence": 0.9942880323427574}
+{"row_id": 8261, "gold": 46, "tree": 46, "tree_confidence": 0.9980331659317017, "generation": -1, "generated_text": "46 wrong exchange rate for", "generation_confidence": 0.9978082211485177}
+{"row_id": 8264, "gold": 46, "tree": 46, "tree_confidence": 0.9974015355110168, "generation": -1, "generated_text": "46 wrong exchange rate for", "generation_confidence": 0.9938765428472797}
+{"row_id": 8308, "gold": 46, "tree": 46, "tree_confidence": 0.7893933057785034, "generation": -1, "generated_text": "46 wrong exchange rate for", "generation_confidence": 0.7878255199428514}
+{"row_id": 8320, "gold": 46, "tree": 46, "tree_confidence": 0.9980463981628418, "generation": -1, "generated_text": "46 wrong exchange rate for", "generation_confidence": 0.9978624335262807}
+{"row_id": 8363, "gold": 46, "tree": 46, "tree_confidence": 0.9975759983062744, "generation": -1, "generated_text": "46 wrong exchange rate for", "generation_confidence": 0.9972669192592518}
+{"row_id": 8376, "gold": 40, "tree": 71, "tree_confidence": 0.25187161564826965, "generation": -1, "generated_text": "58 contactless not working", "generation_confidence": 0.16629547338421746}
+{"row_id": 8391, "gold": 40, "tree": 40, "tree_confidence": 0.9992839097976685, "generation": -1, "generated_text": "40 get disposable virtual card", "generation_confidence": 0.9975309779320722}
+{"row_id": 8401, "gold": 40, "tree": 40, "tree_confidence": 0.9939058423042297, "generation": -1, "generated_text": "40 get disposable virtual card", "generation_confidence": 0.991800478070963}
+{"row_id": 8402, "gold": 40, "tree": 40, "tree_confidence": 0.9961187839508057, "generation": -1, "generated_text": "40 get disposable virtual card", "generation_confidence": 0.9905898022077357}
+{"row_id": 8404, "gold": 40, "tree": 40, "tree_confidence": 0.9991318583488464, "generation": -1, "generated_text": "40 get disposable virtual card", "generation_confidence": 0.9957500133918323}
+{"row_id": 8420, "gold": 40, "tree": 40, "tree_confidence": 0.9954996109008789, "generation": -1, "generated_text": "40 get disposable virtual card", "generation_confidence": 0.9934148731533643}
+{"row_id": 8422, "gold": 40, "tree": 0, "tree_confidence": 0.9939449429512024, "generation": -1, "generated_text": "00 getting virtual card", "generation_confidence": 0.6069607979211854}
+{"row_id": 8430, "gold": 40, "tree": 40, "tree_confidence": 0.9696053862571716, "generation": -1, "generated_text": "40 get disposable virtual card", "generation_confidence": 0.9581027432374624}
+{"row_id": 8459, "gold": 40, "tree": 40, "tree_confidence": 0.9986366629600525, "generation": -1, "generated_text": "40 get disposable virtual card", "generation_confidence": 0.9980226317009587}
+{"row_id": 8463, "gold": 40, "tree": 0, "tree_confidence": 0.6381115913391113, "generation": -1, "generated_text": "00 getting virtual card", "generation_confidence": 0.3295327247547104}
+{"row_id": 8476, "gold": 16, "tree": 16, "tree_confidence": 0.6954826712608337, "generation": -1, "generated_text": "16 top up failed", "generation_confidence": 0.35896912531492653}
+{"row_id": 8501, "gold": 16, "tree": 16, "tree_confidence": 0.8295590281486511, "generation": -1, "generated_text": "16 top up failed\n\n", "generation_confidence": 0.39125290898469545}
+{"row_id": 8523, "gold": 16, "tree": 16, "tree_confidence": 0.8046449422836304, "generation": -1, "generated_text": "16 top up failed", "generation_confidence": 0.5115669601866921}
+{"row_id": 8526, "gold": 16, "tree": 16, "tree_confidence": 0.7974857091903687, "generation": -1, "generated_text": "16 top up failed", "generation_confidence": 0.6697211552957817}
+{"row_id": 8552, "gold": 16, "tree": 16, "tree_confidence": 0.8980921506881714, "generation": -1, "generated_text": "16 top up failed", "generation_confidence": 0.6599881571873236}
+{"row_id": 8557, "gold": 16, "tree": 35, "tree_confidence": 0.5159542560577393, "generation": -1, "generated_text": "35 pending top up\n\n", "generation_confidence": 0.4107467889305969}
+{"row_id": 8585, "gold": 16, "tree": 16, "tree_confidence": 0.8453651070594788, "generation": -1, "generated_text": "16 top up failed", "generation_confidence": 0.6188207823458645}
+{"row_id": 8587, "gold": 16, "tree": 16, "tree_confidence": 0.7554736137390137, "generation": -1, "generated_text": "16 top up failed\n\n", "generation_confidence": 0.339034263812035}
+{"row_id": 8588, "gold": 16, "tree": 16, "tree_confidence": 0.9130547046661377, "generation": -1, "generated_text": "16 top up failed", "generation_confidence": 0.692608055411605}
+{"row_id": 8612, "gold": 16, "tree": 16, "tree_confidence": 0.7860907316207886, "generation": -1, "generated_text": "16 top up failed\n\n", "generation_confidence": 0.3593360289327055}
+{"row_id": 8613, "gold": 63, "tree": 63, "tree_confidence": 0.2168942093849182, "generation": -1, "generated_text": "72 beneficiary not allowed", "generation_confidence": 0.09568768383129427}
+{"row_id": 8617, "gold": 63, "tree": 63, "tree_confidence": 0.9763786792755127, "generation": -1, "generated_text": "63 balance not updated after", "generation_confidence": 0.9656420570875426}
+{"row_id": 8644, "gold": 63, "tree": 63, "tree_confidence": 0.8602892160415649, "generation": -1, "generated_text": "63 balance not updated after", "generation_confidence": 0.8472230027486594}
+{"row_id": 8658, "gold": 63, "tree": 63, "tree_confidence": 0.9489972591400146, "generation": -1, "generated_text": "63 balance not updated after", "generation_confidence": 0.9384449987427212}
+{"row_id": 8670, "gold": 63, "tree": 63, "tree_confidence": 0.9367111325263977, "generation": -1, "generated_text": "63 balance not updated after", "generation_confidence": 0.9261563124331779}
+{"row_id": 8684, "gold": 63, "tree": 63, "tree_confidence": 0.9944589734077454, "generation": -1, "generated_text": "63 balance not updated after", "generation_confidence": 0.9869260025514219}
+{"row_id": 8691, "gold": 63, "tree": 63, "tree_confidence": 0.8925736546516418, "generation": -1, "generated_text": "63 balance not updated after", "generation_confidence": 0.8802316420333913}
+{"row_id": 8713, "gold": 63, "tree": 63, "tree_confidence": 0.8989593386650085, "generation": -1, "generated_text": "63 balance not updated after", "generation_confidence": 0.8890177726222024}
+{"row_id": 8714, "gold": 63, "tree": 63, "tree_confidence": 0.7215927243232727, "generation": -1, "generated_text": "63 balance not updated after", "generation_confidence": 0.7130381053110585}
+{"row_id": 8721, "gold": 63, "tree": 51, "tree_confidence": 0.5702740550041199, "generation": -1, "generated_text": "51 transfer timing", "generation_confidence": 0.3955986833486483}
+{"row_id": 8801, "gold": 59, "tree": 59, "tree_confidence": 0.9970396161079407, "generation": -1, "generated_text": "59 cash withdrawal not recognised", "generation_confidence": 0.9910569462075183}
+{"row_id": 8816, "gold": 59, "tree": 59, "tree_confidence": 0.6729299426078796, "generation": -1, "generated_text": "59 cash withdrawal not recognised", "generation_confidence": 0.6508273627643995}
+{"row_id": 8833, "gold": 59, "tree": 59, "tree_confidence": 0.9880664944648743, "generation": -1, "generated_text": "59 cash withdrawal not recognised", "generation_confidence": 0.9793712477208762}
+{"row_id": 8835, "gold": 59, "tree": 59, "tree_confidence": 0.9757003784179688, "generation": -1, "generated_text": "59 cash withdrawal not recognised", "generation_confidence": 0.9656234677049315}
+{"row_id": 8837, "gold": 59, "tree": 59, "tree_confidence": 0.9914543628692627, "generation": -1, "generated_text": "59 cash withdrawal not recognised", "generation_confidence": 0.9732119405626372}
+{"row_id": 8839, "gold": 59, "tree": 71, "tree_confidence": 0.9502584338188171, "generation": -1, "generated_text": "71 compromised card\n\nQuery", "generation_confidence": 0.6478773961927522}
+{"row_id": 8842, "gold": 59, "tree": 59, "tree_confidence": 0.9931033253669739, "generation": -1, "generated_text": "59 cash withdrawal not recognised", "generation_confidence": 0.982847378412626}
+{"row_id": 8862, "gold": 59, "tree": 59, "tree_confidence": 0.9275162220001221, "generation": -1, "generated_text": "59 cash withdrawal not recognised", "generation_confidence": 0.9027005444974708}
+{"row_id": 8867, "gold": 59, "tree": 59, "tree_confidence": 0.9940452575683594, "generation": -1, "generated_text": "59 cash withdrawal not recognised", "generation_confidence": 0.9867201730740782}
+{"row_id": 8940, "gold": 59, "tree": 64, "tree_confidence": 0.5082384943962097, "generation": -1, "generated_text": "64 wrong amount of cash", "generation_confidence": 0.5001418080931497}
+{"row_id": 8945, "gold": 66, "tree": 66, "tree_confidence": 0.9826107621192932, "generation": -1, "generated_text": "66 exchange charge", "generation_confidence": 0.7886009905769359}
+{"row_id": 8960, "gold": 66, "tree": 66, "tree_confidence": 0.9957159757614136, "generation": -1, "generated_text": "66 exchange charge", "generation_confidence": 0.8716164082161533}
+{"row_id": 8975, "gold": 66, "tree": 66, "tree_confidence": 0.9921566843986511, "generation": -1, "generated_text": "66 exchange charge", "generation_confidence": 0.9035717950556221}
+{"row_id": 8984, "gold": 66, "tree": 66, "tree_confidence": 0.9978349208831787, "generation": -1, "generated_text": "66 exchange charge", "generation_confidence": 0.8296654217797821}
+{"row_id": 9023, "gold": 66, "tree": 66, "tree_confidence": 0.9931725263595581, "generation": -1, "generated_text": "66 exchange charge", "generation_confidence": 0.8385115336071959}
+{"row_id": 9033, "gold": 66, "tree": 66, "tree_confidence": 0.9928827285766602, "generation": -1, "generated_text": "66 exchange charge", "generation_confidence": 0.9471682135397128}
+{"row_id": 9035, "gold": 66, "tree": 66, "tree_confidence": 0.9957598447799683, "generation": -1, "generated_text": "66 exchange charge", "generation_confidence": 0.673868123167594}
+{"row_id": 9038, "gold": 66, "tree": 66, "tree_confidence": 0.9943143129348755, "generation": -1, "generated_text": "66 exchange charge", "generation_confidence": 0.8376935871255052}
+{"row_id": 9041, "gold": 66, "tree": 66, "tree_confidence": 0.99754798412323, "generation": -1, "generated_text": "66 exchange charge", "generation_confidence": 0.8460389495580327}
+{"row_id": 9045, "gold": 66, "tree": 66, "tree_confidence": 0.9931486248970032, "generation": -1, "generated_text": "66 exchange charge", "generation_confidence": 0.6318632673097907}
+{"row_id": 9070, "gold": 39, "tree": 39, "tree_confidence": 0.9977002739906311, "generation": -1, "generated_text": "39 top up by card", "generation_confidence": 0.9971116827708142}
+{"row_id": 9091, "gold": 39, "tree": 39, "tree_confidence": 0.8618804812431335, "generation": -1, "generated_text": "39 top up by card", "generation_confidence": 0.8604724208019834}
+{"row_id": 9099, "gold": 39, "tree": 39, "tree_confidence": 0.98874831199646, "generation": -1, "generated_text": "39 top up by card", "generation_confidence": 0.9862391477615919}
+{"row_id": 9100, "gold": 39, "tree": 39, "tree_confidence": 0.9901055097579956, "generation": -1, "generated_text": "39 top up by card", "generation_confidence": 0.9884130312858612}
+{"row_id": 9103, "gold": 39, "tree": 39, "tree_confidence": 0.9786471724510193, "generation": -1, "generated_text": "39 top up by card", "generation_confidence": 0.9755708059991073}
+{"row_id": 9127, "gold": 39, "tree": 39, "tree_confidence": 0.912049412727356, "generation": -1, "generated_text": "39 top up by card", "generation_confidence": 0.9081703555542486}
+{"row_id": 9128, "gold": 39, "tree": 39, "tree_confidence": 0.9989472031593323, "generation": -1, "generated_text": "39 top up by card", "generation_confidence": 0.9984014454064922}
+{"row_id": 9138, "gold": 39, "tree": 39, "tree_confidence": 0.9966514110565186, "generation": -1, "generated_text": "39 top up by card", "generation_confidence": 0.9941100720870416}
+{"row_id": 9174, "gold": 39, "tree": 39, "tree_confidence": 0.8750517964363098, "generation": -1, "generated_text": "39 top up by card", "generation_confidence": 0.8734701041404054}
+{"row_id": 9175, "gold": 39, "tree": 39, "tree_confidence": 0.9927262663841248, "generation": -1, "generated_text": "39 top up by card", "generation_confidence": 0.991113139418746}
+{"row_id": 9221, "gold": 30, "tree": 30, "tree_confidence": 0.979785144329071, "generation": -1, "generated_text": "30 activate my card", "generation_confidence": 0.6077734766205537}
+{"row_id": 9240, "gold": 30, "tree": 30, "tree_confidence": 0.9457808136940002, "generation": -1, "generated_text": "30 activate my card", "generation_confidence": 0.8191159112605431}
+{"row_id": 9245, "gold": 30, "tree": 30, "tree_confidence": 0.9923333525657654, "generation": -1, "generated_text": "30 activate my card", "generation_confidence": 0.7699510838371941}
+{"row_id": 9264, "gold": 30, "tree": 30, "tree_confidence": 0.9967464208602905, "generation": -1, "generated_text": "30 activate my card", "generation_confidence": 0.7276089334125843}
+{"row_id": 9268, "gold": 30, "tree": 30, "tree_confidence": 0.9987951517105103, "generation": -1, "generated_text": "30 activate my card", "generation_confidence": 0.8148828938764255}
+{"row_id": 9297, "gold": 30, "tree": 30, "tree_confidence": 0.9959473013877869, "generation": -1, "generated_text": "30 activate my card", "generation_confidence": 0.6978676693233135}
+{"row_id": 9305, "gold": 30, "tree": 30, "tree_confidence": 0.9427902102470398, "generation": -1, "generated_text": "30 activate my card\n\n", "generation_confidence": 0.5477865386777859}
+{"row_id": 9311, "gold": 30, "tree": 30, "tree_confidence": 0.9933035373687744, "generation": -1, "generated_text": "30 activate my card", "generation_confidence": 0.5543594169689485}
+{"row_id": 9314, "gold": 30, "tree": 30, "tree_confidence": 0.9909573197364807, "generation": -1, "generated_text": "30 activate my card", "generation_confidence": 0.8425768615181869}
+{"row_id": 9321, "gold": 30, "tree": 68, "tree_confidence": 0.9791340231895447, "generation": -1, "generated_text": "68 card not working\n\n", "generation_confidence": 0.5657177767742348}
+{"row_id": 9369, "gold": 9, "tree": 9, "tree_confidence": 0.9693745970726013, "generation": -1, "generated_text": "09 cash withdrawal charge\n\n", "generation_confidence": 0.6203082495800323}
+{"row_id": 9371, "gold": 9, "tree": 9, "tree_confidence": 0.9640274047851562, "generation": -1, "generated_text": "09 cash withdrawal charge\n\n", "generation_confidence": 0.6841791989541697}
+{"row_id": 9411, "gold": 9, "tree": 9, "tree_confidence": 0.9957903623580933, "generation": -1, "generated_text": "09 cash withdrawal charge\n\n", "generation_confidence": 0.687175711577533}
+{"row_id": 9436, "gold": 9, "tree": 9, "tree_confidence": 0.8926751017570496, "generation": -1, "generated_text": "09 cash withdrawal charge\n\n", "generation_confidence": 0.596731472371003}
+{"row_id": 9449, "gold": 9, "tree": 9, "tree_confidence": 0.9889949560165405, "generation": -1, "generated_text": "09 cash withdrawal charge\n\n", "generation_confidence": 0.6215677343298315}
+{"row_id": 9456, "gold": 9, "tree": 9, "tree_confidence": 0.8867772221565247, "generation": -1, "generated_text": "09 cash withdrawal charge\n\n", "generation_confidence": 0.5393074393456307}
+{"row_id": 9464, "gold": 9, "tree": 9, "tree_confidence": 0.9915868043899536, "generation": -1, "generated_text": "09 cash withdrawal charge\n\n", "generation_confidence": 0.5773829243603347}
+{"row_id": 9480, "gold": 9, "tree": 9, "tree_confidence": 0.9934037327766418, "generation": -1, "generated_text": "09 cash withdrawal charge\n\n", "generation_confidence": 0.8529210415707223}
+{"row_id": 9489, "gold": 9, "tree": 9, "tree_confidence": 0.9918307662010193, "generation": -1, "generated_text": "09 cash withdrawal charge\n\n", "generation_confidence": 0.5194709968416281}
+{"row_id": 9513, "gold": 9, "tree": 9, "tree_confidence": 0.9961457848548889, "generation": -1, "generated_text": "09 cash withdrawal charge\n\n", "generation_confidence": 0.7039079785361007}
+{"row_id": 9525, "gold": 62, "tree": 62, "tree_confidence": 0.9975377917289734, "generation": -1, "generated_text": "62 card about to expire", "generation_confidence": 0.9969775038335493}
+{"row_id": 9534, "gold": 62, "tree": 62, "tree_confidence": 0.9994158148765564, "generation": -1, "generated_text": "62 card about to expire", "generation_confidence": 0.9989233828095739}
+{"row_id": 9542, "gold": 62, "tree": 56, "tree_confidence": 0.4594504237174988, "generation": -1, "generated_text": "56 order physical card", "generation_confidence": 0.3047463503383019}
+{"row_id": 9550, "gold": 62, "tree": 56, "tree_confidence": 0.8264936804771423, "generation": -1, "generated_text": "56 order physical card", "generation_confidence": 0.7324225924888444}
+{"row_id": 9577, "gold": 62, "tree": 56, "tree_confidence": 0.787540078163147, "generation": -1, "generated_text": "56 order physical card", "generation_confidence": 0.5319460438249649}
+{"row_id": 9580, "gold": 62, "tree": 62, "tree_confidence": 0.9986698627471924, "generation": -1, "generated_text": "62 card about to expire", "generation_confidence": 0.9969934891932452}
+{"row_id": 9626, "gold": 62, "tree": 25, "tree_confidence": 0.9867821335792542, "generation": -1, "generated_text": "25 country support\n\nQuery", "generation_confidence": 0.22433790391575548}
+{"row_id": 9636, "gold": 62, "tree": 62, "tree_confidence": 0.9995209574699402, "generation": -1, "generated_text": "62 card about to expire", "generation_confidence": 0.9983146148405657}
+{"row_id": 9637, "gold": 62, "tree": 62, "tree_confidence": 0.5899438858032227, "generation": -1, "generated_text": "62 card about to expire", "generation_confidence": 0.5839886593561161}
+{"row_id": 9638, "gold": 62, "tree": 62, "tree_confidence": 0.9960700273513794, "generation": -1, "generated_text": "62 card about to expire", "generation_confidence": 0.9951001392528958}
+{"row_id": 9662, "gold": 5, "tree": 5, "tree_confidence": 0.9961474537849426, "generation": -1, "generated_text": "05 apple pay or google", "generation_confidence": 0.9803683549884553}
+{"row_id": 9676, "gold": 5, "tree": 5, "tree_confidence": 0.997610867023468, "generation": -1, "generated_text": "05 apple pay or google", "generation_confidence": 0.9955392072706866}
+{"row_id": 9678, "gold": 5, "tree": 5, "tree_confidence": 0.997307300567627, "generation": -1, "generated_text": "05 apple pay or google", "generation_confidence": 0.9936304387895623}
+{"row_id": 9687, "gold": 5, "tree": 5, "tree_confidence": 0.9958482384681702, "generation": -1, "generated_text": "05 apple pay or google", "generation_confidence": 0.9808649626838064}
+{"row_id": 9690, "gold": 5, "tree": 5, "tree_confidence": 0.9799799919128418, "generation": -1, "generated_text": "05 apple pay or google", "generation_confidence": 0.9751536899556217}
+{"row_id": 9701, "gold": 5, "tree": 5, "tree_confidence": 0.9593700766563416, "generation": -1, "generated_text": "05 apple pay or google", "generation_confidence": 0.9550925553075723}
+{"row_id": 9726, "gold": 5, "tree": 5, "tree_confidence": 0.9878462553024292, "generation": -1, "generated_text": "05 apple pay or google", "generation_confidence": 0.9851547845724977}
+{"row_id": 9744, "gold": 5, "tree": 76, "tree_confidence": 0.4188677668571472, "generation": -1, "generated_text": "76 topping up by card", "generation_confidence": 0.3961169646008675}
+{"row_id": 9761, "gold": 5, "tree": 5, "tree_confidence": 0.9928138852119446, "generation": -1, "generated_text": "05 apple pay or google", "generation_confidence": 0.988495618314868}
+{"row_id": 9768, "gold": 5, "tree": 5, "tree_confidence": 0.9966707229614258, "generation": -1, "generated_text": "05 apple pay or google", "generation_confidence": 0.9644397550589839}
+{"row_id": 9778, "gold": 70, "tree": 70, "tree_confidence": 0.7885738015174866, "generation": -1, "generated_text": "70 verify my identity", "generation_confidence": 0.4905291364044675}
+{"row_id": 9790, "gold": 70, "tree": 70, "tree_confidence": 0.9767996668815613, "generation": -1, "generated_text": "70 verify my identity", "generation_confidence": 0.8401537172059796}
+{"row_id": 9793, "gold": 70, "tree": 70, "tree_confidence": 0.9948326945304871, "generation": -1, "generated_text": "70 verify my identity", "generation_confidence": 0.9753250536622767}
+{"row_id": 9796, "gold": 70, "tree": 70, "tree_confidence": 0.9879142642021179, "generation": -1, "generated_text": "70 verify my identity", "generation_confidence": 0.9112423295735471}
+{"row_id": 9804, "gold": 70, "tree": 70, "tree_confidence": 0.7449155449867249, "generation": -1, "generated_text": "70 verify my identity", "generation_confidence": 0.3946585178314574}
+{"row_id": 9808, "gold": 70, "tree": 70, "tree_confidence": 0.9886626601219177, "generation": -1, "generated_text": "70 verify my identity", "generation_confidence": 0.77925595291663}
+{"row_id": 9830, "gold": 70, "tree": 70, "tree_confidence": 0.9978633522987366, "generation": -1, "generated_text": "70 verify my identity\n\n", "generation_confidence": 0.5532190892538895}
+{"row_id": 9838, "gold": 70, "tree": 70, "tree_confidence": 0.9955263137817383, "generation": -1, "generated_text": "70 verify my identity", "generation_confidence": 0.7467911636828161}
+{"row_id": 9842, "gold": 70, "tree": 71, "tree_confidence": 0.937803328037262, "generation": -1, "generated_text": "71 compromised card\n\nQuery", "generation_confidence": 0.3753319469883026}
+{"row_id": 9862, "gold": 70, "tree": 70, "tree_confidence": 0.9759054183959961, "generation": -1, "generated_text": "70 verify my identity", "generation_confidence": 0.8682909093257847}
+{"row_id": 9882, "gold": 25, "tree": 25, "tree_confidence": 0.9986904859542847, "generation": -1, "generated_text": "25 country support", "generation_confidence": 0.7525953819960897}
+{"row_id": 9898, "gold": 25, "tree": 25, "tree_confidence": 0.9992191791534424, "generation": -1, "generated_text": "25 country support", "generation_confidence": 0.9025265107293362}
+{"row_id": 9910, "gold": 25, "tree": 25, "tree_confidence": 0.9998663663864136, "generation": -1, "generated_text": "25 country support", "generation_confidence": 0.6497557975397268}
+{"row_id": 9914, "gold": 25, "tree": 25, "tree_confidence": 0.9786935448646545, "generation": -1, "generated_text": "25 country support\n\nQuery", "generation_confidence": 0.34518272329729477}
+{"row_id": 9937, "gold": 25, "tree": 25, "tree_confidence": 0.984143853187561, "generation": -1, "generated_text": "25 country support", "generation_confidence": 0.8028499769501501}
+{"row_id": 9957, "gold": 25, "tree": 25, "tree_confidence": 0.9995918869972229, "generation": -1, "generated_text": "25 country support", "generation_confidence": 0.8656389207790032}
+{"row_id": 9967, "gold": 25, "tree": 25, "tree_confidence": 0.9988251328468323, "generation": -1, "generated_text": "25 country support", "generation_confidence": 0.7530483341707014}
+{"row_id": 9969, "gold": 25, "tree": 25, "tree_confidence": 0.9921630024909973, "generation": -1, "generated_text": "25 country support\n\nQuery", "generation_confidence": 0.5171195562102591}
+{"row_id": 9996, "gold": 25, "tree": 25, "tree_confidence": 0.5547204613685608, "generation": -1, "generated_text": "25 country support\n\nQuery", "generation_confidence": 0.06752963231072376}
+{"row_id": 9998, "gold": 25, "tree": 25, "tree_confidence": 0.9998382329940796, "generation": -1, "generated_text": "25 country support", "generation_confidence": 0.8167670652572753}

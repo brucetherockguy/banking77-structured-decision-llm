@@ -1,0 +1,9 @@
+{
+  "trained_06b_jobs": 9,
+  "calibrated_models": 54,
+  "collaboration_rows": 144,
+  "agent_models": 17,
+  "rag_models": 17,
+  "calibration_used": true,
+  "test_used": false
+}

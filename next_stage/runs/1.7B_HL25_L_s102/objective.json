@@ -1,0 +1,13 @@
+{
+  "design": {
+    "run": "1.7B_HL25_L_s102",
+    "group": "HL25",
+    "book": "L",
+    "seed": 102,
+    "objective": "Hybrid",
+    "tree_weight": 0.25
+  },
+  "source": "22b922ee75e38a1481cdd66971c14aac529c302a90f925e7b03e5ddca830ecde",
+  "sft_tokens": 3,
+  "tree_divisor": 2
+}

@@ -1,0 +1,10 @@
+{
+  "evaluated_test_models": 54,
+  "official_test_predictions": 166320,
+  "top1_changed_after_calibration": 0,
+  "latency_benchmarked_models": 9,
+  "latency_timed_single_requests": 16632,
+  "permutation_test_models": 2,
+  "collaboration_test_rows": 144,
+  "protocol_locked_before_test": true
+}

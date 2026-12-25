@@ -1,0 +1,5 @@
+{
+  "epoch": 2,
+  "criterion": "dev_macro_f1",
+  "value": 0.9100855303888171
+}

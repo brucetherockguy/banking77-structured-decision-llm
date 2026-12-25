@@ -1,0 +1,12 @@
+{"time": "2026-12-25T10:43:49+08:00", "pid": 1875, "phase": "running_scale06b", "log": "stage4/logs/scale06b_1798166629.log"}
+{"time": "2026-12-25T12:42:42+08:00", "pid": 1875, "phase": "finished_scale06b", "log": "stage4/logs/scale06b_1798166629.log"}
+{"time": "2026-12-25T12:42:42+08:00", "pid": 1875, "phase": "running_calibrate", "log": "stage4/logs/calibrate_1798173762.log"}
+{"time": "2026-12-25T13:10:33+08:00", "pid": 1875, "phase": "finished_calibrate", "log": "stage4/logs/calibrate_1798173762.log"}
+{"time": "2026-12-25T13:10:33+08:00", "pid": 1875, "phase": "running_collaborate", "log": "stage4/logs/collaborate_1798175433.log"}
+{"time": "2026-12-25T13:11:46+08:00", "pid": 1875, "phase": "finished_collaborate", "log": "stage4/logs/collaborate_1798175433.log"}
+{"time": "2026-12-25T13:11:46+08:00", "pid": 1875, "phase": "running_apps_eval", "log": "stage4/logs/apps_eval_1798175506.log"}
+{"time": "2026-12-25T13:20:06+08:00", "pid": 1875, "phase": "finished_apps_eval", "log": "stage4/logs/apps_eval_1798175506.log"}
+{"time": "2026-12-25T13:20:06+08:00", "pid": 1875, "phase": "building_reports"}
+{"time": "2026-12-25T13:20:12+08:00", "pid": 1875, "phase": "archiving", "trained_06b_jobs": 9, "calibrated_models": 54, "collaboration_rows": 144, "agent_models": 17, "rag_models": 17, "calibration_used": true, "test_used": false}
+{"time": "2026-12-25T13:20:21+08:00", "pid": 1875, "phase": "archive_verified", "status": "archive_verified", "archive": "stage4/BANKING77-Stage4-Scale-Calib-Apps.zip", "archive_sha256": "cfb1d6bde8121cf6545a7f9570352ee979f03f26b2305a913efb439f5ee55469", "archive_bytes": 440134529, "trained_06b_jobs": 9, "calibrated_models": 54, "collaboration_rows": 144, "agent_models": 17, "rag_models": 17, "calibration_used": true, "test_used": false}
+{"time": "2026-12-25T13:21:08+08:00", "pid": 1875, "phase": "shutdown_requested", "archive_sha256": "cfb1d6bde8121cf6545a7f9570352ee979f03f26b2305a913efb439f5ee55469", "trained_06b_jobs": 9, "calibrated_models": 54, "collaboration_rows": 144, "agent_models": 17, "rag_models": 17, "calibration_used": true, "test_used": false}

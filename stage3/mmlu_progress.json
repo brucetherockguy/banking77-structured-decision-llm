@@ -1,0 +1,8 @@
+{
+  "time": "2026-12-25T01:06:39+08:00",
+  "pid": 2723,
+  "phase": "scored",
+  "run": "1.7B_LKL_L_s103",
+  "overall_accuracy": 0.551274,
+  "subject_macro_accuracy": 0.570882
+}

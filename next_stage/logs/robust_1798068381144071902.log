@@ -1,0 +1,173 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 131.89it/s]
+{"time": "2026-12-24T07:27:01+08:00", "pid": 15548, "phase": "scored", "model": 1, "run": "Qwen3-1.7B", "variant": "reverse", "accuracy": 0.7030581039755351, "scored": 1}
+{"time": "2026-12-24T07:27:21+08:00", "pid": 15548, "phase": "scored", "model": 1, "run": "Qwen3-1.7B", "variant": "wording", "accuracy": 0.7792048929663609, "scored": 2}
+{"time": "2026-12-24T07:27:41+08:00", "pid": 15548, "phase": "scored", "model": 1, "run": "Qwen3-1.7B", "variant": "a_yes", "accuracy": 0.7724770642201835, "scored": 3}
+{"time": "2026-12-24T07:28:01+08:00", "pid": 15548, "phase": "scored", "model": 1, "run": "Qwen3-1.7B", "variant": "a_no", "accuracy": 0.44495412844036697, "scored": 4}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 142.52it/s]
+{"time": "2026-12-24T07:28:34+08:00", "pid": 15548, "phase": "scored", "model": 2, "run": "1.7B_S_L_s101", "variant": "reverse", "accuracy": 0.8, "scored": 5}
+{"time": "2026-12-24T07:29:05+08:00", "pid": 15548, "phase": "scored", "model": 2, "run": "1.7B_S_L_s101", "variant": "wording", "accuracy": 0.8073394495412844, "scored": 6}
+{"time": "2026-12-24T07:29:38+08:00", "pid": 15548, "phase": "scored", "model": 2, "run": "1.7B_S_L_s101", "variant": "a_yes", "accuracy": 0.7908256880733945, "scored": 7}
+{"time": "2026-12-24T07:30:11+08:00", "pid": 15548, "phase": "scored", "model": 2, "run": "1.7B_S_L_s101", "variant": "a_no", "accuracy": 0.4, "scored": 8}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 115.62it/s]
+{"time": "2026-12-24T07:30:44+08:00", "pid": 15548, "phase": "scored", "model": 3, "run": "1.7B_L_L_s101", "variant": "reverse", "accuracy": 0.807645259938838, "scored": 9}
+{"time": "2026-12-24T07:31:15+08:00", "pid": 15548, "phase": "scored", "model": 3, "run": "1.7B_L_L_s101", "variant": "wording", "accuracy": 0.8058103975535168, "scored": 10}
+{"time": "2026-12-24T07:31:48+08:00", "pid": 15548, "phase": "scored", "model": 3, "run": "1.7B_L_L_s101", "variant": "a_yes", "accuracy": 0.789908256880734, "scored": 11}
+{"time": "2026-12-24T07:32:20+08:00", "pid": 15548, "phase": "scored", "model": 3, "run": "1.7B_L_L_s101", "variant": "a_no", "accuracy": 0.43302752293577984, "scored": 12}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 125.90it/s]
+{"time": "2026-12-24T07:32:53+08:00", "pid": 15548, "phase": "scored", "model": 4, "run": "1.7B_R_R17_s101", "variant": "reverse", "accuracy": 0.8110091743119267, "scored": 13}
+{"time": "2026-12-24T07:33:25+08:00", "pid": 15548, "phase": "scored", "model": 4, "run": "1.7B_R_R17_s101", "variant": "wording", "accuracy": 0.8137614678899082, "scored": 14}
+{"time": "2026-12-24T07:33:57+08:00", "pid": 15548, "phase": "scored", "model": 4, "run": "1.7B_R_R17_s101", "variant": "a_yes", "accuracy": 0.7737003058103975, "scored": 15}
+{"time": "2026-12-24T07:34:30+08:00", "pid": 15548, "phase": "scored", "model": 4, "run": "1.7B_R_R17_s101", "variant": "a_no", "accuracy": 0.5547400611620795, "scored": 16}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 135.91it/s]
+{"time": "2026-12-24T07:35:03+08:00", "pid": 15548, "phase": "scored", "model": 5, "run": "1.7B_C_C17_s101", "variant": "reverse", "accuracy": 0.8110091743119267, "scored": 17}
+{"time": "2026-12-24T07:35:34+08:00", "pid": 15548, "phase": "scored", "model": 5, "run": "1.7B_C_C17_s101", "variant": "wording", "accuracy": 0.8103975535168195, "scored": 18}
+{"time": "2026-12-24T07:36:07+08:00", "pid": 15548, "phase": "scored", "model": 5, "run": "1.7B_C_C17_s101", "variant": "a_yes", "accuracy": 0.7776758409785933, "scored": 19}
+{"time": "2026-12-24T07:36:40+08:00", "pid": 15548, "phase": "scored", "model": 5, "run": "1.7B_C_C17_s101", "variant": "a_no", "accuracy": 0.43944954128440367, "scored": 20}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 141.08it/s]
+{"time": "2026-12-24T07:37:13+08:00", "pid": 15548, "phase": "scored", "model": 6, "run": "1.7B_D_D17_s101", "variant": "reverse", "accuracy": 0.7984709480122324, "scored": 21}
+{"time": "2026-12-24T07:37:44+08:00", "pid": 15548, "phase": "scored", "model": 6, "run": "1.7B_D_D17_s101", "variant": "wording", "accuracy": 0.8146788990825689, "scored": 22}
+{"time": "2026-12-24T07:38:17+08:00", "pid": 15548, "phase": "scored", "model": 6, "run": "1.7B_D_D17_s101", "variant": "a_yes", "accuracy": 0.7773700305810397, "scored": 23}
+{"time": "2026-12-24T07:38:49+08:00", "pid": 15548, "phase": "scored", "model": 6, "run": "1.7B_D_D17_s101", "variant": "a_no", "accuracy": 0.4782874617737003, "scored": 24}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 141.85it/s]
+{"time": "2026-12-24T07:39:22+08:00", "pid": 15548, "phase": "scored", "model": 7, "run": "1.7B_SC_C17_s101", "variant": "reverse", "accuracy": 0.8116207951070337, "scored": 25}
+{"time": "2026-12-24T07:39:54+08:00", "pid": 15548, "phase": "scored", "model": 7, "run": "1.7B_SC_C17_s101", "variant": "wording", "accuracy": 0.8165137614678899, "scored": 26}
+{"time": "2026-12-24T07:40:26+08:00", "pid": 15548, "phase": "scored", "model": 7, "run": "1.7B_SC_C17_s101", "variant": "a_yes", "accuracy": 0.789296636085627, "scored": 27}
+{"time": "2026-12-24T07:40:59+08:00", "pid": 15548, "phase": "scored", "model": 7, "run": "1.7B_SC_C17_s101", "variant": "a_no", "accuracy": 0.42232415902140674, "scored": 28}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 122.06it/s]
+{"time": "2026-12-24T07:41:32+08:00", "pid": 15548, "phase": "scored", "model": 8, "run": "1.7B_S_L_s102", "variant": "reverse", "accuracy": 0.8045871559633028, "scored": 29}
+{"time": "2026-12-24T07:42:03+08:00", "pid": 15548, "phase": "scored", "model": 8, "run": "1.7B_S_L_s102", "variant": "wording", "accuracy": 0.807645259938838, "scored": 30}
+{"time": "2026-12-24T07:42:36+08:00", "pid": 15548, "phase": "scored", "model": 8, "run": "1.7B_S_L_s102", "variant": "a_yes", "accuracy": 0.7932721712538227, "scored": 31}
+{"time": "2026-12-24T07:43:09+08:00", "pid": 15548, "phase": "scored", "model": 8, "run": "1.7B_S_L_s102", "variant": "a_no", "accuracy": 0.4504587155963303, "scored": 32}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 126.94it/s]
+{"time": "2026-12-24T07:43:41+08:00", "pid": 15548, "phase": "scored", "model": 9, "run": "1.7B_L_L_s102", "variant": "reverse", "accuracy": 0.8168195718654434, "scored": 33}
+{"time": "2026-12-24T07:44:13+08:00", "pid": 15548, "phase": "scored", "model": 9, "run": "1.7B_L_L_s102", "variant": "wording", "accuracy": 0.8137614678899082, "scored": 34}
+{"time": "2026-12-24T07:44:45+08:00", "pid": 15548, "phase": "scored", "model": 9, "run": "1.7B_L_L_s102", "variant": "a_yes", "accuracy": 0.7840978593272171, "scored": 35}
+{"time": "2026-12-24T07:45:18+08:00", "pid": 15548, "phase": "scored", "model": 9, "run": "1.7B_L_L_s102", "variant": "a_no", "accuracy": 0.45198776758409787, "scored": 36}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 141.49it/s]
+{"time": "2026-12-24T07:45:51+08:00", "pid": 15548, "phase": "scored", "model": 10, "run": "1.7B_R_R29_s102", "variant": "reverse", "accuracy": 0.8165137614678899, "scored": 37}
+{"time": "2026-12-24T07:46:22+08:00", "pid": 15548, "phase": "scored", "model": 10, "run": "1.7B_R_R29_s102", "variant": "wording", "accuracy": 0.8168195718654434, "scored": 38}
+{"time": "2026-12-24T07:46:55+08:00", "pid": 15548, "phase": "scored", "model": 10, "run": "1.7B_R_R29_s102", "variant": "a_yes", "accuracy": 0.7825688073394496, "scored": 39}
+{"time": "2026-12-24T07:47:28+08:00", "pid": 15548, "phase": "scored", "model": 10, "run": "1.7B_R_R29_s102", "variant": "a_no", "accuracy": 0.4792048929663609, "scored": 40}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 142.37it/s]
+{"time": "2026-12-24T07:48:01+08:00", "pid": 15548, "phase": "scored", "model": 11, "run": "1.7B_C_C29_s102", "variant": "reverse", "accuracy": 0.8122324159021407, "scored": 41}
+{"time": "2026-12-24T07:48:32+08:00", "pid": 15548, "phase": "scored", "model": 11, "run": "1.7B_C_C29_s102", "variant": "wording", "accuracy": 0.8116207951070337, "scored": 42}
+{"time": "2026-12-24T07:49:05+08:00", "pid": 15548, "phase": "scored", "model": 11, "run": "1.7B_C_C29_s102", "variant": "a_yes", "accuracy": 0.7642201834862385, "scored": 43}
+{"time": "2026-12-24T07:49:37+08:00", "pid": 15548, "phase": "scored", "model": 11, "run": "1.7B_C_C29_s102", "variant": "a_no", "accuracy": 0.42996941896024465, "scored": 44}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 136.17it/s]
+{"time": "2026-12-24T07:50:10+08:00", "pid": 15548, "phase": "scored", "model": 12, "run": "1.7B_D_D29_s102", "variant": "reverse", "accuracy": 0.8119266055045872, "scored": 45}
+{"time": "2026-12-24T07:50:42+08:00", "pid": 15548, "phase": "scored", "model": 12, "run": "1.7B_D_D29_s102", "variant": "wording", "accuracy": 0.8171253822629969, "scored": 46}
+{"time": "2026-12-24T07:51:14+08:00", "pid": 15548, "phase": "scored", "model": 12, "run": "1.7B_D_D29_s102", "variant": "a_yes", "accuracy": 0.7785932721712538, "scored": 47}
+{"time": "2026-12-24T07:51:47+08:00", "pid": 15548, "phase": "scored", "model": 12, "run": "1.7B_D_D29_s102", "variant": "a_no", "accuracy": 0.501834862385321, "scored": 48}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 141.32it/s]
+{"time": "2026-12-24T07:52:20+08:00", "pid": 15548, "phase": "scored", "model": 13, "run": "1.7B_SC_C29_s102", "variant": "reverse", "accuracy": 0.8152905198776759, "scored": 49}
+{"time": "2026-12-24T07:52:51+08:00", "pid": 15548, "phase": "scored", "model": 13, "run": "1.7B_SC_C29_s102", "variant": "wording", "accuracy": 0.8140672782874617, "scored": 50}
+{"time": "2026-12-24T07:53:24+08:00", "pid": 15548, "phase": "scored", "model": 13, "run": "1.7B_SC_C29_s102", "variant": "a_yes", "accuracy": 0.755045871559633, "scored": 51}
+{"time": "2026-12-24T07:53:56+08:00", "pid": 15548, "phase": "scored", "model": 13, "run": "1.7B_SC_C29_s102", "variant": "a_no", "accuracy": 0.42415902140672784, "scored": 52}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 141.59it/s]
+{"time": "2026-12-24T07:54:29+08:00", "pid": 15548, "phase": "scored", "model": 14, "run": "1.7B_S_L_s103", "variant": "reverse", "accuracy": 0.7990825688073394, "scored": 53}
+{"time": "2026-12-24T07:55:01+08:00", "pid": 15548, "phase": "scored", "model": 14, "run": "1.7B_S_L_s103", "variant": "wording", "accuracy": 0.8064220183486238, "scored": 54}
+{"time": "2026-12-24T07:55:33+08:00", "pid": 15548, "phase": "scored", "model": 14, "run": "1.7B_S_L_s103", "variant": "a_yes", "accuracy": 0.7868501529051988, "scored": 55}
+{"time": "2026-12-24T07:56:06+08:00", "pid": 15548, "phase": "scored", "model": 14, "run": "1.7B_S_L_s103", "variant": "a_no", "accuracy": 0.4489296636085627, "scored": 56}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 129.18it/s]
+{"time": "2026-12-24T07:56:39+08:00", "pid": 15548, "phase": "scored", "model": 15, "run": "1.7B_L_L_s103", "variant": "reverse", "accuracy": 0.8015290519877676, "scored": 57}
+{"time": "2026-12-24T07:57:10+08:00", "pid": 15548, "phase": "scored", "model": 15, "run": "1.7B_L_L_s103", "variant": "wording", "accuracy": 0.8064220183486238, "scored": 58}
+{"time": "2026-12-24T07:57:43+08:00", "pid": 15548, "phase": "scored", "model": 15, "run": "1.7B_L_L_s103", "variant": "a_yes", "accuracy": 0.7834862385321101, "scored": 59}
+{"time": "2026-12-24T07:58:16+08:00", "pid": 15548, "phase": "scored", "model": 15, "run": "1.7B_L_L_s103", "variant": "a_no", "accuracy": 0.4253822629969419, "scored": 60}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 141.86it/s]
+{"time": "2026-12-24T07:58:48+08:00", "pid": 15548, "phase": "scored", "model": 16, "run": "1.7B_R_R43_s103", "variant": "reverse", "accuracy": 0.8165137614678899, "scored": 61}
+{"time": "2026-12-24T07:59:20+08:00", "pid": 15548, "phase": "scored", "model": 16, "run": "1.7B_R_R43_s103", "variant": "wording", "accuracy": 0.8168195718654434, "scored": 62}
+{"time": "2026-12-24T07:59:52+08:00", "pid": 15548, "phase": "scored", "model": 16, "run": "1.7B_R_R43_s103", "variant": "a_yes", "accuracy": 0.7868501529051988, "scored": 63}
+{"time": "2026-12-24T08:00:25+08:00", "pid": 15548, "phase": "scored", "model": 16, "run": "1.7B_R_R43_s103", "variant": "a_no", "accuracy": 0.43577981651376146, "scored": 64}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 117.05it/s]
+{"time": "2026-12-24T08:00:58+08:00", "pid": 15548, "phase": "scored", "model": 17, "run": "1.7B_C_C43_s103", "variant": "reverse", "accuracy": 0.810091743119266, "scored": 65}
+{"time": "2026-12-24T08:01:29+08:00", "pid": 15548, "phase": "scored", "model": 17, "run": "1.7B_C_C43_s103", "variant": "wording", "accuracy": 0.8103975535168195, "scored": 66}
+{"time": "2026-12-24T08:02:02+08:00", "pid": 15548, "phase": "scored", "model": 17, "run": "1.7B_C_C43_s103", "variant": "a_yes", "accuracy": 0.7626911314984709, "scored": 67}
+{"time": "2026-12-24T08:02:35+08:00", "pid": 15548, "phase": "scored", "model": 17, "run": "1.7B_C_C43_s103", "variant": "a_no", "accuracy": 0.46788990825688076, "scored": 68}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 142.83it/s]
+{"time": "2026-12-24T08:03:08+08:00", "pid": 15548, "phase": "scored", "model": 18, "run": "1.7B_D_D43_s103", "variant": "reverse", "accuracy": 0.8119266055045872, "scored": 69}
+{"time": "2026-12-24T08:03:39+08:00", "pid": 15548, "phase": "scored", "model": 18, "run": "1.7B_D_D43_s103", "variant": "wording", "accuracy": 0.8171253822629969, "scored": 70}
+{"time": "2026-12-24T08:04:12+08:00", "pid": 15548, "phase": "scored", "model": 18, "run": "1.7B_D_D43_s103", "variant": "a_yes", "accuracy": 0.7648318042813456, "scored": 71}
+{"time": "2026-12-24T08:04:44+08:00", "pid": 15548, "phase": "scored", "model": 18, "run": "1.7B_D_D43_s103", "variant": "a_no", "accuracy": 0.46116207951070337, "scored": 72}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 132.79it/s]
+{"time": "2026-12-24T08:05:17+08:00", "pid": 15548, "phase": "scored", "model": 19, "run": "1.7B_SC_C43_s103", "variant": "reverse", "accuracy": 0.7972477064220184, "scored": 73}
+{"time": "2026-12-24T08:05:48+08:00", "pid": 15548, "phase": "scored", "model": 19, "run": "1.7B_SC_C43_s103", "variant": "wording", "accuracy": 0.809480122324159, "scored": 74}
+{"time": "2026-12-24T08:06:21+08:00", "pid": 15548, "phase": "scored", "model": 19, "run": "1.7B_SC_C43_s103", "variant": "a_yes", "accuracy": 0.7877675840978593, "scored": 75}
+{"time": "2026-12-24T08:06:54+08:00", "pid": 15548, "phase": "scored", "model": 19, "run": "1.7B_SC_C43_s103", "variant": "a_no", "accuracy": 0.44128440366972477, "scored": 76}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 117.48it/s]
+{"time": "2026-12-24T08:07:27+08:00", "pid": 15548, "phase": "scored", "model": 20, "run": "1.7B_SR_R17_s101", "variant": "original", "accuracy": 0.8122324159021407, "scored": 77}
+{"time": "2026-12-24T08:07:58+08:00", "pid": 15548, "phase": "scored", "model": 20, "run": "1.7B_SR_R17_s101", "variant": "reverse", "accuracy": 0.8128440366972477, "scored": 78}
+{"time": "2026-12-24T08:08:29+08:00", "pid": 15548, "phase": "scored", "model": 20, "run": "1.7B_SR_R17_s101", "variant": "wording", "accuracy": 0.8137614678899082, "scored": 79}
+{"time": "2026-12-24T08:09:02+08:00", "pid": 15548, "phase": "scored", "model": 20, "run": "1.7B_SR_R17_s101", "variant": "a_yes", "accuracy": 0.7795107033639144, "scored": 80}
+{"time": "2026-12-24T08:09:35+08:00", "pid": 15548, "phase": "scored", "model": 20, "run": "1.7B_SR_R17_s101", "variant": "a_no", "accuracy": 0.4792048929663609, "scored": 81}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 143.16it/s]
+{"time": "2026-12-24T08:10:07+08:00", "pid": 15548, "phase": "scored", "model": 21, "run": "1.7B_SD_D17_s101", "variant": "original", "accuracy": 0.8091743119266055, "scored": 82}
+{"time": "2026-12-24T08:10:39+08:00", "pid": 15548, "phase": "scored", "model": 21, "run": "1.7B_SD_D17_s101", "variant": "reverse", "accuracy": 0.7987767584097859, "scored": 83}
+{"time": "2026-12-24T08:11:10+08:00", "pid": 15548, "phase": "scored", "model": 21, "run": "1.7B_SD_D17_s101", "variant": "wording", "accuracy": 0.8131498470948012, "scored": 84}
+{"time": "2026-12-24T08:11:43+08:00", "pid": 15548, "phase": "scored", "model": 21, "run": "1.7B_SD_D17_s101", "variant": "a_yes", "accuracy": 0.7703363914373089, "scored": 85}
+{"time": "2026-12-24T08:12:15+08:00", "pid": 15548, "phase": "scored", "model": 21, "run": "1.7B_SD_D17_s101", "variant": "a_no", "accuracy": 0.44801223241590216, "scored": 86}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 143.87it/s]
+{"time": "2026-12-24T08:12:48+08:00", "pid": 15548, "phase": "scored", "model": 22, "run": "1.7B_SR_R29_s102", "variant": "original", "accuracy": 0.7975535168195719, "scored": 87}
+{"time": "2026-12-24T08:13:20+08:00", "pid": 15548, "phase": "scored", "model": 22, "run": "1.7B_SR_R29_s102", "variant": "reverse", "accuracy": 0.8155963302752294, "scored": 88}
+{"time": "2026-12-24T08:13:51+08:00", "pid": 15548, "phase": "scored", "model": 22, "run": "1.7B_SR_R29_s102", "variant": "wording", "accuracy": 0.8079510703363915, "scored": 89}
+{"time": "2026-12-24T08:14:24+08:00", "pid": 15548, "phase": "scored", "model": 22, "run": "1.7B_SR_R29_s102", "variant": "a_yes", "accuracy": 0.7825688073394496, "scored": 90}
+{"time": "2026-12-24T08:14:56+08:00", "pid": 15548, "phase": "scored", "model": 22, "run": "1.7B_SR_R29_s102", "variant": "a_no", "accuracy": 0.43149847094801225, "scored": 91}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 138.75it/s]
+{"time": "2026-12-24T08:15:29+08:00", "pid": 15548, "phase": "scored", "model": 23, "run": "1.7B_SD_D29_s102", "variant": "original", "accuracy": 0.8103975535168195, "scored": 92}
+{"time": "2026-12-24T08:16:00+08:00", "pid": 15548, "phase": "scored", "model": 23, "run": "1.7B_SD_D29_s102", "variant": "reverse", "accuracy": 0.8018348623853211, "scored": 93}
+{"time": "2026-12-24T08:16:32+08:00", "pid": 15548, "phase": "scored", "model": 23, "run": "1.7B_SD_D29_s102", "variant": "wording", "accuracy": 0.8091743119266055, "scored": 94}
+{"time": "2026-12-24T08:17:04+08:00", "pid": 15548, "phase": "scored", "model": 23, "run": "1.7B_SD_D29_s102", "variant": "a_yes", "accuracy": 0.7941896024464832, "scored": 95}
+{"time": "2026-12-24T08:17:37+08:00", "pid": 15548, "phase": "scored", "model": 23, "run": "1.7B_SD_D29_s102", "variant": "a_no", "accuracy": 0.4654434250764526, "scored": 96}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 139.92it/s]
+{"time": "2026-12-24T08:18:10+08:00", "pid": 15548, "phase": "scored", "model": 24, "run": "1.7B_SR_R43_s103", "variant": "original", "accuracy": 0.8165137614678899, "scored": 97}
+{"time": "2026-12-24T08:18:41+08:00", "pid": 15548, "phase": "scored", "model": 24, "run": "1.7B_SR_R43_s103", "variant": "reverse", "accuracy": 0.8159021406727829, "scored": 98}
+{"time": "2026-12-24T08:19:13+08:00", "pid": 15548, "phase": "scored", "model": 24, "run": "1.7B_SR_R43_s103", "variant": "wording", "accuracy": 0.8165137614678899, "scored": 99}
+{"time": "2026-12-24T08:19:45+08:00", "pid": 15548, "phase": "scored", "model": 24, "run": "1.7B_SR_R43_s103", "variant": "a_yes", "accuracy": 0.7923547400611621, "scored": 100}
+{"time": "2026-12-24T08:20:18+08:00", "pid": 15548, "phase": "scored", "model": 24, "run": "1.7B_SR_R43_s103", "variant": "a_no", "accuracy": 0.39877675840978594, "scored": 101}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 141.83it/s]
+{"time": "2026-12-24T08:20:51+08:00", "pid": 15548, "phase": "scored", "model": 25, "run": "1.7B_SD_D43_s103", "variant": "original", "accuracy": 0.8140672782874617, "scored": 102}
+{"time": "2026-12-24T08:21:22+08:00", "pid": 15548, "phase": "scored", "model": 25, "run": "1.7B_SD_D43_s103", "variant": "reverse", "accuracy": 0.8110091743119267, "scored": 103}
+{"time": "2026-12-24T08:21:53+08:00", "pid": 15548, "phase": "scored", "model": 25, "run": "1.7B_SD_D43_s103", "variant": "wording", "accuracy": 0.8125382262996942, "scored": 104}
+{"time": "2026-12-24T08:22:26+08:00", "pid": 15548, "phase": "scored", "model": 25, "run": "1.7B_SD_D43_s103", "variant": "a_yes", "accuracy": 0.7785932721712538, "scored": 105}
+{"time": "2026-12-24T08:22:59+08:00", "pid": 15548, "phase": "scored", "model": 25, "run": "1.7B_SD_D43_s103", "variant": "a_no", "accuracy": 0.4470948012232416, "scored": 106}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 142.89it/s]
+{"time": "2026-12-24T08:23:32+08:00", "pid": 15548, "phase": "scored", "model": 26, "run": "1.7B_HL50_L_s101", "variant": "original", "accuracy": 0.8110091743119267, "scored": 107}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 142.65it/s]
+{"time": "2026-12-24T08:24:04+08:00", "pid": 15548, "phase": "scored", "model": 27, "run": "1.7B_HC50_C17_s101", "variant": "original", "accuracy": 0.8152905198776759, "scored": 108}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 147.77it/s]
+{"time": "2026-12-24T08:24:37+08:00", "pid": 15548, "phase": "scored", "model": 28, "run": "1.7B_HL50_L_s102", "variant": "original", "accuracy": 0.8091743119266055, "scored": 109}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 143.23it/s]
+{"time": "2026-12-24T08:25:10+08:00", "pid": 15548, "phase": "scored", "model": 29, "run": "1.7B_HC50_C29_s102", "variant": "original", "accuracy": 0.8119266055045872, "scored": 110}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 142.48it/s]
+{"time": "2026-12-24T08:25:43+08:00", "pid": 15548, "phase": "scored", "model": 30, "run": "1.7B_HL50_L_s103", "variant": "original", "accuracy": 0.808256880733945, "scored": 111}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 142.10it/s]
+{"time": "2026-12-24T08:26:15+08:00", "pid": 15548, "phase": "scored", "model": 31, "run": "1.7B_HC50_C43_s103", "variant": "original", "accuracy": 0.8064220183486238, "scored": 112}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 136.83it/s]
+{"time": "2026-12-24T08:26:48+08:00", "pid": 15548, "phase": "scored", "model": 32, "run": "1.7B_HL25_L_s101", "variant": "original", "accuracy": 0.8070336391437309, "scored": 113}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 142.17it/s]
+{"time": "2026-12-24T08:27:21+08:00", "pid": 15548, "phase": "scored", "model": 33, "run": "1.7B_HC25_C17_s101", "variant": "original", "accuracy": 0.8159021406727829, "scored": 114}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 147.39it/s]
+{"time": "2026-12-24T08:27:54+08:00", "pid": 15548, "phase": "scored", "model": 34, "run": "1.7B_HL25_L_s102", "variant": "original", "accuracy": 0.8042813455657493, "scored": 115}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 143.25it/s]
+{"time": "2026-12-24T08:28:26+08:00", "pid": 15548, "phase": "scored", "model": 35, "run": "1.7B_HC25_C29_s102", "variant": "original", "accuracy": 0.8107033639143731, "scored": 116}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 140.18it/s]
+{"time": "2026-12-24T08:28:59+08:00", "pid": 15548, "phase": "scored", "model": 36, "run": "1.7B_HL25_L_s103", "variant": "original", "accuracy": 0.8116207951070337, "scored": 117}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 147.10it/s]
+{"time": "2026-12-24T08:29:32+08:00", "pid": 15548, "phase": "scored", "model": 37, "run": "1.7B_HC25_C43_s103", "variant": "original", "accuracy": 0.8128440366972477, "scored": 118}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 143.24it/s]
+{"time": "2026-12-24T08:30:05+08:00", "pid": 15548, "phase": "scored", "model": 38, "run": "1.7B_HL75_L_s101", "variant": "original", "accuracy": 0.8058103975535168, "scored": 119}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 134.64it/s]
+{"time": "2026-12-24T08:30:37+08:00", "pid": 15548, "phase": "scored", "model": 39, "run": "1.7B_HC75_C17_s101", "variant": "original", "accuracy": 0.8131498470948012, "scored": 120}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 143.41it/s]
+{"time": "2026-12-24T08:31:10+08:00", "pid": 15548, "phase": "scored", "model": 40, "run": "1.7B_HL75_L_s102", "variant": "original", "accuracy": 0.8103975535168195, "scored": 121}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 143.62it/s]
+{"time": "2026-12-24T08:31:43+08:00", "pid": 15548, "phase": "scored", "model": 41, "run": "1.7B_HC75_C29_s102", "variant": "original", "accuracy": 0.8067278287461773, "scored": 122}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 146.84it/s]
+{"time": "2026-12-24T08:32:16+08:00", "pid": 15548, "phase": "scored", "model": 42, "run": "1.7B_HL75_L_s103", "variant": "original", "accuracy": 0.7987767584097859, "scored": 123}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 128.21it/s]
+{"time": "2026-12-24T08:32:48+08:00", "pid": 15548, "phase": "scored", "model": 43, "run": "1.7B_HC75_C43_s103", "variant": "original", "accuracy": 0.8119266055045872, "scored": 124}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 142.95it/s]
+{"time": "2026-12-24T08:33:21+08:00", "pid": 15548, "phase": "scored", "model": 44, "run": "1.7B_S2_L_s101", "variant": "original", "accuracy": 0.8012232415902141, "scored": 125}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 147.50it/s]
+{"time": "2026-12-24T08:33:54+08:00", "pid": 15548, "phase": "scored", "model": 45, "run": "1.7B_S2_L_s102", "variant": "original", "accuracy": 0.8061162079510703, "scored": 126}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 144.61it/s]
+{"time": "2026-12-24T08:34:27+08:00", "pid": 15548, "phase": "scored", "model": 46, "run": "1.7B_S2_L_s103", "variant": "original", "accuracy": 0.7960244648318043, "scored": 127}

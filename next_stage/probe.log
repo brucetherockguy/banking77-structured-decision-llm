@@ -1,0 +1,3 @@
+Passed all 77 codes, loss values and gradients, 27 unique training configurations.
+Tiny Qwen3 forward/backward, BoolQ paired changes and greedy-invalid metrics passed.
+PROBE_OK 46 models, verified full token boundaries, 19 matching baselines
